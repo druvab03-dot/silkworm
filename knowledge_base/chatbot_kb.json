@@ -1,0 +1,1732 @@
+{
+  "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+  "verified": false,
+  "entries": [
+    {
+      "id": "d1",
+      "category": "diseases",
+      "question": {
+        "en": "What is Grasserie disease in silkworms?",
+        "kn": "ರೇಷ್ಮೆ ಹುಳುಗಳಲ್ಲಿ ಗ್ರಾಸ್ಸೆರಿ ರೋಗ ಎಂದರೇನು?",
+        "hi": "रेशमकीट में घसेरी रोग क्या है?"
+      },
+      "keywords": {
+        "en": [
+          "grasserie",
+          "npv",
+          "swollen",
+          "shiny",
+          "yellow"
+        ],
+        "kn": [
+          "ಗ್ರಾಸ್ಸೆರಿ",
+          "ಊದಿಕೊಂಡ",
+          "ಹೊಳೆಯುವ",
+          "ಹಳದಿ"
+        ],
+        "hi": [
+          "घसेरी",
+          "सूजा",
+          "चमकदार",
+          "पीला"
+        ]
+      },
+      "answer": {
+        "en": "Grasserie is a viral disease causing swollen, shiny yellow larvae. Isolate affected worms and consult your sericulture officer.",
+        "kn": "ಗ್ರಾಸ್ಸೆರಿ ವೈರಲ್ ರೋಗವಾಗಿದ್ದು ಹುಳುಗಳು ಊದಿಕೊಂಡು ಹೊಳೆಯುತ್ತವೆ. ಬಾಧಿತ ಹುಳುಗಳನ್ನು ಪ್ರತ್ಯೇಕಿಸಿ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "घसेरी एक वायरल रोग है जिससे लार्वा सूजे और चमकदार पीले दिखते हैं। प्रभावित कीटों को अलग करें और रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "d2",
+      "category": "diseases",
+      "question": {
+        "en": "What is Flacherie disease?",
+        "kn": "ಫ್ಲ್ಯಾಚೆರಿ ರೋಗ ಎಂದರೇನು?",
+        "hi": "फ्लैचेरी रोग क्या है?"
+      },
+      "keywords": {
+        "en": [
+          "flacherie",
+          "soft",
+          "black",
+          "foul",
+          "smell",
+          "diarrhea"
+        ],
+        "kn": [
+          "ಫ್ಲ್ಯಾಚೆರಿ",
+          "ಮೃದು",
+          "ಕಪ್ಪು",
+          "ದುರ್ವಾಸನೆ"
+        ],
+        "hi": [
+          "फ्लैचेरी",
+          "मुलायम",
+          "काला",
+          "दुर्गंध"
+        ]
+      },
+      "answer": {
+        "en": "Flacherie causes soft, sluggish larvae with foul smell or diarrhea. Remove sick worms, feed dry leaves, and consult your sericulture officer.",
+        "kn": "ಫ್ಲ್ಯಾಚೆರಿ ರೋಗದಿಂದ ಹುಳುಗಳು ಮೃದುವಾಗಿ ದುರ್ವಾಸನೆ ಬೀರುತ್ತವೆ. ರೋಗಪೀಡಿತ ಹುಳುಗಳನ್ನು ತೆಗೆದು ಒಣ ಎಲೆ ನೀಡಿ, ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "फ्लैचेरी से लार्वा मुलायम और सुस्त हो जाते हैं। बीमार कीट हटाएं, सूखी पत्तियां खिलाएं और रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "d3",
+      "category": "diseases",
+      "question": {
+        "en": "How do I recognize White Muscardine?",
+        "kn": "ಬಿಳಿ ಮಸ್ಕರ್ಡಿನ್ ರೋಗವನ್ನು ಹೇಗೆ ಗುರುತಿಸುವುದು?",
+        "hi": "सफेद मस्कर्डाइन की पहचान कैसे करें?"
+      },
+      "keywords": {
+        "en": [
+          "white",
+          "muscardine",
+          "powder",
+          "fungal",
+          "hard"
+        ],
+        "kn": [
+          "ಬಿಳಿ",
+          "ಮಸ್ಕರ್ಡಿನ್",
+          "ಹುಡಿ",
+          "ಗಟ್ಟಿ"
+        ],
+        "hi": [
+          "सफेद",
+          "मस्कर्डाइन",
+          "पाउडर",
+          "कठोर"
+        ]
+      },
+      "answer": {
+        "en": "White Muscardine turns dead larvae hard and chalky white. Lower humidity, improve airflow, and consult your sericulture officer.",
+        "kn": "ಬಿಳಿ ಮಸ್ಕರ್ಡಿನ್‌ನಲ್ಲಿ ಸತ್ತ ಹುಳುಗಳು ಗಟ್ಟಿಯಾಗಿ ಬಿಳಿ ಪುಡಿಯಿಂದ ಆವೃತವಾಗುತ್ತವೆ. ಆರ್ದ್ರತೆ ಕಡಿಮೆ ಮಾಡಿ, ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "सफेद मस्कर्डाइन में मृत लार्वा कठोर और सफेद पाउडर जैसे हो जाते हैं। नमी कम करें और रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "d4",
+      "category": "diseases",
+      "question": {
+        "en": "What is Green Muscardine?",
+        "kn": "ಹಸಿರು ಮಸ್ಕರ್ಡಿನ್ ಎಂದರೇನು?",
+        "hi": "हरी मस्कार्डाइन क्या है?"
+      },
+      "keywords": {
+        "en": [
+          "green",
+          "muscardine",
+          "mold",
+          "fungus"
+        ],
+        "kn": [
+          "ಹಸಿರು",
+          "ಮಸ್ಕರ್ಡಿನ್",
+          "ಶಿಲೀಂಧ್ರ"
+        ],
+        "hi": [
+          "हरी",
+          "मस्कार्डाइन",
+          "फफूंद"
+        ]
+      },
+      "answer": {
+        "en": "Green Muscardine is a fungal infection showing green mold on dead larvae. Remove infected larvae safely and consult your sericulture officer.",
+        "kn": "ಹಸಿರು ಮಸ್ಕರ್ಡಿನ್ ಸತ್ತ ಹುಳುಗಳ ಮೇಲೆ ಹಸಿರು ಶಿಲೀಂಧ್ರವನ್ನು ತೋರಿಸುತ್ತದೆ. ಸೋಂಕಿತ ಹುಳುಗಳನ್ನು ತೆಗೆದು ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "हरी मस्कार्डाइन मृत लार्वा पर हरे फफूंद के रूप में दिखती है। संक्रमित लार्वा हटाएं और रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "d5",
+      "category": "diseases",
+      "question": {
+        "en": "What should I do if I suspect Pebrine?",
+        "kn": "ಪೆಬ್ರಿನ್ ಶಂಕೆ ಇದ್ದರೆ ನಾನು ಏನು ಮಾಡಬೇಕು?",
+        "hi": "पेब्रिन का संदेह होने पर क्या करें?"
+      },
+      "keywords": {
+        "en": [
+          "pebrine",
+          "pepper",
+          "spots",
+          "contagious"
+        ],
+        "kn": [
+          "ಪೆಬ್ರಿನ್",
+          "ಕರಿಮೆಣಸು",
+          "ಚುಕ್ಕೆ"
+        ],
+        "hi": [
+          "पेब्रिन",
+          "काली मिर्च",
+          "धब्बे"
+        ]
+      },
+      "answer": {
+        "en": "Pebrine is highly contagious with black pepper-like spots. Isolate the batch immediately and consult your sericulture officer.",
+        "kn": "ಪೆಬ್ರಿನ್ ಅತ್ಯಂತ ಸಾಂಕ್ರಾಮಿಕ ರೋಗವಾಗಿದ್ದು ಕರಿಮೆಣಸಿನಂತಹ ಚುಕ್ಕೆಗಳು ಕಾಣುತ್ತವೆ. ತಕ್ಷಣ ತಂಡವನ್ನು ಪ್ರತ್ಯೇಕಿಸಿ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "पेब्रिन अत्यधिक संक्रामक है जिसमें काली मिर्च जैसे धब्बे दिखते हैं। बैच को तुरंत अलग करें और रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "d6",
+      "category": "diseases",
+      "question": {
+        "en": "What is Septicemia in silkworms?",
+        "kn": "ರೇಷ್ಮೆ ಹುಳುಗಳಲ್ಲಿ ಸೆಪ್ಟಿಸೀಮಿಯಾ ಎಂದರೇನು?",
+        "hi": "रेशमकीट में सेप्टीसीमिया क्या है?"
+      },
+      "keywords": {
+        "en": [
+          "septicemia",
+          "sudden",
+          "death",
+          "wound"
+        ],
+        "kn": [
+          "ಸೆಪ್ಟಿಸೀಮಿಯಾ",
+          "ಹಠಾತ್",
+          "ಸಾವು"
+        ],
+        "hi": [
+          "सेप्टीसीमिया",
+          "अचानक",
+          "मृत्यु"
+        ]
+      },
+      "answer": {
+        "en": "Septicemia is a bacterial infection often entering through wounds, causing sudden death. Handle larvae gently and consult your sericulture officer.",
+        "kn": "ಸೆಪ್ಟಿಸೀಮಿಯಾ ಗಾಯಗಳ ಮೂಲಕ ಬರುವ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಸೋಂಕು. ಹುಳುಗಳನ್ನು ಮೃದುವಾಗಿ ನಿರ್ವಹಿಸಿ ಮತ್ತು ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "सेप्टीसीमिया घावों से होने वाला बैक्टीरियल संक्रमण है। लार्वा को सावधानी से संभालें और रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "d7",
+      "category": "diseases",
+      "question": {
+        "en": "How do I stop disease from spreading in trays?",
+        "kn": "ತಟ್ಟೆಗಳಲ್ಲಿ ರೋಗ ಹರಡುವುದನ್ನು ತಡೆಯುವುದು ಹೇಗೆ?",
+        "hi": "ट्रे में रोग फैलने से कैसे रोकें?"
+      },
+      "keywords": {
+        "en": [
+          "spread",
+          "isolate",
+          "quarantine",
+          "tray"
+        ],
+        "kn": [
+          "ಹರಡುವುದು",
+          "ಪ್ರತ್ಯೇಕಿಸಿ",
+          "ತಟ್ಟೆ"
+        ],
+        "hi": [
+          "फैलना",
+          "अलग",
+          "ट्रे"
+        ]
+      },
+      "answer": {
+        "en": "Immediately isolate sick larvae, clean beds, wash hands between trays, and consult your sericulture officer.",
+        "kn": "ರೋಗಪೀಡಿತ ಹುಳುಗಳನ್ನು ತಕ್ಷಣ ಪ್ರತ್ಯೇಕಿಸಿ, ಹಾಸಿಗೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಮತ್ತು ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "बीमार लार्वा को तुरंत अलग करें, बिस्तर साफ करें और रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "d8",
+      "category": "diseases",
+      "question": {
+        "en": "Can the AI photo tool confirm the exact disease?",
+        "kn": "AI ಫೋಟೋ ಉಪಕರಣವು ನಿಖರ ರೋಗವನ್ನು ದೃಢೀಕರಿಸುತ್ತದೆಯೇ?",
+        "hi": "क्या AI फ़ोटो टूल सटीक रोग की पुष्टि करता है?"
+      },
+      "keywords": {
+        "en": [
+          "ai",
+          "confirm",
+          "diagnosis",
+          "accurate",
+          "photo"
+        ],
+        "kn": [
+          "AI",
+          "ದೃಢೀಕರಿಸಿ",
+          "ರೋಗನಿರ್ಣಯ"
+        ],
+        "hi": [
+          "AI",
+          "पुष्टि",
+          "निदान"
+        ]
+      },
+      "answer": {
+        "en": "The AI gives a possible indication only, not a confirmed diagnosis. Always confirm with symptoms and consult your sericulture officer.",
+        "kn": "AI ಕೇವಲ ಸಂಭಾವ್ಯ ಸೂಚನೆಯನ್ನು ನೀಡುತ್ತದೆ, ದೃಢೀಕೃತ ರೋಗನಿರ್ಣಯವಲ್ಲ. ಯಾವಾಗಲೂ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "AI केवल संभावित संकेत देता है, पक्का निदान नहीं। हमेशा अपने रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "f1",
+      "category": "feeding",
+      "question": {
+        "en": "How many times a day should I feed silkworms?",
+        "kn": "ರೇಷ್ಮೆ ಹುಳುಗಳಿಗೆ ದಿನಕ್ಕೆ ಎಷ್ಟು ಬಾರಿ ಆಹಾರ ನೀಡಬೇಕು?",
+        "hi": "रेशमकीटों को दिन में कितनी बार खिलाना चाहिए?"
+      },
+      "keywords": {
+        "en": [
+          "feed",
+          "times",
+          "day",
+          "frequency",
+          "schedule"
+        ],
+        "kn": [
+          "ಆಹಾರ",
+          "ದಿನಕ್ಕೆ",
+          "ಬಾರಿ"
+        ],
+        "hi": [
+          "खिलाना",
+          "दिन",
+          "बार"
+        ]
+      },
+      "answer": {
+        "en": "Typically 3 to 4 feedings per day depending on instar stage; stop feeding during moulting.",
+        "kn": "ಹಂತಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಸಾಮಾನ್ಯವಾಗಿ ದಿನಕ್ಕೆ 3 ರಿಂದ 4 ಬಾರಿ ಆಹಾರ ನೀಡಿ; ಪೊರೆ ಕಳಚುವಾಗ ನಿಲ್ಲಿಸಿ.",
+        "hi": "चरण के अनुसार आमतौर पर दिन में 3 से 4 बार खिलाएं; मोल्टिंग के समय भोजन बंद करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "f2",
+      "category": "feeding",
+      "question": {
+        "en": "What leaves should I feed 1st and 2nd instar worms?",
+        "kn": "1ನೇ ಮತ್ತು 2ನೇ ಇನ್‌ಸ್ಟಾರ್ ಹುಳುಗಳಿಗೆ ಯಾವ ಎಲೆಗಳನ್ನು ನೀಡಬೇಕು?",
+        "hi": "1वें और 2वें इनस्टार कीटों को कैसी पत्तियां खिलाएं?"
+      },
+      "keywords": {
+        "en": [
+          "chawki",
+          "instar 1",
+          "instar 2",
+          "tender",
+          "chopped"
+        ],
+        "kn": [
+          "ಚಾಕಿ",
+          "ಎಳೆಯ",
+          "ಕತ್ತರಿಸಿದ"
+        ],
+        "hi": [
+          "चाकी",
+          "कोमल",
+          "कटी"
+        ]
+      },
+      "answer": {
+        "en": "Feed finely chopped, tender, succulent top mulberry leaves to young chawki larvae.",
+        "kn": "ಎಳೆಯ ಚಾಕಿ ಹುಳುಗಳಿಗೆ ಸಣ್ಣದಾಗಿ ಕತ್ತರಿಸಿದ ಮೃದುವಾದ ಮೇಲ್ಭಾಗದ ಹಿಪ್ಪುನೇರಳೆ ಎಲೆಗಳನ್ನು ನೀಡಿ.",
+        "hi": "छोटे चाकी कीटों को बारीक कटी हुई कोमल ऊपरी शहतूत की पत्तियां खिलाएं।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "f3",
+      "category": "feeding",
+      "question": {
+        "en": "Can I feed wet mulberry leaves?",
+        "kn": "ಒದ್ದೆ ಹಿಪ್ಪುನೇರಳೆ ಎಲೆಗಳನ್ನು ನೀಡಬಹುದೇ?",
+        "hi": "क्या गीली शहतूत पत्तियां खिला सकते हैं?"
+      },
+      "keywords": {
+        "en": [
+          "wet",
+          "rain",
+          "dew",
+          "moisture",
+          "leaves"
+        ],
+        "kn": [
+          "ಒದ್ದೆ",
+          "ಮಳೆ",
+          "ಎಲೆ"
+        ],
+        "hi": [
+          "गीली",
+          "बारिश",
+          "पत्तियां"
+        ]
+      },
+      "answer": {
+        "en": "No. Wet leaves cause digestive disease like flacherie. Always shade-dry leaves before feeding.",
+        "kn": "ಇಲ್ಲ. ಒದ್ದೆ ಎಲೆಗಳು ಫ್ಲ್ಯಾಚೆರಿ ರೋಗಕ್ಕೆ ಕಾರಣವಾಗುತ್ತವೆ. ತಿನ್ನಿಸುವ ಮೊದಲು ಎಲೆಗಳನ್ನು ನೆರಳಿನಲ್ಲಿ ಒಣಗಿಸಿ.",
+        "hi": "नहीं। गीली पत्तियां फ्लैचेरी रोग का कारण बनती हैं। खिलाने से पहले पत्तियों को छाया में सुखाएं।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "f4",
+      "category": "feeding",
+      "question": {
+        "en": "How should I store harvested mulberry leaves?",
+        "kn": "ಕೊಯ್ಲು ಮಾಡಿದ ಹಿಪ್ಪುನೇರಳೆ ಎಲೆಗಳನ್ನು ಹೇಗೆ ಸಂಗ್ರಹಿಸಬೇಕು?",
+        "hi": "कटी हुई शहतूत पत्तियों को कैसे रखें?"
+      },
+      "keywords": {
+        "en": [
+          "store",
+          "preserve",
+          "fresh",
+          "leaves",
+          "gunny"
+        ],
+        "kn": [
+          "ಸಂಗ್ರಹಿಸಿ",
+          "ತಾಜಾ",
+          "ಎಲೆ"
+        ],
+        "hi": [
+          "संग्रह",
+          "ताजा",
+          "पत्तियां"
+        ]
+      },
+      "answer": {
+        "en": "Store leaves in a cool, clean, shaded place covered with a damp clean cloth to retain freshness.",
+        "kn": "ತಾಜಾತನವನ್ನು ಕಾಪಾಡಲು ಎಲೆಗಳನ್ನು ತಂಪಾದ, ಸ್ವಚ್ಛ ನೆರಳಿನಲ್ಲಿ ಒದ್ದೆ ಸ್ವಚ್ಛ ಬಟ್ಟೆಯಿಂದ ಮುಚ್ಚಿಡಿ.",
+        "hi": "ताजगी बनाए रखने के लिए पत्तियों को ठंडे, साफ छायादार स्थान पर गीले साफ कपड़े से ढककर रखें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "f5",
+      "category": "feeding",
+      "question": {
+        "en": "When should I stop feeding during moulting?",
+        "kn": "ಪೊರೆ ಕಳಚುವಾಗ ಆಹಾರವನ್ನು ಯಾವಾಗ ನಿಲ್ಲಿಸಬೇಕು?",
+        "hi": "मोल्टिंग के दौरान भोजन कब बंद करें?"
+      },
+      "keywords": {
+        "en": [
+          "moult",
+          "molting",
+          "stop",
+          "feeding"
+        ],
+        "kn": [
+          "ಪೊರೆ",
+          "ನಿಲ್ಲಿಸಿ",
+          "ಆಹಾರ"
+        ],
+        "hi": [
+          "मोल्ट",
+          "भोजन",
+          "बंद"
+        ]
+      },
+      "answer": {
+        "en": "Stop feeding once larvae settle for moult with raised heads, and resume only after 90%+ have moulted.",
+        "kn": "ಹುಳುಗಳು ತಲೆ ಎತ್ತಿ ಪೊರೆ ಕಳಚಲು ನಿಂತಾಗ ಆಹಾರ ನಿಲ್ಲಿಸಿ, 90%+ ಪೂರ್ಣಗೊಂಡ ನಂತರವೇ ಪುನರಾರಂಭಿಸಿ.",
+        "hi": "जब लार्वा सिर उठाकर मोल्ट के लिए स्थिर हों तो भोजन बंद करें, और 90%+ पूरा होने पर ही शुरू करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "f6",
+      "category": "feeding",
+      "question": {
+        "en": "What leaves are best for 5th instar worms?",
+        "kn": "5ನೇ ಇನ್‌ಸ್ಟಾರ್ ಹುಳುಗಳಿಗೆ ಯಾವ ಎಲೆಗಳು ಉತ್ತಮ?",
+        "hi": "5वें इनस्टार कीटों के लिए कौन-सी पत्तियां सर्वोत्तम हैं?"
+      },
+      "keywords": {
+        "en": [
+          "instar 5",
+          "mature",
+          "shoot",
+          "appetite"
+        ],
+        "kn": [
+          "5ನೇ",
+          "ಬಲಿತ",
+          "ಎಲೆ"
+        ],
+        "hi": [
+          "5वें",
+          "परिपक्व",
+          "पत्तियां"
+        ]
+      },
+      "answer": {
+        "en": "5th instar larvae need abundant mature, clean, healthy mulberry leaves 3-4 times daily.",
+        "kn": "5ನೇ ಇನ್‌ಸ್ಟಾರ್ ಹುಳುಗಳಿಗೆ ದಿನಕ್ಕೆ 3-4 ಬಾರಿ ಸಮೃದ್ಧ ಬಲಿತ, ಸ್ವಚ್ಛ ಎಲೆಗಳು ಬೇಕಾಗುತ್ತವೆ.",
+        "hi": "5वें इनस्टार कीटों को दिन में 3-4 बार भरपूर परिपक्व, साफ पत्तियां चाहिए।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "f7",
+      "category": "feeding",
+      "question": {
+        "en": "Can dusty or roadside leaves harm silkworms?",
+        "kn": "ಧೂಳಿನ ಅಥವಾ ರಸ್ತೆಬದಿಯ ಎಲೆಗಳು ಹುಳುಗಳಿಗೆ ಹಾನಿ ಮಾಡುತ್ತವೆಯೇ?",
+        "hi": "क्या धूल भरी या सड़क किनारे की पत्तियां नुकसान पहुंचाती हैं?"
+      },
+      "keywords": {
+        "en": [
+          "dust",
+          "roadside",
+          "pesticide",
+          "contaminated"
+        ],
+        "kn": [
+          "ಧೂಳು",
+          "ಕೀಟನಾಶಕ",
+          "ಹಾನಿ"
+        ],
+        "hi": [
+          "धूल",
+          "कीटनाशक",
+          "नुकसान"
+        ]
+      },
+      "answer": {
+        "en": "Yes, dusty or pesticide-exposed leaves can poison silkworms. Feed only clean, uncontaminated leaves.",
+        "kn": "ಹೌದು, ಧೂಳು ಅಥವಾ ಕೀಟನಾಶಕ ತಾಗಿದ ಎಲೆಗಳು ಹುಳುಗಳಿಗೆ ವಿಷಕಾರಿ. ಸ್ವಚ್ಛ ಎಲೆಗಳನ್ನು ಮಾತ್ರ ನೀಡಿ.",
+        "hi": "हां, धूल या कीटनाशक वाली पत्तियां कीटों के लिए जहरीली हो सकती हैं। केवल साफ पत्तियां खिलाएं।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "s1",
+      "category": "spraying",
+      "question": {
+        "en": "When should I disinfect the rearing house?",
+        "kn": "ಸಾಕಾಣಿಕೆ ಮನೆಯನ್ನು ಯಾವಾಗ ಸೋಂಕುಮುಕ್ತಗೊಳಿಸಬೇಕು?",
+        "hi": "पालन घर को कब कीटाणुरहित करें?"
+      },
+      "keywords": {
+        "en": [
+          "disinfect",
+          "spray",
+          "rearing house",
+          "before",
+          "batch"
+        ],
+        "kn": [
+          "ಸೋಂಕುಮುಕ್ತ",
+          "ಸಿಂಪಡಿಸಿ",
+          "ಮನೆ"
+        ],
+        "hi": [
+          "कीटाणुरहित",
+          "छिड़काव",
+          "घर"
+        ]
+      },
+      "answer": {
+        "en": "Disinfect the rearing room and equipment before brushing each new batch; consult your sericulture officer for approved procedures.",
+        "kn": "ಪ್ರತಿ ಹೊಸ ತಂಡದ ಮೊದಲು ಸಾಕಾಣಿಕೆ ಕೋಣೆ ಮತ್ತು ಉಪಕರಣಗಳನ್ನು ಸೋಂಕುಮುಕ್ತಗೊಳಿಸಿ; ಅನುಮೋದಿತ ವಿಧಾನಕ್ಕೆ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "प्रत्येक नए बैच से पहले पालन कक्ष और उपकरणों को कीटाणुरहित करें; अनुमोदित विधि के लिए रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "s2",
+      "category": "spraying",
+      "question": {
+        "en": "Which disinfectant and dose should I use?",
+        "kn": "ನಾನು ಯಾವ ಸೋಂಕುನಿವಾರಕ ಮತ್ತು ಪ್ರಮಾಣವನ್ನು ಬಳಸಬೇಕು?",
+        "hi": "मुझे कौन-सा कीटाणुनाशक और मात्रा उपयोग करनी चाहिए?"
+      },
+      "keywords": {
+        "en": [
+          "chemical",
+          "dose",
+          "dosage",
+          "formalin",
+          "bleach",
+          "disinfectant"
+        ],
+        "kn": [
+          "ಪ್ರಮಾಣ",
+          "ರಾಸಾಯನಿಕ",
+          "ಸೋಂಕುನಿವಾರಕ"
+        ],
+        "hi": [
+          "मात्रा",
+          "रसायन",
+          "कीटाणुनाशक"
+        ]
+      },
+      "answer": {
+        "en": "Do not guess chemical doses. Always consult your local sericulture officer for approved products and safe dilution.",
+        "kn": "ರಾಸಾಯನಿಕ ಪ್ರಮಾಣವನ್ನು ಊಹಿಸಬೇಡಿ. ಅನುಮೋದಿತ ಉತ್ಪನ್ನಗಳು ಮತ್ತು ಸುರಕ್ಷಿತ ಪ್ರಮಾಣಕ್ಕಾಗಿ ಯಾವಾಗಲೂ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "रासायनिक मात्रा का अनुमान न लगाएं। अनुमोदित उत्पाद और सुरक्षित मात्रा के लिए हमेशा अपने रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "s3",
+      "category": "spraying",
+      "question": {
+        "en": "Can I spray disinfectant directly on silkworms?",
+        "kn": "ನೇರವಾಗಿ ರೇಷ್ಮೆ ಹುಳುಗಳ ಮೇಲೆ ಸೋಂಕುನಿವಾರಕ ಸಿಂಪಡಿಸಬಹುದೇ?",
+        "hi": "क्या सीधे रेशमकीटों पर कीटाणुनाशक छिड़क सकते हैं?"
+      },
+      "keywords": {
+        "en": [
+          "spray",
+          "directly",
+          "worms",
+          "larvae"
+        ],
+        "kn": [
+          "ನೇರವಾಗಿ",
+          "ಹುಳುಗಳ",
+          "ಸಿಂಪಡಿಸಿ"
+        ],
+        "hi": [
+          "सीधे",
+          "कीटों",
+          "छिड़काव"
+        ]
+      },
+      "answer": {
+        "en": "Never spray liquid disinfectants directly onto larvae. Follow approved bed-dusting guidance from your sericulture officer.",
+        "kn": "ದ್ರವ ಸೋಂಕುನಿವಾರಕಗಳನ್ನು ನೇರವಾಗಿ ಹುಳುಗಳ ಮೇಲೆ ಸಿಂಪಡಿಸಬೇಡಿ. ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯ ಮಾರ್ಗದರ್ಶನ ಪಾಲಿಸಿ.",
+        "hi": "तरल कीटाणुनाशक सीधे लार्वा पर न छिड़कें। अपने रेशम अधिकारी के मार्गदर्शन का पालन करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "s4",
+      "category": "spraying",
+      "question": {
+        "en": "When should bed disinfectant be applied?",
+        "kn": "ಹಾಸಿಗೆ ಸೋಂಕುನಿವಾರಕವನ್ನು ಯಾವಾಗ ಹಾಕಬೇಕು?",
+        "hi": "बिस्तर कीटाणुनाशक कब लगाएं?"
+      },
+      "keywords": {
+        "en": [
+          "bed disinfectant",
+          "moult",
+          "dusting"
+        ],
+        "kn": [
+          "ಹಾಸಿಗೆ",
+          "ಪುಡಿ",
+          "ಪೊರೆ"
+        ],
+        "hi": [
+          "बिस्तर",
+          "पाउडर",
+          "मोल्ट"
+        ]
+      },
+      "answer": {
+        "en": "Approved bed disinfectants are typically applied after moulting before resuming feeding; consult your sericulture officer.",
+        "kn": "ಅನುಮೋದಿತ ಹಾಸಿಗೆ ಪುಡಿಯನ್ನು ಸಾಮಾನ್ಯವಾಗಿ ಪೊರೆ ಕಳಚಿದ ನಂತರ ಆಹಾರ ನೀಡುವ ಮೊದಲು ಹಾಕಲಾಗುತ್ತದೆ; ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "अनुमोदित बिस्तर पाउडर आमतौर पर मोल्ट के बाद भोजन शुरू करने से पहले लगाया जाता है; रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "s5",
+      "category": "spraying",
+      "question": {
+        "en": "Should I spray near spinning cocoons?",
+        "kn": "ನೂಲು ತೆಗೆಯುವ ಗೂಡುಗಳ ಬಳಿ ಸಿಂಪಡಿಸಬಹುದೇ?",
+        "hi": "क्या कताई कोकून के पास छिड़काव करें?"
+      },
+      "keywords": {
+        "en": [
+          "spinning",
+          "cocoon",
+          "spray"
+        ],
+        "kn": [
+          "ನೂಲು",
+          "ಗೂಡು",
+          "ಸಿಂಪಡಿಸಿ"
+        ],
+        "hi": [
+          "कताई",
+          "कोकून",
+          "छिड़काव"
+        ]
+      },
+      "answer": {
+        "en": "Avoid spraying on spinning worms or mountages; consult your sericulture officer if contamination occurs.",
+        "kn": "ನೂಲು ತೆಗೆಯುವ ಹುಳುಗಳು ಅಥವಾ ಚಂದ್ರಿಕೆಗಳ ಮೇಲೆ ಸಿಂಪಡಿಸುವುದನ್ನು ತಪ್ಪಿಸಿ; ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "कताई कर रहे कीटों या माउंटेज पर छिड़काव से बचें; रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "s6",
+      "category": "spraying",
+      "question": {
+        "en": "How should I clean rearing equipment after a diseased batch?",
+        "kn": "ರೋಗಪೀಡಿತ ತಂಡದ ನಂತರ ಉಪಕರಣಗಳನ್ನು ಹೇಗೆ ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು?",
+        "hi": "रोगग्रस्त बैच के बाद उपकरण कैसे साफ करें?"
+      },
+      "keywords": {
+        "en": [
+          "clean",
+          "equipment",
+          "trays",
+          "after",
+          "disease"
+        ],
+        "kn": [
+          "ಉಪಕರಣ",
+          "ಸ್ವಚ್ಛ",
+          "ರೋಗ"
+        ],
+        "hi": [
+          "उपकरण",
+          "साफ",
+          "रोग"
+        ]
+      },
+      "answer": {
+        "en": "Wash trays, nets, and mountages thoroughly, sun-dry them, and follow disinfection advice from your sericulture officer.",
+        "kn": "ತಟ್ಟೆಗಳು, ಬಲೆಗಳು ಮತ್ತು ಚಂದ್ರಿಕೆಗಳನ್ನು ಚೆನ್ನಾಗಿ ತೊಳೆದು ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ, ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯ ಸಲಹೆ ಪಾಲಿಸಿ.",
+        "hi": "ट्रे, जाली और माउंटेज को अच्छी तरह धोकर धूप में सुखाएं और रेशम अधिकारी की सलाह मानें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "h1",
+      "category": "hygiene",
+      "question": {
+        "en": "How often should I clean rearing beds?",
+        "kn": "ಸಾಕಾಣಿಕೆ ಹಾಸಿಗೆಗಳನ್ನು ಎಷ್ಟು ಬಾರಿ ಸ್ವಚ್ಛಗೊಳಿಸಬೇಕು?",
+        "hi": "पालन बिस्तर कितनी बार साफ करना चाहिए?"
+      },
+      "keywords": {
+        "en": [
+          "bed cleaning",
+          "how often",
+          "litter",
+          "hygiene"
+        ],
+        "kn": [
+          "ಹಾಸಿಗೆ",
+          "ಸ್ವಚ್ಛತೆ",
+          "ಎಷ್ಟು ಬಾರಿ"
+        ],
+        "hi": [
+          "बिस्तर",
+          "सफाई",
+          "कितनी बार"
+        ]
+      },
+      "answer": {
+        "en": "Clean beds daily from 3rd instar onward, and before each moult in earlier instars.",
+        "kn": "3ನೇ ಇನ್‌ಸ್ಟಾರ್‌ನಿಂದ ಪ್ರತಿದಿನ ಹಾಸಿಗೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ, ಮತ್ತು ಹಿಂದಿನ ಹಂತಗಳಲ್ಲಿ ಪ್ರತಿ ಪೊರೆ ಕಳಚುವ ಮೊದಲು ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+        "hi": "3वें इनस्टार से प्रतिदिन बिस्तर साफ करें, और शुरुआती चरणों में हर मोल्ट से पहले साफ करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "h2",
+      "category": "hygiene",
+      "question": {
+        "en": "Why is hand washing important before handling worms?",
+        "kn": "ಹುಳುಗಳನ್ನು ಮುಟ್ಟುವ ಮೊದಲು ಕೈ ತೊಳೆಯುವುದು ಏಕೆ ಮುಖ್ಯ?",
+        "hi": "कीटों को छूने से पहले हाथ धोना क्यों जरूरी है?"
+      },
+      "keywords": {
+        "en": [
+          "hand",
+          "wash",
+          "hygiene",
+          "handling"
+        ],
+        "kn": [
+          "ಕೈ",
+          "ತೊಳೆಯುವುದು",
+          "ನೈರ್ಮಲ್ಯ"
+        ],
+        "hi": [
+          "हाथ",
+          "धोना",
+          "स्वच्छता"
+        ]
+      },
+      "answer": {
+        "en": "Hands can carry spores and viruses between trays. Always wash hands with soap before feeding or cleaning.",
+        "kn": "ಕೈಗಳು ತಟ್ಟೆಗಳ ನಡುವೆ ರೋಗಾಣುಗಳನ್ನು ಹರಡಬಹುದು. ಆಹಾರ ನೀಡುವ ಮೊದಲು ಯಾವಾಗಲೂ ಕೈ ತೊಳೆಯಿರಿ.",
+        "hi": "हाथ ट्रे के बीच रोगाणु फैला सकते हैं। खिलाने या सफाई से पहले हमेशा हाथ धोएं।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "h3",
+      "category": "hygiene",
+      "question": {
+        "en": "How should I dispose of dead or sick silkworms?",
+        "kn": "ಸತ್ತ ಅಥವಾ ಅನಾರೋಗ್ಯದ ಹುಳುಗಳನ್ನು ಹೇಗೆ ವಿಲೇವಾರಿ ಮಾಡಬೇಕು?",
+        "hi": "मृत या बीमार रेशमकीटों का निपटान कैसे करें?"
+      },
+      "keywords": {
+        "en": [
+          "dispose",
+          "dead",
+          "sick",
+          "burn",
+          "bury"
+        ],
+        "kn": [
+          "ವಿಲೇವಾರಿ",
+          "ಸತ್ತ",
+          "ಅನಾರೋಗ್ಯ"
+        ],
+        "hi": [
+          "निपटान",
+          "मृत",
+          "बीमार"
+        ]
+      },
+      "answer": {
+        "en": "Collect dead or sick larvae in a closed container and safely bury or burn them far away from the rearing house.",
+        "kn": "ಸತ್ತ ಅಥವಾ ಅನಾರೋಗ್ಯದ ಹುಳುಗಳನ್ನು ಮುಚ್ಚಿದ ಪಾತ್ರೆಯಲ್ಲಿ ಸಂಗ್ರಹಿಸಿ ಸಾಕಾಣಿಕೆ ಮನೆಯಿಂದ ದೂರ ಸುಡಿ ಅಥವಾ ಹೂಳಿ.",
+        "hi": "मृत या बीमार लार्वा को बंद बर्तन में इकट्ठा कर पालन घर से दूर सुरक्षित जलाएं या दफनाएं।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "h4",
+      "category": "hygiene",
+      "question": {
+        "en": "How do I prevent uzi fly attack?",
+        "kn": "ಉಜಿ ನೊಣದ ದಾಳಿಯನ್ನು ತಡೆಯುವುದು ಹೇಗೆ?",
+        "hi": "उजी मक्खी के हमले को कैसे रोकें?"
+      },
+      "keywords": {
+        "en": [
+          "uzi",
+          "fly",
+          "net",
+          "pest",
+          "screen"
+        ],
+        "kn": [
+          "ಉಜಿ",
+          "ನೊಣ",
+          "ಬಲೆ"
+        ],
+        "hi": [
+          "उजी",
+          "मक्खी",
+          "जाली"
+        ]
+      },
+      "answer": {
+        "en": "Fit fine nylon mesh on all doors and windows, and consult your sericulture officer for uzi control.",
+        "kn": "ಎಲ್ಲಾ ಬಾಗಿಲು ಮತ್ತು ಕಿಟಕಿಗಳಿಗೆ ಸೂಕ್ಷ್ಮ ನೈಲಾನ್ ಬಲೆ ಹಾಕಿ, ಉಜಿ ನಿಯಂತ್ರಣಕ್ಕೆ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "सभी दरवाजों और खिड़कियों पर बारीक जाली लगाएं, और उजी नियंत्रण के लिए रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "h5",
+      "category": "hygiene",
+      "question": {
+        "en": "Why should visitors be restricted in the rearing room?",
+        "kn": "ಸಾಕಾಣಿಕೆ ಕೋಣೆಯಲ್ಲಿ ಅತಿಥಿಗಳನ್ನು ಏಕೆ ನಿರ್ಬಂಧಿಸಬೇಕು?",
+        "hi": "पालन कक्ष में आगंतुकों को क्यों रोकना चाहिए?"
+      },
+      "keywords": {
+        "en": [
+          "visitors",
+          "footwear",
+          "quarantine",
+          "entry"
+        ],
+        "kn": [
+          "ಅತಿಥಿ",
+          "ಪ್ರವೇಶ",
+          "ಪಾದರಕ್ಷೆ"
+        ],
+        "hi": [
+          "आगंतुक",
+          "प्रवेश",
+          "जूते"
+        ]
+      },
+      "answer": {
+        "en": "Visitors and outside footwear can bring pathogens. Keep a footbath at the entrance and limit entry.",
+        "kn": "ಹೊರಗಿನವರ ಪಾದರಕ್ಷೆಗಳು ರೋಗಾಣುಗಳನ್ನು ತರಬಹುದು. ಪ್ರವೇಶದ್ವಾರದಲ್ಲಿ ಕಾಲು ತೊಳೆಯುವ ವ್ಯವಸ್ಥೆ ಇಡಿ.",
+        "hi": "बाहरी जूते और आगंतुक रोगाणु ला सकते हैं। प्रवेश द्वार पर फुटबाथ रखें और प्रवेश सीमित करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "h6",
+      "category": "hygiene",
+      "question": {
+        "en": "What is the best way to remove bed litter?",
+        "kn": "ಹಾಸಿಗೆ ತ್ಯಾಜ್ಯವನ್ನು ತೆಗೆಯಲು ಉತ್ತಮ ಮಾರ್ಗ ಯಾವುದು?",
+        "hi": "बिस्तर का कचरा हटाने का सबसे अच्छा तरीका क्या है?"
+      },
+      "keywords": {
+        "en": [
+          "litter",
+          "net",
+          "cleaning",
+          "bed"
+        ],
+        "kn": [
+          "ತ್ಯಾಜ್ಯ",
+          "ಬಲೆ",
+          "ಹಾಸಿಗೆ"
+        ],
+        "hi": [
+          "कचरा",
+          "जाली",
+          "बिस्तर"
+        ]
+      },
+      "answer": {
+        "en": "Use clean bed-cleaning nets over fresh leaves so healthy worms crawl up before removing old litter.",
+        "kn": "ತಾಜಾ ಎಲೆಗಳ ಮೇಲೆ ಸ್ವಚ್ಛ ಬಲೆ ಹಾಕಿ ಆರೋಗ್ಯಕರ ಹುಳುಗಳು ಮೇಲಕ್ಕೆ ಬಂದ ನಂತರ ಹಳೆಯ ತ್ಯಾಜ್ಯ ತೆಗೆಯಿರಿ.",
+        "hi": "ताजी पत्तियों पर साफ जाली रखें ताकि स्वस्थ कीट ऊपर आ जाएं, फिर पुराना कचरा हटाएं।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "t1",
+      "category": "temperature/humidity",
+      "question": {
+        "en": "What is the ideal temperature for silkworm rearing?",
+        "kn": "ರೇಷ್ಮೆ ಹುಳು ಸಾಕಾಣಿಕೆಗೆ ಸೂಕ್ತ ತಾಪಮಾನ ಎಷ್ಟು?",
+        "hi": "रेशमकीट पालन के लिए आदर्श तापमान क्या है?"
+      },
+      "keywords": {
+        "en": [
+          "temperature",
+          "heat",
+          "cold",
+          "celsius",
+          "ideal"
+        ],
+        "kn": [
+          "ತಾಪಮಾನ",
+          "ಬಿಸಿ",
+          "ತಂಪು"
+        ],
+        "hi": [
+          "तापमान",
+          "गर्मी",
+          "ठंड"
+        ]
+      },
+      "answer": {
+        "en": "Generally 24-28°C: slightly warmer (27-28°C) for young chawki worms and cooler (23-25°C) for 4th-5th instars.",
+        "kn": "ಸಾಮಾನ್ಯವಾಗಿ 24-28°C: ಎಳೆಯ ಹುಳುಗಳಿಗೆ 27-28°C ಮತ್ತು ದೊಡ್ಡ ಹುಳುಗಳಿಗೆ 23-25°C ಸೂಕ್ತ.",
+        "hi": "आमतौर पर 24-28°C: छोटे चाकी कीटों के लिए 27-28°C और बड़े कीटों के लिए 23-25°C।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "t2",
+      "category": "temperature/humidity",
+      "question": {
+        "en": "What humidity level is needed?",
+        "kn": "ಎಷ್ಟು ಆರ್ದ್ರತೆ ಅಗತ್ಯವಿದೆ?",
+        "hi": "कितनी नमी आवश्यक है?"
+      },
+      "keywords": {
+        "en": [
+          "humidity",
+          "moisture",
+          "rh",
+          "percent"
+        ],
+        "kn": [
+          "ಆರ್ದ್ರತೆ",
+          "ತೇವಾಂಶ"
+        ],
+        "hi": [
+          "नमी",
+          "आर्द्रता"
+        ]
+      },
+      "answer": {
+        "en": "Around 80-85% for young instars, gradually lowering to 70% in 5th instar and 60-70% during spinning.",
+        "kn": "ಎಳೆಯ ಹಂತಗಳಿಗೆ ಸುಮಾರು 80-85%, 5ನೇ ಇನ್‌ಸ್ಟಾರ್‌ನಲ್ಲಿ 70% ಮತ್ತು ನೂಲು ತೆಗೆಯುವಾಗ 60-70%.",
+        "hi": "छोटे चरणों में लगभग 80-85%, 5वें इनस्टार में 70% और कताई के दौरान 60-70%।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "t3",
+      "category": "temperature/humidity",
+      "question": {
+        "en": "How do I cool the rearing room in summer?",
+        "kn": "ಬೇಸಿಗೆಯಲ್ಲಿ ಸಾಕಾಣಿಕೆ ಕೋಣೆಯನ್ನು ತಂಪಾಗಿಸುವುದು ಹೇಗೆ?",
+        "hi": "गर्मियों में पालन कक्ष को ठंडा कैसे रखें?"
+      },
+      "keywords": {
+        "en": [
+          "summer",
+          "hot",
+          "cool",
+          "heat",
+          "ventilation"
+        ],
+        "kn": [
+          "ಬೇಸಿಗೆ",
+          "ತಂಪು",
+          "ಬಿಸಿ"
+        ],
+        "hi": [
+          "गर्मी",
+          "ठंडा",
+          "हवा"
+        ]
+      },
+      "answer": {
+        "en": "Use cross-ventilation, wet gunny curtains on windows, and avoid overcrowding trays.",
+        "kn": "ಗಾಳಿಯಾಡುವಿಕೆ ಹೆಚ್ಚಿಸಿ, ಕಿಟಕಿಗಳಿಗೆ ಒದ್ದೆ ಗೋಣಿ ಪರದೆ ಹಾಕಿ ಮತ್ತು ತಟ್ಟೆಗಳಲ್ಲಿ ದಟ್ಟಣೆ ತಪ್ಪಿಸಿ.",
+        "hi": "क्रॉस-वेंटिलेशन बढ़ाएं, खिड़कियों पर गीले बोरे के पर्दे लगाएं और भीड़ कम रखें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "t4",
+      "category": "temperature/humidity",
+      "question": {
+        "en": "How do I manage high humidity in rainy season?",
+        "kn": "ಮಳೆಗಾಲದಲ್ಲಿ ಹೆಚ್ಚಿನ ಆರ್ದ್ರತೆಯನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸುವುದು?",
+        "hi": "बरसात में अधिक नमी को कैसे नियंत्रित करें?"
+      },
+      "keywords": {
+        "en": [
+          "rainy",
+          "monsoon",
+          "damp",
+          "fungus",
+          "ventilation"
+        ],
+        "kn": [
+          "ಮಳೆಗಾಲ",
+          "ತೇವಾಂಶ",
+          "ಶಿಲೀಂಧ್ರ"
+        ],
+        "hi": [
+          "बरसात",
+          "नमी",
+          "फफूंद"
+        ]
+      },
+      "answer": {
+        "en": "Improve airflow, avoid wet leaves, keep floors dry, and watch closely for muscardine.",
+        "kn": "ಗಾಳಿಯ ಹರಿವು ಹೆಚ್ಚಿಸಿ, ಒದ್ದೆ ಎಲೆಗಳನ್ನು ತಪ್ಪಿಸಿ, ನೆಲ ಒಣಗಿ ಇರಿಸಿ ಮತ್ತು ಮಸ್ಕರ್ಡಿನ್ ಗಮನಿಸಿ.",
+        "hi": "हवा का प्रवाह बढ़ाएं, गीली पत्तियों से बचें, फर्श सूखा रखें और मस्कर्डाइन पर नजर रखें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "t5",
+      "category": "temperature/humidity",
+      "question": {
+        "en": "Does direct sunlight harm silkworms?",
+        "kn": "ನೇರ ಸೂರ್ಯನ ಬೆಳಕು ರೇಷ್ಮೆ ಹುಳುಗಳಿಗೆ ಹಾನಿ ಮಾಡುತ್ತದೆಯೇ?",
+        "hi": "क्या सीधी धूप रेशमकीटों को नुकसान पहुंचाती है?"
+      },
+      "keywords": {
+        "en": [
+          "sunlight",
+          "light",
+          "heat",
+          "shade"
+        ],
+        "kn": [
+          "ಸೂರ್ಯನ",
+          "ಬೆಳಕು",
+          "ನೆರಳು"
+        ],
+        "hi": [
+          "धूप",
+          "रोशनी",
+          "छाया"
+        ]
+      },
+      "answer": {
+        "en": "Yes, direct sunlight overheats and stresses larvae. Keep the rearing room shaded with gentle diffused light.",
+        "kn": "ಹೌದು, ನೇರ ಬಿಸಿಲು ಹುಳುಗಳಿಗೆ ಹಾನಿಕಾರಕ. ಕೋಣೆಯಲ್ಲಿ ನೆರಳು ಮತ್ತು ಮೃದು ಬೆಳಕು ಇರಲಿ.",
+        "hi": "हां, सीधी धूप से कीटों को अधिक गर्मी और तनाव होता है। कमरा छायादार रखें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "t6",
+      "category": "temperature/humidity",
+      "question": {
+        "en": "Why is ventilation important in the rearing room?",
+        "kn": "ಸಾಕಾಣಿಕೆ ಕೋಣೆಯಲ್ಲಿ ಗಾಳಿಯಾಡುವಿಕೆ ಏಕೆ ಮುಖ್ಯ?",
+        "hi": "पालन कक्ष में वेंटिलेशन क्यों जरूरी है?"
+      },
+      "keywords": {
+        "en": [
+          "ventilation",
+          "airflow",
+          "air",
+          "ammonia"
+        ],
+        "kn": [
+          "ಗಾಳಿಯಾಡುವಿಕೆ",
+          "ಗಾಳಿ"
+        ],
+        "hi": [
+          "वेंटिलेशन",
+          "हवा"
+        ]
+      },
+      "answer": {
+        "en": "Good airflow removes excess heat, moisture, and foul gases, reducing grasserie and flacherie risk.",
+        "kn": "ಉತ್ತಮ ಗಾಳಿಯಾಡುವಿಕೆ ಹೆಚ್ಚುವರಿ ಶಾಖ, ತೇವಾಂಶ ಮತ್ತು ದುರ್ವಾಸನೆಯನ್ನು ಹೊರಹಾಕಿ ರೋಗಗಳನ್ನು ತಡೆಯುತ್ತದೆ.",
+        "hi": "अच्छा वेंटिलेशन अतिरिक्त गर्मी, नमी और दुर्गंध को हटाकर रोगों का खतरा कम करता है।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "hv1",
+      "category": "harvesting",
+      "question": {
+        "en": "How do I know when worms are ready to spin?",
+        "kn": "ಹುಳುಗಳು ನೂಲು ತೆಗೆಯಲು ಸಿದ್ಧವಾಗಿವೆ ಎಂದು ತಿಳಿಯುವುದು ಹೇಗೆ?",
+        "hi": "कैसे जानें कि कीट कताई के लिए तैयार हैं?"
+      },
+      "keywords": {
+        "en": [
+          "ready",
+          "spin",
+          "ripe",
+          "translucent",
+          "chandrike"
+        ],
+        "kn": [
+          "ಸಿದ್ಧ",
+          "ನೂಲು",
+          "ಪಾರದರ್ಶಕ"
+        ],
+        "hi": [
+          "तैयार",
+          "कताई",
+          "पारदर्शी"
+        ]
+      },
+      "answer": {
+        "en": "Ripe worms stop eating, shrink slightly, turn translucent/cream-coloured, and raise their heads looking for support.",
+        "kn": "ಬಲಿತ ಹುಳುಗಳು ತಿನ್ನುವುದನ್ನು ನಿಲ್ಲಿಸಿ ಪಾರದರ್ಶಕವಾಗುತ್ತವೆ ಮತ್ತು ಆಧಾರ ಹುಡುಕಲು ತಲೆ ಎತ್ತುತ್ತವೆ.",
+        "hi": "परिपक्व कीट खाना बंद कर देते हैं, पारदर्शी दिखते हैं और सहारा ढूंढने के लिए सिर उठाते हैं।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "hv2",
+      "category": "harvesting",
+      "question": {
+        "en": "When should I harvest cocoons after mounting?",
+        "kn": "ಚಂದ್ರಿಕೆಗೆ ಹಾಕಿದ ಎಷ್ಟು ದಿನಗಳ ನಂತರ ಗೂಡು ಕೊಯ್ಲು ಮಾಡಬೇಕು?",
+        "hi": "माउंटिंग के कितने दिन बाद कोकून की कटाई करें?"
+      },
+      "keywords": {
+        "en": [
+          "harvest",
+          "days",
+          "cocoon",
+          "pupation",
+          "mounting"
+        ],
+        "kn": [
+          "ಕೊಯ್ಲು",
+          "ದಿನ",
+          "ಗೂಡು"
+        ],
+        "hi": [
+          "कटाई",
+          "दिन",
+          "कोकून"
+        ]
+      },
+      "answer": {
+        "en": "Usually 5 to 6 days after mounting once pupation is complete; check a sample cocoon or consult your sericulture officer.",
+        "kn": "ಸಾಮಾನ್ಯವಾಗಿ ಕೋಶಾವಸ್ಥೆ ಪೂರ್ಣಗೊಂಡ 5 ರಿಂದ 6 ದಿನಗಳ ನಂತರ; ಮಾದರಿ ಗೂಡು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "आमतौर पर प्यूपा बनने के बाद 5 से 6 दिनों में; नमूना कोकून जांचें या रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "hv3",
+      "category": "harvesting",
+      "question": {
+        "en": "How should I grade cocoons before selling?",
+        "kn": "ಮಾರಾಟ ಮಾಡುವ ಮೊದಲು ಗೂಡುಗಳನ್ನು ಹೇಗೆ ವರ್ಗೀಕರಿಸಬೇಕು?",
+        "hi": "बेचने से पहले कोकून की ग्रेडिंग कैसे करें?"
+      },
+      "keywords": {
+        "en": [
+          "grade",
+          "sort",
+          "stained",
+          "flimsy",
+          "double"
+        ],
+        "kn": [
+          "ವರ್ಗೀಕರಿಸಿ",
+          "ಕಲೆ",
+          "ಗೂಡು"
+        ],
+        "hi": [
+          "ग्रेडिंग",
+          "दागदार",
+          "कोकून"
+        ]
+      },
+      "answer": {
+        "en": "Separate good firm cocoons from stained, double, or flimsy cocoons to get a better market price.",
+        "kn": "ಉತ್ತಮ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಪಡೆಯಲು ಕಲೆ ಇರುವ, ಡಬಲ್ ಅಥವಾ ಮೆದು ಗೂಡುಗಳನ್ನು ಉತ್ತಮ ಗೂಡುಗಳಿಂದ ಬೇರ್ಪಡಿಸಿ.",
+        "hi": "बेहतर बाज़ार भाव पाने के लिए अच्छे सख्त कोकून को दागदार, दोहरे या कमजोर कोकून से अलग करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "hv4",
+      "category": "harvesting",
+      "question": {
+        "en": "How should I transport cocoons to the market?",
+        "kn": "ಗೂಡುಗಳನ್ನು ಮಾರುಕಟ್ಟೆಗೆ ಹೇಗೆ ಸಾಗಿಸಬೇಕು?",
+        "hi": "कोकून को बाज़ार तक कैसे ले जाएं?"
+      },
+      "keywords": {
+        "en": [
+          "transport",
+          "crates",
+          "bags",
+          "market"
+        ],
+        "kn": [
+          "ಸಾಗಣೆ",
+          "ಬುಟ್ಟಿ",
+          "ಮಾರುಕಟ್ಟೆ"
+        ],
+        "hi": [
+          "परिवहन",
+          "क्रेट",
+          "बाज़ार"
+        ]
+      },
+      "answer": {
+        "en": "Use airy plastic crates or bamboo baskets; avoid airtight bags that trap heat and moisture.",
+        "kn": "ಗಾಳಿಯಾಡುವ ಪ್ಲಾಸ್ಟಿಕ್ ಕ್ರೇಟ್ ಅಥವಾ ಬಿದಿರಿನ ಬುಟ್ಟಿಗಳನ್ನು ಬಳಸಿ; ಗಾಳಿಯಾಡದ ಚೀಲಗಳನ್ನು ತಪ್ಪಿಸಿ.",
+        "hi": "हवादार प्लास्टिक क्रेट या बांस की टोकरियों का उपयोग करें; हवाबंद बैग से बचें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "hv5",
+      "category": "harvesting",
+      "question": {
+        "en": "What if disease appears right before harvest?",
+        "kn": "ಕೊಯ್ಲಿಗೆ ಸ್ವಲ್ಪ ಮುಂಚೆ ರೋಗ ಕಾಣಿಸಿಕೊಂಡರೆ ಏನು ಮಾಡಬೇಕು?",
+        "hi": "कटाई से ठीक पहले रोग दिखे तो क्या करें?"
+      },
+      "keywords": {
+        "en": [
+          "early harvest",
+          "diseased",
+          "before harvest",
+          "loss"
+        ],
+        "kn": [
+          "ಮುಂಚಿತ ಕೊಯ್ಲು",
+          "ರೋಗ",
+          "ನಷ್ಟ"
+        ],
+        "hi": [
+          "जल्दी कटाई",
+          "रोग",
+          "नुकसान"
+        ]
+      },
+      "answer": {
+        "en": "Isolate sick worms, mount healthy ripe worms promptly, consider earlier sale, and consult your sericulture officer.",
+        "kn": "ರೋಗಪೀಡಿತ ಹುಳುಗಳನ್ನು ಪ್ರತ್ಯೇಕಿಸಿ, ಆರೋಗ್ಯಕರ ಬಲಿತ ಹುಳುಗಳನ್ನು ತಕ್ಷಣ ಚಂದ್ರಿಕೆಗೆ ಹಾಕಿ, ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "बीमार कीटों को अलग करें, स्वस्थ परिपक्व कीटों को तुरंत माउंट करें और रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "hv6",
+      "category": "harvesting",
+      "question": {
+        "en": "How long is a typical silkworm rearing cycle?",
+        "kn": "ಸಾಮಾನ್ಯ ರೇಷ್ಮೆ ಹುಳು ಸಾಕಾಣಿಕೆ ಚಕ್ರ ಎಷ್ಟು ದಿನಗಳು?",
+        "hi": "सामान्य रेशमकीट पालन चक्र कितने दिनों का होता है?"
+      },
+      "keywords": {
+        "en": [
+          "cycle",
+          "duration",
+          "days",
+          "egg to cocoon"
+        ],
+        "kn": [
+          "ಚಕ್ರ",
+          "ದಿನಗಳು",
+          "ಅವಧಿ"
+        ],
+        "hi": [
+          "चक्र",
+          "दिन",
+          "अवधि"
+        ]
+      },
+      "answer": {
+        "en": "Typically around 25 to 30 days from brushing (1st instar) to cocoon harvest, plus ~10 days egg incubation.",
+        "kn": "ಸಾಮಾನ್ಯವಾಗಿ ಬ್ರಶಿಂಗ್‌ನಿಂದ ಕೊಯ್ಲಿನವರೆಗೆ 25 ರಿಂದ 30 ದಿನಗಳು, ಜೊತೆಗೆ ~10 ದಿನ ಮೊಟ್ಟೆ ಕಾವು.",
+        "hi": "आमतौर पर ब्रशिंग से कटाई तक 25 से 30 दिन, तथा लगभग 10 दिन अंडा सेने की अवधि।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "m1",
+      "category": "market prices",
+      "question": {
+        "en": "How do I check today's cocoon market prices?",
+        "kn": "ಇಂದಿನ ಗೂಡು ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸುವುದು?",
+        "hi": "आज के कोकून बाज़ार भाव कैसे देखें?"
+      },
+      "keywords": {
+        "en": [
+          "today",
+          "price",
+          "market",
+          "rate"
+        ],
+        "kn": [
+          "ಇಂದಿನ",
+          "ಬೆಲೆ",
+          "ಮಾರುಕಟ್ಟೆ"
+        ],
+        "hi": [
+          "आज",
+          "भाव",
+          "बाज़ार"
+        ]
+      },
+      "answer": {
+        "en": "Open the Market Prices page, select your cocoon type (Bivoltine, Crossbreed, Multivoltine), and view the latest rates.",
+        "kn": "ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಪುಟವನ್ನು ತೆರೆಯಿರಿ, ನಿಮ್ಮ ಗೂಡಿನ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಇತ್ತೀಚಿನ ದರಗಳನ್ನು ನೋಡಿ.",
+        "hi": "बाज़ार भाव पृष्ठ खोलें, अपना कोकून प्रकार चुनें और नवीनतम दरें देखें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "m2",
+      "category": "market prices",
+      "question": {
+        "en": "How does the sell or wait recommendation work?",
+        "kn": "ಮಾರಾಟ ಅಥವಾ ಕಾಯಿರಿ ಶಿಫಾರಸು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?",
+        "hi": "बेचें या प्रतीक्षा करें सुझाव कैसे काम करता है?"
+      },
+      "keywords": {
+        "en": [
+          "sell",
+          "wait",
+          "recommendation",
+          "average"
+        ],
+        "kn": [
+          "ಮಾರಾಟ",
+          "ಕಾಯಿರಿ",
+          "ಶಿಫಾರಸು"
+        ],
+        "hi": [
+          "बेचें",
+          "प्रतीक्षा",
+          "सुझाव"
+        ]
+      },
+      "answer": {
+        "en": "It compares today's best market price against the 7-day average price for that cocoon type.",
+        "kn": "ಇದು ಇಂದಿನ ಅತ್ಯುತ್ತಮ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಯನ್ನು 7 ದಿನಗಳ ಸರಾಸರಿ ಬೆಲೆಯೊಂದಿಗೆ ಹೋಲಿಸುತ್ತದೆ.",
+        "hi": "यह आज के सर्वोत्तम बाज़ार भाव की तुलना उस कोकून प्रकार के 7-दिन के औसत भाव से करता है।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "m3",
+      "category": "market prices",
+      "question": {
+        "en": "How do I set a cocoon price alert?",
+        "kn": "ಗೂಡು ಬೆಲೆ ಎಚ್ಚರಿಕೆಯನ್ನು ಹೇಗೆ ಹೊಂದಿಸುವುದು?",
+        "hi": "कोकून भाव अलर्ट कैसे सेट करें?"
+      },
+      "keywords": {
+        "en": [
+          "alert",
+          "target",
+          "notification",
+          "price"
+        ],
+        "kn": [
+          "ಎಚ್ಚರಿಕೆ",
+          "ಗುರಿ",
+          "ಬೆಲೆ"
+        ],
+        "hi": [
+          "अलर्ट",
+          "लक्ष्य",
+          "भाव"
+        ]
+      },
+      "answer": {
+        "en": "On Market Prices, scroll to Price Alerts, enter your target ₹/kg and cocoon type, and click Set Alert.",
+        "kn": "ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಪುಟದಲ್ಲಿ ಬೆಲೆ ಎಚ್ಚರಿಕೆಗಳಿಗೆ ಹೋಗಿ, ನಿಮ್ಮ ಗುರಿ ₹/ಕೆಜಿ ನಮೂದಿಸಿ ಮತ್ತು ಎಚ್ಚರಿಕೆ ಹೊಂದಿಸಿ.",
+        "hi": "बाज़ार भाव पृष्ठ पर भाव अलर्ट में अपना लक्ष्य ₹/किग्रा दर्ज करें और अलर्ट सेट करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "m4",
+      "category": "market prices",
+      "question": {
+        "en": "Why does the 7-day forecast say not enough history?",
+        "kn": "7 ದಿನಗಳ ಮುನ್ಸೂಚನೆಯು ಸಾಕಷ್ಟು ಇತಿಹಾಸವಿಲ್ಲ ಎಂದು ಏಕೆ ಹೇಳುತ್ತದೆ?",
+        "hi": "7-दिन का पूर्वानुमान पर्याप्त इतिहास नहीं होने की बात क्यों कहता है?"
+      },
+      "keywords": {
+        "en": [
+          "forecast",
+          "history",
+          "not enough",
+          "mae"
+        ],
+        "kn": [
+          "ಮುನ್ಸೂಚನೆ",
+          "ಇತಿಹಾಸ",
+          "ಸಾಕಷ್ಟು"
+        ],
+        "hi": [
+          "पूर्वानुमान",
+          "इतिहास",
+          "पर्याप्त"
+        ]
+      },
+      "answer": {
+        "en": "Forecasting requires at least 14 stored daily price records for that market and cocoon type so it never invents numbers.",
+        "kn": "ಸಂಖ್ಯೆಗಳನ್ನು ಊಹಿಸದೆ ನಿಖರ ಮುನ್ಸೂಚನೆ ನೀಡಲು ಕನಿಷ್ಠ 14 ದಿನಗಳ ಬೆಲೆ ದಾಖಲೆಗಳು ಅಗತ್ಯವಿದೆ.",
+        "hi": "बिना अनुमानित आंकड़ों के पूर्वानुमान के लिए कम से कम 14 दिनों के संग्रहीत भाव रिकॉर्ड आवश्यक हैं।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "m5",
+      "category": "market prices",
+      "question": {
+        "en": "How is travel cost considered when picking a market?",
+        "kn": "ಮಾರುಕಟ್ಟೆ ಆಯ್ಕೆಮಾಡುವಾಗ ಪ್ರಯಾಣ ವೆಚ್ಚವನ್ನು ಹೇಗೆ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ?",
+        "hi": "बाज़ार चुनते समय यात्रा लागत कैसे गिनी जाती है?"
+      },
+      "keywords": {
+        "en": [
+          "travel",
+          "net price",
+          "distance",
+          "fuel",
+          "cost"
+        ],
+        "kn": [
+          "ಪ್ರಯಾಣ",
+          "ನಿವ್ವಳ",
+          "ದೂರ"
+        ],
+        "hi": [
+          "यात्रा",
+          "शुद्ध भाव",
+          "दूरी"
+        ]
+      },
+      "answer": {
+        "en": "When your village and market coordinates are saved, the app subtracts round-trip transport cost per kg to rank net price.",
+        "kn": "ನಿಮ್ಮ ಗ್ರಾಮ ಮತ್ತು ಮಾರುಕಟ್ಟೆ ನಿರ್ದೇಶಾಂಕಗಳು ಇದ್ದಾಗ, ನಿವ್ವಳ ಬೆಲೆಗಾಗಿ ರೌಂಡ್-ಟ್ರಿಪ್ ಸಾಗಣೆ ವೆಚ್ಚವನ್ನು ಕಳೆಯಲಾಗುತ್ತದೆ.",
+        "hi": "जब आपके गाँव और बाज़ार के निर्देशांक सहेजे जाते हैं, तो शुद्ध भाव के लिए आने-जाने की परिवहन लागत घटाई जाती है।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "a1",
+      "category": "app usage",
+      "question": {
+        "en": "How do I scan a silkworm photo for disease?",
+        "kn": "ರೋಗಕ್ಕಾಗಿ ರೇಷ್ಮೆ ಹುಳು ಫೋಟೋವನ್ನು ಹೇಗೆ ಸ್ಕ್ಯಾನ್ ಮಾಡುವುದು?",
+        "hi": "रोग के लिए रेशमकीट की फ़ोटो कैसे स्कैन करें?"
+      },
+      "keywords": {
+        "en": [
+          "scan",
+          "upload",
+          "detect",
+          "photo",
+          "camera"
+        ],
+        "kn": [
+          "ಸ್ಕ್ಯಾನ್",
+          "ಅಪ್‌ಲೋಡ್",
+          "ಫೋಟೋ"
+        ],
+        "hi": [
+          "स्कैन",
+          "अपलोड",
+          "फ़ोटो"
+        ]
+      },
+      "answer": {
+        "en": "Go to Detect Disease, upload a clear well-lit photo of the larva, and click Detect Disease Now.",
+        "kn": "ರೋಗ ಪತ್ತೆ ಪುಟಕ್ಕೆ ಹೋಗಿ, ಸ್ಪಷ್ಟ ಬೆಳಕಿರುವ ಫೋಟೋ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ರೋಗ ಪತ್ತೆ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+        "hi": "रोग पहचान पृष्ठ पर जाएं, स्पष्ट रोशनी वाली फ़ोटो अपलोड करें और अभी रोग पहचानें पर क्लिक करें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "a2",
+      "category": "app usage",
+      "question": {
+        "en": "Why did the app ask me to retake the photo?",
+        "kn": "ಫೋಟೋವನ್ನು ಮತ್ತೆ ತೆಗೆಯಲು ಆ್ಯಪ್ ಏಕೆ ಕೇಳಿತು?",
+        "hi": "ऐप ने फ़ोटो दोबारा लेने के लिए क्यों कहा?"
+      },
+      "keywords": {
+        "en": [
+          "retake",
+          "blurry",
+          "dark",
+          "confidence",
+          "quality"
+        ],
+        "kn": [
+          "ಮತ್ತೆ",
+          "ಮಸುಕು",
+          "ಕತ್ತಲೆ"
+        ],
+        "hi": [
+          "दोबारा",
+          "धुंधली",
+          "अंधेरी"
+        ]
+      },
+      "answer": {
+        "en": "The photo was too blurry, dark, small, or low-confidence. Take a closer, sharp photo in good light.",
+        "kn": "ಚಿತ್ರ ತುಂಬಾ ಮಸುಕು, ಕತ್ತಲೆ, ಚಿಕ್ಕದಾಗಿತ್ತು ಅಥವಾ ವಿಶ್ವಾಸ ಕಡಿಮೆಯಾಗಿತ್ತು. ಉತ್ತಮ ಬೆಳಕಿನಲ್ಲಿ ಹತ್ತಿರದಿಂದ ತೆಗೆಯಿರಿ.",
+        "hi": "फ़ोटो बहुत धुंधली, अंधेरी, छोटी या कम विश्वसनीय थी। अच्छी रोशनी में पास से स्पष्ट फ़ोटो लें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "a3",
+      "category": "app usage",
+      "question": {
+        "en": "How do I change the app language to Kannada or Hindi?",
+        "kn": "ಆ್ಯಪ್ ಭಾಷೆಯನ್ನು ಕನ್ನಡ ಅಥವಾ ಹಿಂದಿಗೆ ಬದಲಾಯಿಸುವುದು ಹೇಗೆ?",
+        "hi": "ऐप की भाषा कन्नड़ या हिंदी में कैसे बदलें?"
+      },
+      "keywords": {
+        "en": [
+          "language",
+          "kannada",
+          "hindi",
+          "english",
+          "switch"
+        ],
+        "kn": [
+          "ಭಾಷೆ",
+          "ಕನ್ನಡ",
+          "ಹಿಂದಿ"
+        ],
+        "hi": [
+          "भाषा",
+          "कन्नड़",
+          "हिंदी"
+        ]
+      },
+      "answer": {
+        "en": "Use the Language dropdown in the top navigation bar to switch between English, ಕನ್ನಡ, and हिंदी.",
+        "kn": "ಮೇಲಿನ ನ್ಯಾವಿಗೇಷನ್ ಬಾರ್‌ನಲ್ಲಿರುವ ಭಾಷೆ ಡ್ರಾಪ್‌ಡೌನ್ ಬಳಸಿ English, ಕನ್ನಡ ಮತ್ತು हिंदी ನಡುವೆ ಬದಲಾಯಿಸಿ.",
+        "hi": "शीर्ष नेविगेशन बार में भाषा ड्रॉपडाउन से English, ಕನ್ನಡ और हिंदी के बीच बदलें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "a4",
+      "category": "app usage",
+      "question": {
+        "en": "How do I add and track a farm batch?",
+        "kn": "ಕೃಷಿ ತಂಡವನ್ನು ಸೇರಿಸುವುದು ಮತ್ತು ಟ್ರ್ಯಾಕ್ ಮಾಡುವುದು ಹೇಗೆ?",
+        "hi": "खेत बैच कैसे जोड़ें और ट्रैक करें?"
+      },
+      "keywords": {
+        "en": [
+          "batch",
+          "schedule",
+          "add",
+          "farm",
+          "stage"
+        ],
+        "kn": [
+          "ತಂಡ",
+          "ವೇಳಾಪಟ್ಟಿ",
+          "ಸೇರಿಸಿ"
+        ],
+        "hi": [
+          "बैच",
+          "अनुसूची",
+          "जोड़ें"
+        ]
+      },
+      "answer": {
+        "en": "Open Farm Schedule, enter your batch name, current stage, and start date, then click Add Batch.",
+        "kn": "ಕೃಷಿ ವೇಳಾಪಟ್ಟಿ ತೆರೆಯಿರಿ, ತಂಡದ ಹೆಸರು, ಪ್ರಸ್ತುತ ಹಂತ ಮತ್ತು ಪ್ರಾರಂಭ ದಿನಾಂಕ ನಮೂದಿಸಿ ತಂಡ ಸೇರಿಸಿ.",
+        "hi": "खेत अनुसूची खोलें, बैच नाम, वर्तमान चरण और प्रारंभ तिथि दर्ज कर बैच जोड़ें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "a5",
+      "category": "app usage",
+      "question": {
+        "en": "Where can I see the stage-to-harvest rearing roadmap?",
+        "kn": "ಹಂತದಿಂದ ಕೊಯ್ಲಿನವರೆಗಿನ ಸಾಕಾಣಿಕೆ ಮಾರ್ಗನಕ್ಷೆಯನ್ನು ಎಲ್ಲಿ ನೋಡಬಹುದು?",
+        "hi": "चरण से कटाई तक का पालन रोडमैप कहां देखें?"
+      },
+      "keywords": {
+        "en": [
+          "roadmap",
+          "rearing guide",
+          "timeline",
+          "today"
+        ],
+        "kn": [
+          "ಮಾರ್ಗನಕ್ಷೆ",
+          "ವೇಳಾಪಟ್ಟಿ",
+          "ಇಂದು"
+        ],
+        "hi": [
+          "रोडमैप",
+          "समयरेखा",
+          "आज"
+        ]
+      },
+      "answer": {
+        "en": "On Farm Schedule, click Stage-to-Harvest Roadmap to view the timeline, Today marker, and daily tasks.",
+        "kn": "ಕೃಷಿ ವೇಳಾಪಟ್ಟಿಯಲ್ಲಿ ಹಂತದಿಂದ ಕೊಯ್ಲು ಮಾರ್ಗನಕ್ಷೆ ಕ್ಲಿಕ್ ಮಾಡಿ ಟೈಮ್‌ಲೈನ್ ಮತ್ತು ದೈನಂದಿನ ಕಾರ್ಯಗಳನ್ನು ನೋಡಿ.",
+        "hi": "खेत अनुसूची में चरण-से-कटाई रोडमैप पर क्लिक करके समयरेखा और दैनिक कार्य देखें।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    },
+    {
+      "id": "a6",
+      "category": "app usage",
+      "question": {
+        "en": "How does the outbreak map protect farmer privacy?",
+        "kn": "ಪ್ರಕೋಪ ನಕ್ಷೆಯು ರೈತರ ಗೌಪ್ಯತೆಯನ್ನು ಹೇಗೆ ರಕ್ಷಿಸುತ್ತದೆ?",
+        "hi": "प्रकोप मानचित्र किसान की गोपनीयता कैसे सुरक्षित रखता है?"
+      },
+      "keywords": {
+        "en": [
+          "outbreak",
+          "map",
+          "privacy",
+          "anonymised"
+        ],
+        "kn": [
+          "ಪ್ರಕೋಪ",
+          "ನಕ್ಷೆ",
+          "ಗೌಪ್ಯತೆ"
+        ],
+        "hi": [
+          "प्रकोप",
+          "मानचित्र",
+          "गोपनीयता"
+        ]
+      },
+      "answer": {
+        "en": "It shows only village/taluk totals with at least 3 reports and never displays farmer names or exact coordinates.",
+        "kn": "ಇದು ಕನಿಷ್ಠ 3 ವರದಿಗಳಿರುವ ಗ್ರಾಮ/ತಾಲೂಕು ಒಟ್ಟು ಸಂಖ್ಯೆಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ; ಹೆಸರು ಅಥವಾ ನಿಖರ ಸ್ಥಳ ತೋರಿಸುವುದಿಲ್ಲ.",
+        "hi": "यह कम से कम 3 रिपोर्ट वाले गाँव/तालुका के कुल आँकड़े ही दिखाता है; नाम या सटीक स्थान नहीं दिखाता।"
+      },
+      "source": "Central Silk Board / Seric AI Offline Knowledge Base",
+      "verified": false
+    }
+  ]
+}

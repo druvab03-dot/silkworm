@@ -174,3 +174,11 @@ MIN_PRICE_HISTORY_DAYS = 14    # minimum stored history days required before for
 # --- Seric AI Phase 8: Outbreak Map config (do not change existing settings) ---
 OUTBREAK_WINDOW_DAYS = 30      # rolling window in days for diseased detection aggregation
 OUTBREAK_MIN_COUNT = 3         # hide areas below this count for privacy
+
+# --- Seric AI Phase 10: Offline Chatbot config (do not change existing settings) ---
+CHATBOT_MIN_SCORE = 0.15       # minimum similarity score before returning fallback
+
+# --- Seric AI YOLO Model Switch (Step 3) ---
+DISEASE_MODEL_FILE = BASE_DIR / 'ml_model' / 'disease_model.pt'
+YOLO_CONF_THRESHOLD = 0.45             # provisional YOLO detection confidence threshold
+RETAKE_CONFIDENCE_THRESHOLD = 0.30     # confidence below this (30%) triggers retake

@@ -11,6 +11,7 @@ urlpatterns = [
     path('api/treatment/', include('treatment.urls')),
     path('api/market/', include('market_prices.urls')),
     path('api/chat/', include('chatbot.urls')),
+    path('api/chatbot/', include('chatbot.v2_urls')),
 ]
 
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

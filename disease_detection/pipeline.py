@@ -16,13 +16,13 @@ from . import quality
 from . import fusion
 from .views import predict_disease   # do NOT modify predict_disease
 
-MODEL_FILE      = getattr(settings, 'MODEL_FILE',      settings.BASE_DIR / 'ml_model' / 'silkworm_model.pth')
+MODEL_FILE      = getattr(settings, 'DISEASE_MODEL_FILE', settings.BASE_DIR / 'ml_model' / 'disease_model.pt')
 GATE_MODEL_FILE = getattr(settings, 'GATE_MODEL_FILE', settings.BASE_DIR / 'ml_model' / 'gate_model.pth')
 
 _503_MSG = {
-    'en': 'Disease detection model is temporarily unavailable. Please try again later.',
-    'kn': 'ರೋಗ ಪತ್ತೆ ಮಾಡ್ಲ್ ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.',
-    'hi': 'रोग जाँच मॉडल अस्थायी रूप से अनुपलब्ध है। कृपया बाद में पुनः प्रयास करें।',
+    'en': 'AI model could not be loaded on this computer',
+    'kn': 'ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ AI ಮಾಡೆಲ್ ಅನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ',
+    'hi': 'इस कंप्यूटर पर AI मॉडल लोड नहीं किया जा सका',
 }
 
 _RETAKE_MSG = {
@@ -96,8 +96,8 @@ def run(image_path: str, lang: str = 'en', symptoms: list = None) -> dict:
         except Exception:
             pass   # gate model failure is non-fatal; proceed to stage 3
 
-    # --- Stage 3: Main ResNet model ---
-    model_path = str(MODEL_FILE)
+    # --- Stage 3: Main YOLO model ---
+    model_path = str(getattr(settings, 'DISEASE_MODEL_FILE', MODEL_FILE))
     if not os.path.isfile(model_path):
         return {
             'status': 'error',
@@ -114,7 +114,6 @@ def run(image_path: str, lang: str = 'en', symptoms: list = None) -> dict:
     try:
         result = predict_disease(image_path)
         if result.get('disease') == 'unknown':
-            # predict_disease itself caught an exception (likely torch load failure)
             return {
                 'status': 'error',
                 'http_status': 503,
@@ -127,12 +126,26 @@ def run(image_path: str, lang: str = 'en', symptoms: list = None) -> dict:
                 }
             }
 
-        # Check ResNet confidence threshold (low confidence -> retake)
+        if result.get('disease') == 'not_silkworm':
+            return {
+                'status': 'not_silkworm',
+                'http_status': 200,
+                'payload': {
+                    'status': 'not_silkworm',
+                    'message': _NOT_SILKWORM_MSG[lang],
+                    'message_en': _NOT_SILKWORM_MSG['en'],
+                    'message_kn': _NOT_SILKWORM_MSG['kn'],
+                    'message_hi': _NOT_SILKWORM_MSG['hi'],
+                    'reasons': ['No silkworm detected in image'],
+                    'quality_score': q['score'],
+                    'boxes': result.get('boxes', 0),
+                }
+            }
+
+        # Check YOLO top confidence threshold (low confidence -> retake)
         conf = float(result.get('confidence', 0.0))
-        thresh = getattr(settings, 'RETAKE_THRESHOLD', 0.55)
+        thresh = float(getattr(settings, 'RETAKE_CONFIDENCE_THRESHOLD', 0.30))
         conf_min = thresh if thresh > 1.0 else (thresh * 100.0)
-        if conf_min < 50.0:
-            conf_min = 55.0  # sensible minimum for binary classifier
 
         if conf < conf_min:
             return {
@@ -165,6 +178,7 @@ def run(image_path: str, lang: str = 'en', symptoms: list = None) -> dict:
                 'precautions': fusion_data['precautions'],
                 'general_precautions': fusion_data['general_precautions'],
                 'disclaimer': fusion_data['disclaimer'],
+                'status_message': fusion_data.get('status_message', ''),
             })
 
         return {'status': 'ok', 'http_status': 200, 'payload': result}

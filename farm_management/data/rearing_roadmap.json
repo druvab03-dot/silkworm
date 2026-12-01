@@ -1,0 +1,435 @@
+{
+  "source": "Central Silk Board / Karnataka Sericulture Guidance (Unverified)",
+  "verified": false,
+  "disclaimer": {
+    "en": "Unverified rearing guidance. Always consult your sericulture officer for local conditions.",
+    "kn": "ಪರಿಶೀಲಿಸಲ್ಪಡದ ಸಾಕಾಣಿಕೆ ಮಾರ್ಗದರ್ಶಿ. ಸ್ಥಳೀಯ ಪರಿಸ್ಥಿತಿಗಳಿಗೆ ಯಾವಾಗಲೂ ನಿಮ್ಮ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "अपुष्ट पालन मार्गदर्शन। स्थानीय परिस्थितियों के लिए हमेशा अपने रेशम अधिकारी से परामर्श करें।"
+  },
+  "stages": [
+    {
+      "id": "egg",
+      "name": { "en": "Egg Stage", "kn": "ಮೊಟ್ಟೆ ಹಂತ", "hi": "अंडा चरण" },
+      "typical_duration_days": 10,
+      "temperature_range": "24-26°C",
+      "humidity_range": "75-80%",
+      "feeding": {
+        "feeds_per_day": 0,
+        "leaf_guidance": {
+          "en": "No feeding during egg incubation. Keep eggs in a clean, ventilated chamber.",
+          "kn": "ಮೊಟ್ಟೆ ಕಾವು ಸಮಯದಲ್ಲಿ ಆಹಾರವಿಲ್ಲ. ಮೊಟ್ಟೆಗಳನ್ನು ಸ್ವಚ್ಛ, ಗಾಳಿಯಾಡುವ ಕೋಣೆಯಲ್ಲಿಡಿ.",
+          "hi": "अंडा सेने के दौरान कोई भोजन नहीं। अंडों को साफ और हवादार कक्ष में रखें।"
+        }
+      },
+      "moulting_care": {
+        "en": "Not applicable. Use black-boxing when eggs turn blue-grey for uniform hatching; consult your sericulture officer if hatching is delayed.",
+        "kn": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ. ಏಕರೂಪದ ಮೊಟ್ಟೆ ಒಡೆಯುವಿಕೆಗೆ ಬ್ಲಾಕ್-ಬಾಕ್ಸಿಂಗ್ ಬಳಸಿ; ವಿಳಂಬವಾದರೆ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "लागू नहीं। एकसमान हैचिंग के लिए ब्लैक-बॉक्सिंग करें; देरी होने पर रेशम अधिकारी से परामर्श करें।"
+      },
+      "spraying_disinfection_schedule": {
+        "en": "Complete room and tray disinfection 3 days before hatching; consult your sericulture officer for approved schedules.",
+        "kn": "ಮೊಟ್ಟೆ ಒಡೆಯುವ 3 ದಿನಗಳ ಮೊದಲು ಕೋಣೆ ಮತ್ತು ತಟ್ಟೆ ಸೋಂಕುನಿವಾರಣೆ ಪೂರ್ಣಗೊಳಿಸಿ; ಅನುಮೋದಿತ ವೇಳಾಪಟ್ಟಿಗೆ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "हैचिंग से 3 दिन पहले कक्ष और ट्रे कीटाणुशोधन पूरा करें; अनुमोदित समय-सारणी के लिए रेशम अधिकारी से परामर्श करें।"
+      },
+      "bed_cleaning_schedule": {
+        "en": "Prepare clean paraffin paper and feather brushes before brushing.",
+        "kn": "ಬ್ರಶಿಂಗ್‌ಗೆ ಮೊದಲು ಸ್ವಚ್ಛ ಪ್ಯಾರಾಫಿನ್ ಕಾಗದ ಮತ್ತು ಗರಿ ಬ್ರಷ್ ಸಿದ್ಧಪಡಿಸಿ.",
+        "hi": "ब्रशिंग से पहले साफ पैराफिन पेपर और पंख ब्रश तैयार करें।"
+      },
+      "dos": {
+        "en": ["Use certified disease-free eggs (DFLs)", "Keep away from direct sunlight and ants"],
+        "kn": ["ಪ್ರಮಾಣೀಕೃತ ರೋಗಮುಕ್ತ ಮೊಟ್ಟೆಗಳನ್ನು (DFLs) ಬಳಸಿ", "ನೇರ ಬಿಸಿಲು ಮತ್ತು ಇರುವೆಗಳಿಂದ ದೂರವಿಡಿ"],
+        "hi": ["प्रमाणित रोग-मुक्त अंडे (DFLs) उपयोग करें", "सीधी धूप और चींटियों से दूर रखें"]
+      },
+      "donts": {
+        "en": ["Do not expose eggs to smoke or pesticides", "Do not handle eggs with bare wet hands"],
+        "kn": ["ಮೊಟ್ಟೆಗಳನ್ನು ಹೊಗೆ ಅಥವಾ ಕೀಟನಾಶಕಗಳಿಗೆ ಒಡ್ಡಬೇಡಿ", "ಒದ್ದೆ ಕೈಗಳಿಂದ ಮೊಟ್ಟೆಗಳನ್ನು ಮುಟ್ಟಬೇಡಿ"],
+        "hi": ["अंडों को धुएं या कीटनाशकों के संपर्क में न लाएं", "गीले हाथों से अंडों को न छुएं"]
+      },
+      "common_risks": {
+        "en": "Uneven hatching or desiccation if humidity drops.",
+        "kn": "ಆರ್ದ್ರತೆ ಕಡಿಮೆಯಾದರೆ ಅಸಮಾನ ಮೊಟ್ಟೆ ಒಡೆಯುವಿಕೆ.",
+        "hi": "नमी कम होने पर असमान हैचिंग या सूखना।"
+      },
+      "disease_check_timing": {
+        "en": "Inspect egg sheets daily for discolouration or fungal growth.",
+        "kn": "ಬಣ್ಣ ಬದಲಾವಣೆ ಅಥವಾ ಶಿಲೀಂಧ್ರಕ್ಕಾಗಿ ಪ್ರತಿದಿನ ಮೊಟ್ಟೆ ಹಾಳೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "hi": "रंग बदलने या फफूंद के लिए प्रतिदिन अंडा शीट की जांच करें।"
+      },
+      "next_stage": "instar_1",
+      "source": "Central Silk Board / Karnataka Sericulture Guidance",
+      "verified": false
+    },
+    {
+      "id": "instar_1",
+      "name": { "en": "1st Instar", "kn": "1ನೇ ಇನ್‌ಸ್ಟಾರ್", "hi": "1वां इनस्टार" },
+      "typical_duration_days": 3,
+      "temperature_range": "27-28°C",
+      "humidity_range": "85%",
+      "feeding": {
+        "feeds_per_day": 4,
+        "leaf_guidance": {
+          "en": "Feed finely chopped tender top mulberry leaves 4 times daily.",
+          "kn": "ದಿನಕ್ಕೆ 4 ಬಾರಿ ಸಣ್ಣದಾಗಿ ಕತ್ತರಿಸಿದ ಎಳೆಯ ಮೇಲ್ಭಾಗದ ಹಿಪ್ಪುನೇರಳೆ ಎಲೆಗಳನ್ನು ನೀಡಿ.",
+          "hi": "दिन में 4 बार बारीक कटी कोमल ऊपरी शहतूत की पत्तियां खिलाएं।"
+        }
+      },
+      "moulting_care": {
+        "en": "Stop feeding when larvae settle for 1st moult; keep beds dry and undisturbed.",
+        "kn": "1ನೇ ಪೊರೆ ಕಳಚಲು ಹುಳುಗಳು ನಿಂತಾಗ ಆಹಾರ ನಿಲ್ಲಿಸಿ; ಹಾಸಿಗೆ ಒಣಗಿರಲಿ.",
+        "hi": "पहले मोल्ट के लिए लार्वा के स्थिर होने पर भोजन बंद करें; बिस्तर सूखा रखें।"
+      },
+      "spraying_disinfection_schedule": {
+        "en": "Dust approved bed disinfectant at moult-out as advised; consult your sericulture officer.",
+        "kn": "ಪೊರೆ ಕಳಚಿದ ನಂತರ ಸಲಹೆಯಂತೆ ಅನುಮೋದಿತ ಹಾಸಿಗೆ ಪುಡಿ ಸಿಂಪಡಿಸಿ; ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "मोल्ट के बाद सलाह अनुसार अनुमोदित बिस्तर कीटाणुनाशक छिड़कें; रेशम अधिकारी से परामर्श करें।"
+      },
+      "bed_cleaning_schedule": {
+        "en": "Clean bed once before entering 1st moult using fine mesh.",
+        "kn": "1ನೇ ಪೊರೆ ಕಳಚುವ ಮೊದಲು ಸೂಕ್ಷ್ಮ ಬಲೆ ಬಳಸಿ ಒಮ್ಮೆ ಹಾಸಿಗೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+        "hi": "पहले मोल्ट से पहले बारीक जाली से एक बार बिस्तर साफ करें।"
+      },
+      "dos": {
+        "en": ["Maintain warm, humid chawki conditions", "Spread larvae evenly"],
+        "kn": ["ಬೆಚ್ಚಗಿನ, ತೇವಾಂಶಯುಕ್ತ ಚಾಕಿ ಪರಿಸ್ಥಿತಿ ಕಾಪಾಡಿ", "ಹುಳುಗಳನ್ನು ಸಮನಾಗಿ ಹರಡಿ"],
+        "hi": ["गर्म और नम चाकी स्थिति बनाए रखें", "लार्वा को समान रूप से फैलाएं"]
+      },
+      "donts": {
+        "en": ["Do not feed coarse or dusty leaves", "Do not disturb moulting worms"],
+        "kn": ["ಒರಟಾದ ಅಥವಾ ಧೂಳಿನ ಎಲೆಗಳನ್ನು ನೀಡಬೇಡಿ", "ಪೊರೆ ಕಳಚುವ ಹುಳುಗಳಿಗೆ ತೊಂದರೆ ನೀಡಬೇಡಿ"],
+        "hi": ["कठोर या धूल भरी पत्तियां न खिलाएं", "मोल्टिंग कीटों को परेशान न करें"]
+      },
+      "common_risks": {
+        "en": "Desiccation or uneven growth if leaf size is too large.",
+        "kn": "ಎಲೆ ಗಾತ್ರ ದೊಡ್ಡದಿದ್ದರೆ ಅಸಮಾನ ಬೆಳವಣಿಗೆ.",
+        "hi": "पत्ती का आकार बड़ा होने पर सूखना या असमान वृद्धि।"
+      },
+      "disease_check_timing": {
+        "en": "Check at each feeding for sluggish or non-feeding ants.",
+        "kn": "ಪ್ರತಿ ಆಹಾರದ ಸಮಯದಲ್ಲಿ ನಿಧಾನವಾಗಿರುವ ಹುಳುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "hi": "प्रत्येक भोजन के समय सुस्त या न खाने वाले लार्वा की जांच करें।"
+      },
+      "next_stage": "instar_2",
+      "source": "Central Silk Board / Karnataka Sericulture Guidance",
+      "verified": false
+    },
+    {
+      "id": "instar_2",
+      "name": { "en": "2nd Instar", "kn": "2ನೇ ಇನ್‌ಸ್ಟಾರ್", "hi": "2वां इनस्टार" },
+      "typical_duration_days": 3,
+      "temperature_range": "26-27°C",
+      "humidity_range": "80-85%",
+      "feeding": {
+        "feeds_per_day": 4,
+        "leaf_guidance": {
+          "en": "Feed chopped tender-to-medium leaves 4 times daily.",
+          "kn": "ದಿನಕ್ಕೆ 4 ಬಾರಿ ಕತ್ತರಿಸಿದ ಎಳೆಯ-ಮಧ್ಯಮ ಎಲೆಗಳನ್ನು ನೀಡಿ.",
+          "hi": "दिन में 4 बार कटी हुई कोमल-मध्यम पत्तियां खिलाएं।"
+        }
+      },
+      "moulting_care": {
+        "en": "Resume feeding only after 90%+ worms complete 2nd moult.",
+        "kn": "90%+ ಹುಳುಗಳು 2ನೇ ಪೊರೆ ಕಳಚಿದ ನಂತರವೇ ಆಹಾರ ಪುನರಾರಂಭಿಸಿ.",
+        "hi": "90%+ कीटों के दूसरा मोल्ट पूरा करने के बाद ही भोजन शुरू करें।"
+      },
+      "spraying_disinfection_schedule": {
+        "en": "Apply approved bed disinfectant after 2nd moult; consult your sericulture officer.",
+        "kn": "2ನೇ ಪೊರೆ ಕಳಚಿದ ನಂತರ ಅನುಮೋದಿತ ಹಾಸಿಗೆ ಪುಡಿ ಬಳಸಿ; ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "दूसरे मोल्ट के बाद अनुमोदित बिस्तर कीटाणुनाशक लगाएं; रेशम अधिकारी से परामर्श करें।"
+      },
+      "bed_cleaning_schedule": {
+        "en": "Clean bed on Day 2 and before 2nd moult.",
+        "kn": "2ನೇ ದಿನ ಮತ್ತು 2ನೇ ಪೊರೆ ಕಳಚುವ ಮೊದಲು ಹಾಸಿಗೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+        "hi": "दूसरे दिन और दूसरे मोल्ट से पहले बिस्तर साफ करें।"
+      },
+      "dos": {
+        "en": ["Increase tray spacing as worms grow", "Keep air circulation gentle"],
+        "kn": ["ಹುಳುಗಳು ಬೆಳೆದಂತೆ ತಟ್ಟೆ ಸ್ಥಳ ಹೆಚ್ಚಿಸಿ", "ಸೌಮ್ಯ ಗಾಳಿಯಾಡುವಿಕೆ ಇರಲಿ"],
+        "hi": ["कीट बढ़ने पर ट्रे की जगह बढ़ाएं", "हल्का वायु प्रवाह बनाए रखें"]
+      },
+      "donts": {
+        "en": ["Do not overcrowd trays", "Do not feed wet leaves"],
+        "kn": ["ತಟ್ಟೆಗಳಲ್ಲಿ ಕಿಕ್ಕಿರಿದು ತುಂಬಬೇಡಿ", "ಒದ್ದೆ ಎಲೆಗಳನ್ನು ನೀಡಬೇಡಿ"],
+        "hi": ["ट्रे में अधिक भीड़ न करें", "गीली पत्तियां न खिलाएं"]
+      },
+      "common_risks": {
+        "en": "Early chawki diseases from damp beds.",
+        "kn": "ತೇವವಾದ ಹಾಸಿಗೆಯಿಂದ ಚಾಕಿ ರೋಗಗಳು.",
+        "hi": "नम बिस्तर से प्रारंभिक चाकी रोग।"
+      },
+      "disease_check_timing": {
+        "en": "Inspect daily during bed cleaning for weak or discoloured larvae.",
+        "kn": "ಹಾಸಿಗೆ ಸ್ವಚ್ಛಗೊಳಿಸುವಾಗ ದುರ್ಬಲ ಹುಳುಗಳನ್ನು ಪ್ರತಿದಿನ ಪರಿಶೀಲಿಸಿ.",
+        "hi": "बिस्तर सफाई के दौरान कमजोर लार्वा की प्रतिदिन जांच करें।"
+      },
+      "next_stage": "instar_3",
+      "source": "Central Silk Board / Karnataka Sericulture Guidance",
+      "verified": false
+    },
+    {
+      "id": "instar_3",
+      "name": { "en": "3rd Instar", "kn": "3ನೇ ಇನ್‌ಸ್ಟಾರ್", "hi": "3वां इनस्टार" },
+      "typical_duration_days": 3,
+      "temperature_range": "25-26°C",
+      "humidity_range": "75-80%",
+      "feeding": {
+        "feeds_per_day": 4,
+        "leaf_guidance": {
+          "en": "Feed coarsely chopped medium mulberry leaves 4 times daily.",
+          "kn": "ದಿನಕ್ಕೆ 4 ಬಾರಿ ಮಧ್ಯಮ ಗಾತ್ರದ ಕತ್ತರಿಸಿದ ಎಲೆಗಳನ್ನು ನೀಡಿ.",
+          "hi": "दिन में 4 बार मोटी कटी मध्यम पत्तियां खिलाएं।"
+        }
+      },
+      "moulting_care": {
+        "en": "Ensure dry bed and good ventilation during 3rd moult.",
+        "kn": "3ನೇ ಪೊರೆ ಕಳಚುವಾಗ ಒಣ ಹಾಸಿಗೆ ಮತ್ತು ಉತ್ತಮ ಗಾಳಿಯಾಡುವಿಕೆ ಇರಲಿ.",
+        "hi": "तीसरे मोल्ट के दौरान सूखा बिस्तर और अच्छा वेंटिलेशन रखें।"
+      },
+      "spraying_disinfection_schedule": {
+        "en": "Dust approved disinfectant at moult-out; consult your sericulture officer.",
+        "kn": "ಪೊರೆ ಕಳಚಿದ ನಂತರ ಅನುಮೋದಿತ ಸೋಂಕುನಿವಾರಕ ಸಿಂಪಡಿಸಿ; ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "मोल्ट के बाद अनुमोदित कीटाणुनाशक छिड़कें; रेशम अधिकारी से परामर्श करें।"
+      },
+      "bed_cleaning_schedule": {
+        "en": "Clean bed daily using cleaning nets.",
+        "kn": "ಸ್ವಚ್ಛಗೊಳಿಸುವ ಬಲೆ ಬಳಸಿ ಪ್ರತಿದಿನ ಹಾಸಿಗೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+        "hi": "सफाई जाली से प्रतिदिन बिस्तर साफ करें।"
+      },
+      "dos": {
+        "en": ["Provide adequate tray space", "Maintain steady ventilation"],
+        "kn": ["ಸಾಕಷ್ಟು ತಟ್ಟೆ ಸ್ಥಳ ಒದಗಿಸಿ", "ಸ್ಥಿರ ಗಾಳಿಯಾಡುವಿಕೆ ಕಾಪಾಡಿ"],
+        "hi": ["पर्याप्त ट्रे स्थान दें", "स्थिर वेंटिलेशन बनाए रखें"]
+      },
+      "donts": {
+        "en": ["Do not feed wilted or fermented leaves", "Do not skip bed cleaning"],
+        "kn": ["ಬಾಡಿದ ಅಥವಾ ಹುದುಗಿದ ಎಲೆಗಳನ್ನು ನೀಡಬೇಡಿ", "ಹಾಸಿಗೆ ಸ್ವಚ್ಛತೆಯನ್ನು ತಪ್ಪಿಸಬೇಡಿ"],
+        "hi": ["मुरझाई या सड़ी पत्तियां न खिलाएं", "बिस्तर सफाई न छोड़ें"]
+      },
+      "common_risks": {
+        "en": "Flacherie or grasserie if ventilation is poor.",
+        "kn": "ಗಾಳಿಯಾಡುವಿಕೆ ಕಡಿಮೆಯಾದರೆ ಫ್ಲ್ಯಾಚೆರಿ ಅಥವಾ ಗ್ರಾಸ್ಸೆರಿ.",
+        "hi": "खराब वेंटिलेशन होने पर फ्लैचेरी या घसेरी।"
+      },
+      "disease_check_timing": {
+        "en": "Check daily before morning feeding; isolate any swollen or soft larvae.",
+        "kn": "ಬೆಳಗಿನ ಆಹಾರದ ಮೊದಲು ಪ್ರತಿದಿನ ಪರಿಶೀಲಿಸಿ; ಊದಿಕೊಂಡ ಹುಳುಗಳನ್ನು ಪ್ರತ್ಯೇಕಿಸಿ.",
+        "hi": "सुबह के भोजन से पहले प्रतिदिन जांचें; सूजे हुए लार्वा को अलग करें।"
+      },
+      "next_stage": "instar_4",
+      "source": "Central Silk Board / Karnataka Sericulture Guidance",
+      "verified": false
+    },
+    {
+      "id": "instar_4",
+      "name": { "en": "4th Instar", "kn": "4ನೇ ಇನ್‌ಸ್ಟಾರ್", "hi": "4वां इनस्टार" },
+      "typical_duration_days": 4,
+      "temperature_range": "24-25°C",
+      "humidity_range": "70-75%",
+      "feeding": {
+        "feeds_per_day": 3,
+        "leaf_guidance": {
+          "en": "Feed whole or shoot-harvested mature healthy leaves 3-4 times daily.",
+          "kn": "ದಿನಕ್ಕೆ 3-4 ಬಾರಿ ಪೂರ್ಣ ಅಥವಾ ರೆಂಬೆ ಕತ್ತರಿಸಿದ ಬಲಿತ ಎಲೆಗಳನ್ನು ನೀಡಿ.",
+          "hi": "दिन में 3-4 बार पूरी या टहनी सहित परिपक्व पत्तियां खिलाएं।"
+        }
+      },
+      "moulting_care": {
+        "en": "Prepare for the 4th (longest) moult; keep beds dry and avoid sudden temperature drops.",
+        "kn": "4ನೇ ಪೊರೆ ಕಳಚುವಿಕೆಗೆ ಸಿದ್ಧರಾಗಿ; ಹಾಸಿಗೆ ಒಣಗಿರಲಿ ಮತ್ತು ತಾಪಮಾನ ಕುಸಿತ ತಪ್ಪಿಸಿ.",
+        "hi": "चौथे (सबसे लंबे) मोल्ट की तैयारी करें; बिस्तर सूखा रखें।"
+      },
+      "spraying_disinfection_schedule": {
+        "en": "Use approved bed disinfectant after 4th moult; consult your sericulture officer.",
+        "kn": "4ನೇ ಪೊರೆ ಕಳಚಿದ ನಂತರ ಅನುಮೋದಿತ ಹಾಸಿಗೆ ಪುಡಿ ಬಳಸಿ; ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "चौथे मोल्ट के बाद अनुमोदित बिस्तर कीटाणुनाशक उपयोग करें; रेशम अधिकारी से परामर्श करें।"
+      },
+      "bed_cleaning_schedule": {
+        "en": "Clean beds daily and remove litter promptly.",
+        "kn": "ಪ್ರತಿದಿನ ಹಾಸಿಗೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಮತ್ತು ತ್ಯಾಜ್ಯ ತೆಗೆದುಹಾಕಿ.",
+        "hi": "प्रतिदिन बिस्तर साफ करें और कचरा तुरंत हटाएं।"
+      },
+      "dos": {
+        "en": ["Ensure cross-ventilation", "Monitor uzi fly netting"],
+        "kn": ["ಉತ್ತಮ ಗಾಳಿಯಾಡುವಿಕೆ ಖಚಿತಪಡಿಸಿ", "ಉಜಿ ನೊಣ ಬಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"],
+        "hi": ["क्रॉस-वेंटिलेशन सुनिश्चित करें", "उजी मक्खी जाली की जांच करें"]
+      },
+      "donts": {
+        "en": ["Do not allow wet floors or high humidity", "Do not leave dead larvae in trays"],
+        "kn": ["ನೆಲ ಒದ್ದೆಯಾಗಿರಲು ಬಿಡಬೇಡಿ", "ಸತ್ತ ಹುಳುಗಳನ್ನು ತಟ್ಟೆಯಲ್ಲಿ ಬಿಡಬೇಡಿ"],
+        "hi": ["फर्श गीला न रहने दें", "मृत लार्वा को ट्रे में न छोड़ें"]
+      },
+      "common_risks": {
+        "en": "White muscardine and grasserie during humid weather.",
+        "kn": "ತೇವಾಂಶದ ಹವಾಮಾನದಲ್ಲಿ ಬಿಳಿ ಮಸ್ಕರ್ಡಿನ್ ಮತ್ತು ಗ್ರಾಸ್ಸೆರಿ.",
+        "hi": "नमी वाले मौसम में सफेद मस्कर्डाइन और घसेरी।"
+      },
+      "disease_check_timing": {
+        "en": "Check twice daily; scan any suspect worm on Detect Disease.",
+        "kn": "ದಿನಕ್ಕೆ ಎರಡು ಬಾರಿ ಪರಿಶೀಲಿಸಿ; ಅನುಮಾನಾಸ್ಪದ ಹುಳುವನ್ನು ರೋಗ ಪತ್ತೆಯಲ್ಲಿ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ.",
+        "hi": "दिन में दो बार जांचें; संदिग्ध कीट को रोग पहचान पर स्कैन करें।"
+      },
+      "next_stage": "instar_5",
+      "source": "Central Silk Board / Karnataka Sericulture Guidance",
+      "verified": false
+    },
+    {
+      "id": "instar_5",
+      "name": { "en": "5th Instar", "kn": "5ನೇ ಇನ್‌ಸ್ಟಾರ್", "hi": "5वां इनस्टार" },
+      "typical_duration_days": 6,
+      "temperature_range": "23-25°C",
+      "humidity_range": "70%",
+      "feeding": {
+        "feeds_per_day": 4,
+        "leaf_guidance": {
+          "en": "Feed abundant mature, clean, dry mulberry leaves 3-4 times daily (peak appetite).",
+          "kn": "ದಿನಕ್ಕೆ 3-4 ಬಾರಿ ಸಮೃದ್ಧ ಬಲಿತ, ಸ್ವಚ್ಛ, ಒಣ ಹಿಪ್ಪುನೇರಳೆ ಎಲೆಗಳನ್ನು ನೀಡಿ.",
+          "hi": "दिन में 3-4 बार भरपूर परिपक्व, साफ और सूखी शहतूत पत्तियां खिलाएं।"
+        }
+      },
+      "moulting_care": {
+        "en": "No moult; watch for translucent, restless ripe worms ready to spin.",
+        "kn": "ಪೊರೆ ಕಳಚುವಿಕೆ ಇಲ್ಲ; ನೂಲು ತೆಗೆಯಲು ಸಿದ್ಧವಾದ ಪಾರದರ್ಶಕ ಹುಳುಗಳನ್ನು ಗಮನಿಸಿ.",
+        "hi": "कोई मोल्ट नहीं; कताई के लिए तैयार पारदर्शी परिपक्व कीटों पर ध्यान दें।"
+      },
+      "spraying_disinfection_schedule": {
+        "en": "Maintain bed hygiene and consult your sericulture officer before any spray near spinning.",
+        "kn": "ಹಾಸಿಗೆ ನೈರ್ಮಲ್ಯ ಕಾಪಾಡಿ; ನೂಲು ತೆಗೆಯುವ ಸಮಯದ ಬಳಿ ಸಿಂಪಡಿಸುವ ಮೊದಲು ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "बिस्तर स्वच्छता रखें; कताई के पास किसी भी छिड़काव से पहले रेशम अधिकारी से परामर्श करें।"
+      },
+      "bed_cleaning_schedule": {
+        "en": "Clean beds daily; remove uneaten stems and wet litter.",
+        "kn": "ಪ್ರತಿದಿನ ಹಾಸಿಗೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ; ಒದ್ದೆ ತ್ಯಾಜ್ಯ ತೆಗೆಯಿರಿ.",
+        "hi": "प्रतिदिन बिस्तर साफ करें; गीला कचरा हटाएं।"
+      },
+      "dos": {
+        "en": ["Prepare clean mountages (chandrike) in advance", "Keep room airy and dry"],
+        "kn": ["ಮುಂಚಿತವಾಗಿ ಸ್ವಚ್ಛ ಚಂದ್ರಿಕೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಿ", "ಕೋಣೆಯನ್ನು ಗಾಳಿಯಾಡುವಂತೆ ಮತ್ತು ಒಣಗಿ ಇರಿಸಿ"],
+        "hi": ["पहले से साफ चंद्रिका (माउंटेज) तैयार रखें", "कमरा हवादार और सूखा रखें"]
+      },
+      "donts": {
+        "en": ["Do not overcrowd ripe worms", "Do not feed dusty or wet leaves"],
+        "kn": ["ಬಲಿತ ಹುಳುಗಳನ್ನು ಕಿಕ್ಕಿರಿದು ತುಂಬಬೇಡಿ", "ಒದ್ದೆ ಎಲೆಗಳನ್ನು ನೀಡಬೇಡಿ"],
+        "hi": ["परिपक्व कीटों की भीड़ न करें", "गीली या धूल भरी पत्तियां न खिलाएं"]
+      },
+      "common_risks": {
+        "en": "Late-stage grasserie or flacherie causing heavy cocoon loss.",
+        "kn": "ಕೊನೆಯ ಹಂತದ ಗ್ರಾಸ್ಸೆರಿ ಅಥವಾ ಫ್ಲ್ಯಾಚೆರಿಯಿಂದ ಗೂಡಿನ ನಷ್ಟ.",
+        "hi": "अंतिम चरण की घसेरी या फ्लैचेरी से कोकून का नुकसान।"
+      },
+      "disease_check_timing": {
+        "en": "Check every feeding; immediately isolate sick worms before mounting.",
+        "kn": "ಪ್ರತಿ ಆಹಾರದ ಸಮಯದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ; ಚಂದ್ರಿಕೆಗೆ ಹಾಕುವ ಮೊದಲು ರೋಗಪೀಡಿತ ಹುಳುಗಳನ್ನು ಪ್ರತ್ಯೇಕಿಸಿ.",
+        "hi": "हर भोजन के समय जांचें; माउंटिंग से पहले बीमार कीटों को तुरंत अलग करें।"
+      },
+      "next_stage": "spinning",
+      "source": "Central Silk Board / Karnataka Sericulture Guidance",
+      "verified": false
+    },
+    {
+      "id": "spinning",
+      "name": { "en": "Spinning / Cocoon", "kn": "ನೂಲು ತೆಗೆಯುವಿಕೆ", "hi": "कताई / कोकून" },
+      "typical_duration_days": 5,
+      "temperature_range": "24-25°C",
+      "humidity_range": "60-70%",
+      "feeding": {
+        "feeds_per_day": 0,
+        "leaf_guidance": {
+          "en": "No feeding once mounted on chandrike. Transfer only ripe, translucent worms.",
+          "kn": "ಚಂದ್ರಿಕೆಗೆ ಹಾಕಿದ ನಂತರ ಆಹಾರವಿಲ್ಲ. ಬಲಿತ ಪಾರದರ್ಶಕ ಹುಳುಗಳನ್ನು ಮಾತ್ರ ವರ್ಗಾಯಿಸಿ.",
+          "hi": "चंद्रिका पर रखने के बाद कोई भोजन नहीं। केवल परिपक्व पारदर्शी कीटों को स्थानांतरित करें।"
+        }
+      },
+      "moulting_care": {
+        "en": "Maintain steady airflow and dry conditions so cocoons harden cleanly.",
+        "kn": "ಗೂಡುಗಳು ಸ್ವಚ್ಛವಾಗಿ ಗಟ್ಟಿಯಾಗಲು ಸ್ಥಿರ ಗಾಳಿ ಮತ್ತು ಶುಷ್ಕ ಪರಿಸ್ಥಿತಿ ಕಾಪಾಡಿ.",
+        "hi": "कोकून के साफ सख्त होने के लिए स्थिर हवा और सूखी स्थिति बनाए रखें।"
+      },
+      "spraying_disinfection_schedule": {
+        "en": "Do not spray directly on spinning worms; consult your sericulture officer.",
+        "kn": "ನೂಲು ತೆಗೆಯುವ ಹುಳುಗಳ ಮೇಲೆ ನೇರವಾಗಿ ಸಿಂಪಡಿಸಬೇಡಿ; ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "कताई कर रहे कीटों पर सीधे छिड़काव न करें; रेशम अधिकारी से परामर्श करें।"
+      },
+      "bed_cleaning_schedule": {
+        "en": "Remove dead or non-spinning worms from mountages after 24 hours.",
+        "kn": "24 ಗಂಟೆಗಳ ನಂತರ ಚಂದ್ರಿಕೆಯಿಂದ ಸತ್ತ ಅಥವಾ ನೂಲು ತೆಗೆಯದ ಹುಳುಗಳನ್ನು ತೆಗೆಯಿರಿ.",
+        "hi": "24 घंटे बाद माउंटेज से मृत या कताई न करने वाले कीट हटा दें।"
+      },
+      "dos": {
+        "en": ["Keep mountage spacing even", "Protect from ants, rodents, and drafts"],
+        "kn": ["ಚಂದ್ರಿಕೆ ಅಂತರ ಸಮನಾಗಿರಲಿ", "ಇರುವೆ ಮತ್ತು ಇಲಿಗಳಿಂದ ರಕ್ಷಿಸಿ"],
+        "hi": ["माउंटेज में समान दूरी रखें", "चींटियों और चूहों से बचाएं"]
+      },
+      "donts": {
+        "en": ["Do not harvest cocoons too early before pupation", "Do not disturb spinning frames"],
+        "kn": ["ಕೋಶವಾಗುವ ಮೊದಲು ಗೂಡುಗಳನ್ನು ಬೇಗನೆ ಕೊಯ್ಲು ಮಾಡಬೇಡಿ", "ಚಂದ್ರಿಕೆಗಳನ್ನು ಅಲುಗಾಡಿಸಬೇಡಿ"],
+        "hi": ["प्यूपा बनने से पहले कोकून की जल्दी कटाई न करें", "कताई फ्रेम को न हिलाएं"]
+      },
+      "common_risks": {
+        "en": "Double cocoons, stained cocoons, or poor reelability if humidity is high.",
+        "kn": "ಆರ್ದ್ರತೆ ಹೆಚ್ಚಿದ್ದರೆ ಕಳಪೆ ಗೂಡುಗಳು.",
+        "hi": "अधिक नमी होने पर दोहरे या दागदार कोकून।"
+      },
+      "disease_check_timing": {
+        "en": "Check mountages daily for dead larvae to prevent staining healthy cocoons.",
+        "kn": "ಆರೋಗ್ಯಕರ ಗೂಡುಗಳಿಗೆ ಕಲೆಯಾಗದಂತೆ ಪ್ರತಿದಿನ ಸತ್ತ ಹುಳುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "hi": "स्वस्थ कोकून पर दाग से बचने के लिए प्रतिदिन मृत लार्वा की जांच करें।"
+      },
+      "next_stage": "harvested",
+      "source": "Central Silk Board / Karnataka Sericulture Guidance",
+      "verified": false
+    },
+    {
+      "id": "harvested",
+      "name": { "en": "Harvested", "kn": "ಕೊಯ್ಲು ಮಾಡಲಾಗಿದೆ", "hi": "कटाई की गई" },
+      "typical_duration_days": 1,
+      "temperature_range": "24-26°C",
+      "humidity_range": "60-70%",
+      "feeding": {
+        "feeds_per_day": 0,
+        "leaf_guidance": {
+          "en": "Batch complete. Grade cocoons and transport promptly in airy crates.",
+          "kn": "ತಂಡ ಪೂರ್ಣಗೊಂಡಿದೆ. ಗೂಡುಗಳನ್ನು ವರ್ಗೀಕರಿಸಿ ಗಾಳಿಯಾಡುವ ಬುಟ್ಟಿಗಳಲ್ಲಿ ಮಾರುಕಟ್ಟೆಗೆ ಕೊಂಡೊಯ್ಯಿರಿ.",
+          "hi": "बैच पूरा हुआ। कोकून की ग्रेडिंग करें और हवादार क्रेट में समय पर बाज़ार ले जाएं।"
+        }
+      },
+      "moulting_care": {
+        "en": "Not applicable.",
+        "kn": "ಅನ್ವಯಿಸುವುದಿಲ್ಲ.",
+        "hi": "लागू नहीं।"
+      },
+      "spraying_disinfection_schedule": {
+        "en": "Thoroughly clean and disinfect rearing room and mountages before next batch; consult your sericulture officer.",
+        "kn": "ಮುಂದಿನ ತಂಡದ ಮೊದಲು ಸಾಕಾಣಿಕೆ ಕೋಣೆ ಮತ್ತು ಚಂದ್ರಿಕೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಸೋಂಕುಮುಕ್ತಗೊಳಿಸಿ; ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "अगले बैच से पहले पालन कक्ष और माउंटेज को अच्छी तरह कीटाणुरहित करें; रेशम अधिकारी से परामर्श करें।"
+      },
+      "bed_cleaning_schedule": {
+        "en": "Wash and sun-dry all trays, nets, and mountages.",
+        "kn": "ಎಲ್ಲಾ ತಟ್ಟೆಗಳು, ಬಲೆಗಳು ಮತ್ತು ಚಂದ್ರಿಕೆಗಳನ್ನು ತೊಳೆದು ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿ.",
+        "hi": "सभी ट्रे, जाली और माउंटेज को धोकर धूप में सुखाएं।"
+      },
+      "dos": {
+        "en": ["Check market prices before selling", "Separate stained or flimsy cocoons"],
+        "kn": ["ಮಾರಾಟ ಮಾಡುವ ಮೊದಲು ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಪರಿಶೀಲಿಸಿ", "ಕಲೆ ಇರುವ ಗೂಡುಗಳನ್ನು ಬೇರ್ಪಡಿಸಿ"],
+        "hi": ["बेचने से पहले बाज़ार भाव जांचें", "दागदार कोकून अलग करें"]
+      },
+      "donts": {
+        "en": ["Do not pack cocoons in airtight plastic bags", "Do not reuse unwashed trays"],
+        "kn": ["ಗಾಳಿಯಾಡದ ಪ್ಲಾಸ್ಟಿಕ್ ಚೀಲಗಳಲ್ಲಿ ಗೂಡುಗಳನ್ನು ತುಂಬಬೇಡಿ", "ತೊಳೆಯದ ತಟ್ಟೆಗಳನ್ನು ಮರುಬಳಕೆ ಮಾಡಬೇಡಿ"],
+        "hi": ["कोकून को हवाबंद प्लास्टिक बैग में न भरें", "बिना धुली ट्रे दोबारा उपयोग न करें"]
+      },
+      "common_risks": {
+        "en": "Cocoon heating/spoilage during storage or transport.",
+        "kn": "ಸಂಗ್ರಹಣೆ ಅಥವಾ ಸಾಗಣೆಯ ಸಮಯದಲ್ಲಿ ಗೂಡು ಹಾಳಾಗುವುದು.",
+        "hi": "भंडारण या परिवहन के दौरान कोकून खराब होना।"
+      },
+      "disease_check_timing": {
+        "en": "Inspect harvested cocoons for uzi-pierced or melted cocoons before market sale.",
+        "kn": "ಮಾರಾಟದ ಮೊದಲು ಉಜಿ ರಂಧ್ರವಿರುವ ಗೂಡುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+        "hi": "बिक्री से पहले उजी-छेद वाले कोकून की जांच करें।"
+      },
+      "next_stage": null,
+      "source": "Central Silk Board / Karnataka Sericulture Guidance",
+      "verified": false
+    }
+  ]
+}

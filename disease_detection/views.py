@@ -5,42 +5,13 @@ from rest_framework.permissions import IsAuthenticated
 from rest_framework.parsers import MultiPartParser, FormParser
 from .models import DiseaseReport
 from .serializers import DiseaseReportSerializer
-import torch
-import torchvision.transforms as transforms
-from torchvision import models
-from PIL import Image
-import json
-import os
+from .yolo_detector import detect_yolo
 
-# ── Load model once when server starts ──────────────────
-MODEL_PATH  = 'ml_model/silkworm_model.pth'
-LABELS_PATH = 'ml_model/class_labels.json'
-
-model_instance  = None
-class_labels    = None
-
-def load_model():
-    global model_instance, class_labels
-    if model_instance is None:
-        import torch
-        import torchvision.transforms as transforms
-        from torchvision import models
-        with open(LABELS_PATH, 'r') as f:
-            class_labels = json.load(f)
-        m = models.resnet18(weights=None)
-        m.fc = torch.nn.Sequential(
-    torch.nn.Linear(m.fc.in_features, 256),
-    torch.nn.ReLU(),
-    torch.nn.Dropout(0.6),
-    torch.nn.Linear(256, 64),
-    torch.nn.ReLU(),
-    torch.nn.Dropout(0.4),
-    torch.nn.Linear(64, 2)
-)
-        m.load_state_dict(torch.load(MODEL_PATH, map_location='cpu'))
-        m.eval()
-        model_instance = m
-    return model_instance, class_labels
+_MODEL_ERROR_MSGS = {
+    'en': 'AI model could not be loaded on this computer',
+    'kn': 'ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ AI ಮಾಡೆಲ್ ಅನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ',
+    'hi': 'इस कंप्यूटर पर AI मॉडल लोड नहीं किया जा सका',
+}
 
 # ── Treatment Guide ──────────────────────────────────────
 TREATMENT_GUIDE = {
@@ -63,49 +34,43 @@ TREATMENT_GUIDE = {
 
 def predict_disease(image_path):
     try:
-        mdl, labels = load_model()
+        yolo_res = detect_yolo(image_path)
+        label = yolo_res['label']
+        conf = yolo_res['confidence']
+        top_class = yolo_res['top_class']
+        boxes = yolo_res['boxes']
 
-        transform = transforms.Compose([
-            transforms.Resize((224, 224)),
-            transforms.ToTensor(),
-            transforms.Normalize(
-                [0.485, 0.456, 0.406],
-                [0.229, 0.224, 0.225]
-            )
-        ])
+        if label == 'not_silkworm':
+            return {
+                'disease':          'not_silkworm',
+                'confidence':       0.0,
+                'top_class':        None,
+                'boxes':            0,
+                'status':           '🔍 Not a Silkworm',
+                'message':          'No silkworm detected in this image.',
+                'treatment':        'Please upload a clear photo of a silkworm.',
+                'immediate_action': '',
+                'severity':         'none',
+                'all_predictions': {
+                    'diseased': 0.0,
+                    'healthy':  0.0,
+                }
+            }
 
-        img        = Image.open(image_path).convert('RGB')
-        img_tensor = transform(img).unsqueeze(0)
-
-        with torch.no_grad():
-            outputs       = mdl(img_tensor)
-            probabilities = torch.nn.functional.softmax(outputs[0], dim=0)
-
-        # Get probabilities for each class
-        diseased_prob = round(float(probabilities[0].item()) * 100, 2)
-        healthy_prob  = round(float(probabilities[1].item()) * 100, 2)
-
-        # Determine disease based on highest probability
-        if diseased_prob > healthy_prob:
-            disease    = 'diseased'
-            confidence = diseased_prob
-        else:
-            disease    = 'healthy'
-            confidence = healthy_prob
-
-        guide = TREATMENT_GUIDE.get(disease, TREATMENT_GUIDE['diseased'])
-
+        guide = TREATMENT_GUIDE.get(label, TREATMENT_GUIDE['diseased'])
         return {
-            'disease':          disease,
-            'confidence':       confidence,
+            'disease':          label,
+            'confidence':       conf,
+            'top_class':        top_class,
+            'boxes':            boxes,
             'status':           guide['status'],
             'message':          guide['message'],
             'treatment':        guide['treatment'],
             'immediate_action': guide['immediate_action'],
             'severity':         guide['severity'],
             'all_predictions': {
-                'diseased': diseased_prob,
-                'healthy':  healthy_prob,
+                'diseased': conf if label == 'diseased' else 0.0,
+                'healthy':  conf if label == 'healthy' else 0.0,
             }
         }
 
@@ -114,8 +79,8 @@ def predict_disease(image_path):
             'disease':          'unknown',
             'confidence':       0.0,
             'status':           '❌ Error',
-            'message':          'Prediction failed',
-            'treatment':        'Please try again with a clearer image.',
+            'message':          _MODEL_ERROR_MSGS['en'],
+            'treatment':        'Please try again later.',
             'immediate_action': '',
             'severity':         'unknown',
             'error':            str(e)
@@ -154,6 +119,15 @@ class DiseaseDetectionView(APIView):
 
         # Run ML prediction
         result = predict_disease(report.image.path)
+
+        if result.get('disease') == 'unknown':
+            return Response({
+                'error': 'model_unavailable',
+                'message': _MODEL_ERROR_MSGS['en'],
+                'message_en': _MODEL_ERROR_MSGS['en'],
+                'message_kn': _MODEL_ERROR_MSGS['kn'],
+                'message_hi': _MODEL_ERROR_MSGS['hi'],
+            }, status=status.HTTP_503_SERVICE_UNAVAILABLE)
 
         # Update report with results
         report.predicted_disease    = result['disease']

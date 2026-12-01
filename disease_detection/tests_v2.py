@@ -121,9 +121,8 @@ class TestDetectV2ModelMissing(DetectV2BaseTest):
         # Hindi message must be non-empty
         self.assertTrue(len(data.get('message', '')) > 0)
 
-    @patch('disease_framework_unavailable', create=True)
     @patch('disease_detection.pipeline.os.path.isfile')
-    def test_model_load_exception_returns_503(self, mock_isfile, *args):
+    def test_model_load_exception_returns_503(self, mock_isfile):
         mock_isfile.return_value = True   # file "exists"
 
         with patch('disease_detection.pipeline.quality.assess',
@@ -188,7 +187,10 @@ class TestPhase2Fusion(DetectV2BaseTest):
         self.assertIn('precautions', data)
         self.assertIn('general_precautions', data)
         self.assertIn('disclaimer', data)
-        self.assertEqual(data['possible_disease'].get('confirmed'), False)
+        self.assertIsNone(data['possible_disease'])
+        self.assertIsNone(data['score'])
+        self.assertEqual(data['alternatives'], [])
+        self.assertEqual(data['precautions'], data['general_precautions'])
 
     @patch('disease_detection.pipeline.os.path.isfile', return_value=True)
     @patch('disease_detection.pipeline.quality.assess', return_value={'status': 'ok', 'score': 0.9, 'reasons': []})
@@ -272,16 +274,18 @@ class TestPhase3RetakeAndGate(DetectV2BaseTest):
     @patch('disease_detection.pipeline.os.path.isfile', return_value=True)
     @patch('disease_detection.pipeline.quality.assess', return_value={'status': 'ok', 'score': 0.9, 'reasons': []})
     def test_low_confidence_gives_retake(self, mock_quality, mock_isfile):
-        # 52% confidence is below 55% threshold -> retake with tips
+        # 25% confidence is below 30% RETAKE_CONFIDENCE_THRESHOLD -> retake with tips
         mock_pred = {
             'disease': 'diseased',
-            'confidence': 52.0,
+            'confidence': 25.0,
+            'top_class': 'Grasserie',
+            'boxes': 1,
             'status': '⚠️ Disease Detected',
             'message': 'Disease symptoms detected',
             'treatment': 'Isolate larvae',
             'immediate_action': 'immediate_diseased',
             'severity': 'high',
-            'all_predictions': {'diseased': 52.0, 'healthy': 48.0}
+            'all_predictions': {'diseased': 25.0, 'healthy': 0.0}
         }
         with patch('disease_detection.pipeline.predict_disease', return_value=mock_pred):
             resp = self.client.post(self.url, {'image': self._post_mock_image(), 'lang': 'en'}, format='multipart')
@@ -290,6 +294,26 @@ class TestPhase3RetakeAndGate(DetectV2BaseTest):
         self.assertEqual(data.get('status'), 'retake')
         self.assertIn('tips', data)
         self.assertIn('reasons', data)
+
+    @patch('disease_detection.pipeline.os.path.isfile', return_value=True)
+    @patch('disease_detection.pipeline.quality.assess', return_value={'status': 'ok', 'score': 0.9, 'reasons': []})
+    def test_yolo_no_boxes_gives_not_silkworm(self, mock_quality, mock_isfile):
+        mock_pred = {
+            'disease': 'not_silkworm',
+            'confidence': 0.0,
+            'top_class': None,
+            'boxes': 0,
+            'status': '🔍 Not a Silkworm',
+            'message': 'No silkworm detected in this image.',
+            'treatment': 'Please upload a clear photo of a silkworm.',
+            'immediate_action': '',
+            'severity': 'none',
+            'all_predictions': {'diseased': 0.0, 'healthy': 0.0}
+        }
+        with patch('disease_detection.pipeline.predict_disease', return_value=mock_pred):
+            resp = self.client.post(self.url, {'image': self._post_mock_image(), 'lang': 'en'}, format='multipart')
+        self.assertEqual(resp.status_code, 200)
+        self.assertEqual(resp.json().get('status'), 'not_silkworm')
 
     @patch('disease_detection.pipeline.quality.assess', return_value={'status': 'ok', 'score': 0.9, 'reasons': []})
     def test_gate_absent_is_skipped(self, mock_quality):
@@ -313,7 +337,7 @@ class TestPhase3RetakeAndGate(DetectV2BaseTest):
             with patch('disease_detection.pipeline.predict_disease', return_value=mock_pred):
                 resp = self.client.post(self.url, {'image': self._post_mock_image(), 'lang': 'en'}, format='multipart')
         self.assertEqual(resp.status_code, 200)
-        self.assertEqual(resp.json().get('status'), 'ok')
+        self.assertEqual(resp.json().get('disease'), 'healthy')
 
     @patch('disease_detection.pipeline.os.path.isfile', return_value=True)
     @patch('disease_detection.pipeline.quality.assess', return_value={'status': 'ok', 'score': 0.9, 'reasons': []})

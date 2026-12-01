@@ -153,6 +153,7 @@ class OutbreakSummaryTestCase(TestCase):
         buf = io.BytesIO()
         Image.new('RGB', (100, 100), color=(128, 128, 128)).save(buf, format='JPEG')
         buf.seek(0)
+        buf.name = 'test.jpg'
 
         mock_pred = {
             'disease': 'healthy',

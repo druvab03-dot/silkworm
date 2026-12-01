@@ -358,12 +358,13 @@ const DETECT_LABELS = {
     precautions_label: { en: '🛡️ Recommended Precautions:', kn: '🛡️ ಶಿಫಾರಸು ಮಾಡಲಾದ ಮುನ್ನೆಚ್ಚರಿಕೆಗಳು:', hi: '🛡️ अनुशंसित सावधानियां:' },
     disclaimer_text: { en: '⚠️ Possible diagnosis, not confirmed. Consult your sericulture officer.', kn: '⚠️ ಸಾಧ್ಯವಿರುವ ರೋಗನಿರ್ಣಯ, ದೃಢಪಟ್ಟಿಲ್ಲ. ನಿಮ್ಮ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.', hi: '⚠️ संभावित निदान, पुष्टि नहीं हुई। अपने रेशम अधिकारी से परामर्श करें।' },
     retake_label: { en: '📷 Please retake photo', kn: '📷 ದಯವಿಟ್ಟು ಫೋಟೋ ಮತ್ತೆ ತೆಗೆಯಿರಿ', hi: '📷 कृपया फ़ोटो फिर से लें' },
-    service_unavailable: { en: 'Disease detection model is temporarily unavailable. Please try again later.', kn: 'ರೋಗ ಪತ್ತೆ ಮಾಡ್ಲ್ ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.', hi: 'रोग जाँच मॉडल अस्थायी रूप से अनुपलब्ध है। कृपया बाद में पुनः प्रयास करें।' },
+    service_unavailable: { en: 'AI model could not be loaded on this computer', kn: 'ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ AI ಮಾಡೆಲ್ ಅನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ', hi: 'इस कंप्यूटर पर AI मॉडल लोड नहीं किया जा सका' },
     refine_btn: { en: '🔍 Update Diagnosis with Symptoms', kn: '🔍 ಲಕ್ಷಣಗಳೊಂದಿಗೆ ರೋಗನಿರ್ಣಯ ನವೀಕರಿಸಿ', hi: '🔍 लक्षणों के साथ निदान अपडेट करें' },
     retake_btn: { en: '📷 Retake', kn: '📷 ಮರುಚಿತ್ರೀಕರಿಸಿ', hi: '📷 दोबारा लें' },
     not_silkworm_title: { en: '🔍 Not a Silkworm', kn: '🔍 ರೇಷ್ಮೆ ಹುಳು ಅಲ್ಲ', hi: '🔍 रेशमकीट नहीं है' },
     choose_another_photo: { en: '🖼️ Choose another photo', kn: '🖼️ ಮತ್ತೊಂದು ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ', hi: '🖼️ दूसरी फ़ोटो चुनें' },
     tips_label: { en: '💡 Helpful Tips:', kn: '💡 ಸಹಾಯಕ ಸಲಹೆಗಳು:', hi: '💡 उपयोगी सुझाव:' },
+    unidentified_disease: { en: 'Diseased. Specific disease not identified.', kn: 'ರೋಗಪೀಡಿತ. ನಿರ್ದಿಷ್ಟ ರೋಗ ಗುರುತಿಸಲಾಗಿಲ್ಲ.', hi: 'रोगग्रस्त। विशिष्ट रोग की पहचान नहीं हुई।' },
 };
 
 function dl(key) {
@@ -426,22 +427,9 @@ function renderPossibleDiseaseCard(data) {
     const resultDiv = document.getElementById('specific-disease-result');
     resultDiv.style.display = 'block';
 
-    const pDis = data.possible_disease || {};
-    const disId = pDis.id || 'grasserie';
-    const disObj = DISEASES[disId] || DISEASES['grasserie'];
-    const typeClass = disObj.type || 'viral';
-    const icon = disObj.icon || '⚠️';
-    const name = pDis.name || (disObj.name[lang] || disObj.name.en);
-    const score = pDis.score != null ? pDis.score : (data.score != null ? data.score : data.confidence);
-    const alternatives = data.alternatives || [];
+    const pDis = data.possible_disease;
     const precautions = data.precautions || data.general_precautions || [];
     const disclaimer = data.disclaimer || dl('disclaimer_text');
-
-    const altHtml = alternatives.length ? `
-        <div style="margin:12px 0;">
-            <span style="font-size:13px;font-weight:600;color:#555;margin-right:6px;">${dl('alternatives_label')}</span>
-            ${alternatives.map(a => `<span class="chip">${a.name} (${a.score}%)</span>`).join('')}
-        </div>` : '';
 
     const precHtml = precautions.length ? `
         <div class="precaution-list">
@@ -449,6 +437,39 @@ function renderPossibleDiseaseCard(data) {
             <ol>
                 ${precautions.map(p => `<li>${p}</li>`).join('')}
             </ol>
+        </div>` : '';
+
+    if (!pDis) {
+        const heading = data.status_message || dl('unidentified_disease');
+        resultDiv.innerHTML = `
+            <div class="disease-result-box viral">
+                <h3>⚠️ ${heading}</h3>
+                ${precHtml}
+                <div class="disclaimer-box">
+                    ℹ️ <strong>${disclaimer}</strong>
+                </div>
+                <div style="text-align:center;margin-top:15px;">
+                    <button class="btn-primary" onclick="resetDetection()" style="width:auto;padding:8px 20px;">
+                        ${dl('scan_another')}
+                    </button>
+                </div>
+            </div>`;
+        resultDiv.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return;
+    }
+
+    const disId = pDis.id || 'grasserie';
+    const disObj = DISEASES[disId] || DISEASES['grasserie'];
+    const typeClass = disObj.type || 'viral';
+    const icon = disObj.icon || '⚠️';
+    const name = pDis.name || (disObj.name[lang] || disObj.name.en);
+    const score = pDis.score != null ? pDis.score : (data.score != null ? data.score : data.confidence);
+    const alternatives = data.alternatives || [];
+
+    const altHtml = alternatives.length ? `
+        <div style="margin:12px 0;">
+            <span style="font-size:13px;font-weight:600;color:#555;margin-right:6px;">${dl('alternatives_label')}</span>
+            ${alternatives.map(a => `<span class="chip">${a.name} (${a.score}%)</span>`).join('')}
         </div>` : '';
 
     resultDiv.innerHTML = `
@@ -711,5 +732,6 @@ function showImage(url) {
 loadHistory();
 </script>
 <script src="js/chat_widget.js"></script>
+<script src="static/js/chatbot.js"></script>
 </body>
 </html>

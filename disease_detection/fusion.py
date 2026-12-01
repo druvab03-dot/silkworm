@@ -26,6 +26,13 @@ def _load_data():
     return _config_cache, _precautions_cache
 
 
+_UNIDENTIFIED_MSG = {
+    'en': 'Diseased. Specific disease not identified.',
+    'kn': 'ರೋಗಪೀಡಿತ. ನಿರ್ದಿಷ್ಟ ರೋಗ ಗುರುತಿಸಲಾಗಿಲ್ಲ.',
+    'hi': 'रोगग्रस्त। विशिष्ट रोग की पहचान नहीं हुई।',
+}
+
+
 def compute_fusion(diseased_prob: float, symptoms: list = None, lang: str = 'en') -> dict:
     """
     Computes disease probabilities and precautions card.
@@ -43,33 +50,39 @@ def compute_fusion(diseased_prob: float, symptoms: list = None, lang: str = 'en'
     symptoms = [s for s in (symptoms or []) if s in symptom_weights]
 
     has_symptoms = len(symptoms) > 0
-    scores = {}
+    general_precautions = prec_data.get('general_precautions', {}).get(lang, [])
+    disclaimer = prec_data.get('disclaimer', {}).get(lang, prec_data['disclaimer']['en'])
 
     if not has_symptoms:
-        # No symptoms: base score from prior weighted by model diseased probability
-        for d in diseases:
-            prior_val = priors.get(d, 0.1)
-            # Scaled to model confidence, max 50% without symptoms
-            score_val = round((diseased_prob * prior_val), 1)
-            scores[d] = score_val
-    else:
-        # With symptoms: calculate symptom match evidence + prior
-        match_scores = {d: 0.0 for d in diseases}
-        for s in symptoms:
-            weights = symptom_weights[s]
-            for d, w in weights.items():
-                match_scores[d] += w
+        return {
+            'possible_disease': None,
+            'score': None,
+            'alternatives': [],
+            'precautions': general_precautions,
+            'general_precautions': general_precautions,
+            'disclaimer': disclaimer,
+            'status_message': _UNIDENTIFIED_MSG[lang],
+            'has_symptoms': False,
+        }
 
-        max_match = max(match_scores.values()) if match_scores else 1.0
-        if max_match == 0:
-            max_match = 1.0
+    # With symptoms: calculate symptom match evidence + prior
+    scores = {}
+    match_scores = {d: 0.0 for d in diseases}
+    for s in symptoms:
+        weights = symptom_weights[s]
+        for d, w in weights.items():
+            match_scores[d] += w
 
-        for d in diseases:
-            norm_match = match_scores[d] / max_match
-            prior_val = priors.get(d, 0.1)
-            # Combined score: 65% symptom evidence, 15% prior, 20% model diseased probability
-            combined = (norm_match * 65.0) + (prior_val * 15.0) + ((diseased_prob / 100.0) * 20.0)
-            scores[d] = round(min(combined, 95.0), 1)
+    max_match = max(match_scores.values()) if match_scores else 1.0
+    if max_match == 0:
+        max_match = 1.0
+
+    for d in diseases:
+        norm_match = match_scores[d] / max_match
+        prior_val = priors.get(d, 0.1)
+        # Combined score: 65% symptom evidence, 15% prior, 20% model diseased probability
+        combined = (norm_match * 65.0) + (prior_val * 15.0) + ((diseased_prob / 100.0) * 20.0)
+        scores[d] = round(min(combined, 95.0), 1)
 
     # Rank diseases
     sorted_diseases = sorted(scores.items(), key=lambda x: x[1], reverse=True)
@@ -90,21 +103,19 @@ def compute_fusion(diseased_prob: float, symptoms: list = None, lang: str = 'en'
         })
 
     disease_precautions = prec_entry.get('precautions', {}).get(lang, [])
-    general_precautions = prec_data.get('general_precautions', {}).get(lang, [])
-    disclaimer = prec_data.get('disclaimer', {}).get(lang, prec_data['disclaimer']['en'])
 
     return {
         'possible_disease': {
             'id': top_id,
             'name': top_name,
             'score': top_score,
-            'confirmed': has_symptoms,
-            'status': 'confirmed' if has_symptoms else 'not_confirmed'
+            'confirmed': True,
+            'status': 'confirmed'
         },
         'score': top_score,
         'alternatives': alternatives,
         'precautions': disease_precautions,
         'general_precautions': general_precautions,
         'disclaimer': disclaimer,
-        'has_symptoms': has_symptoms
+        'has_symptoms': True
     }

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silkworm Care — Rearing Roadmap</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .timeline {
+            display: flex;
+            gap: 12px;
+            overflow-x: auto;
+            padding: 16px 4px 10px 4px;
+            margin-bottom: 16px;
+        }
+        .stage-node {
+            min-width: 125px;
+            padding: 12px;
+            border-radius: 12px;
+            border: 2px solid #dcdcdc;
+            background: #fff;
+            text-align: center;
+            position: relative;
+        }
+        .stage-node.today {
+            border-color: #2e7d32;
+            background: #eef6ec;
+            box-shadow: 0 3px 10px rgba(46,125,50,0.18);
+        }
+        .today-pill {
+            position: absolute;
+            top: -10px;
+            right: 8px;
+            background: #f57c00;
+            color: #fff;
+            font-size: 10px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 10px;
+        }
+        .stage-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 14px;
+            background: #fff;
+        }
+        .stage-card.today { border-left: 5px solid #2e7d32; }
+    </style>
+</head>
+<body>
+<div id="navbar-container"></div>
+<div class="page-container">
+    <h1 class="page-title" id="rg_title"></h1>
+
+    <div style="background:#fff3cd;border:1px solid #ffeeba;color:#856404;padding:8px 14px;border-radius:10px;margin-bottom:16px;font-size:13px;" id="rg_disclaimer"></div>
+
+    <div class="card">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;align-items:end;">
+            <div class="form-group" style="margin-bottom:0">
+                <label id="lbl_stage"></label>
+                <select id="f-stage">
+                    <option value="egg">egg</option>
+                    <option value="instar_1">instar_1</option>
+                    <option value="instar_2">instar_2</option>
+                    <option value="instar_3">instar_3</option>
+                    <option value="instar_4">instar_4</option>
+                    <option value="instar_5">instar_5</option>
+                    <option value="spinning">spinning</option>
+                    <option value="harvested">harvested</option>
+                </select>
+            </div>
+            <div class="form-group" style="margin-bottom:0">
+                <label id="lbl_start_date"></label>
+                <input type="date" id="f-start" />
+            </div>
+            <button class="btn-primary" onclick="loadRoadmap()" id="btn_load"></button>
+        </div>
+    </div>
+
+    <div class="card" id="timeline-card">
+        <div id="day-summary" style="font-weight:600;color:#1a4a0f;margin-bottom:8px;"></div>
+        <div class="timeline" id="timeline"></div>
+    </div>
+
+    <div class="card" id="reminders-card">
+        <h2 id="lbl_daily_title"></h2>
+        <div id="daily-tasks"></div>
+        <h3 id="lbl_upcoming_title" style="margin-top:16px;"></h3>
+        <div id="upcoming-tasks"></div>
+    </div>
+
+    <div id="roadmap-details"></div>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/translations.js"></script>
+<script>
+    checkLogin();
+    document.getElementById('navbar-container').innerHTML = getNavbar('farm');
+
+    const esc = s => String(s ?? '').replace(/[&<>"']/g,
+        c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+    function applyTranslations() {
+        document.getElementById('rg_title').textContent = t('rg_title');
+        document.getElementById('lbl_stage').textContent = t('rg_stage_label');
+        document.getElementById('lbl_start_date').textContent = t('rg_start_date_label');
+        document.getElementById('btn_load').textContent = t('rg_load_btn');
+        document.getElementById('lbl_daily_title').textContent = t('rg_daily_title');
+        document.getElementById('lbl_upcoming_title').textContent = t('rg_upcoming_title');
+    }
+    applyTranslations();
+
+    document.getElementById('f-start').value = new Date().toISOString().split('T')[0];
+
+    async function loadRoadmap() {
+        const stage = document.getElementById('f-stage').value;
+        const start = document.getElementById('f-start').value;
+        try {
+            const { status, data } = await getRearingGuideV2API(stage, start, getLang());
+            if (status !== 200 || !data) return;
+
+            document.getElementById('rg_disclaimer').textContent = '⚠️ ' + (data.disclaimer || '');
+            document.getElementById('day-summary').textContent =
+                `${t('rg_day_label')} ${data.current_day} • ${data.today_stage}`;
+
+            const timeline = document.getElementById('timeline');
+            timeline.innerHTML = (data.roadmap || []).map(s => `
+                <div class="stage-node ${s.is_today ? 'today' : ''}">
+                    ${s.is_today ? `<span class="today-pill">${esc(t('rg_today_badge'))}</span>` : ''}
+                    <strong>${esc(s.name)}</strong>
+                    <div style="font-size:12px;color:#666;margin-top:4px;">${Number(s.typical_duration_days)}d</div>
+                    <div style="font-size:11px;color:#2e7d32;">${esc(s.temperature_range)}</div>
+                </div>`).join('');
+
+            const dt = data.daily_tasks || {};
+            document.getElementById('daily-tasks').innerHTML = `
+                <ul style="padding-left:18px;line-height:1.7;">
+                    <li><strong>${esc(t('rg_feeding_label'))} (${Number(dt.feeds_per_day || 0)}${esc(t('rg_per_day'))}):</strong> ${esc(dt.leaf_guidance)}</li>
+                    <li><strong>${esc(t('rg_cleaning_label'))}:</strong> ${esc(dt.bed_cleaning)}</li>
+                    <li><strong>${esc(t('rg_disease_check_label'))}:</strong> ${esc(dt.disease_check)}</li>
+                    <li><strong>${esc(t('rg_disinfection_label'))}:</strong> ${esc(dt.spraying_disinfection)}</li>
+                </ul>`;
+
+            const up = data.upcoming_tasks || [];
+            document.getElementById('upcoming-tasks').innerHTML = up.length
+                ? up.slice(0, 3).map(u => `<div style="padding:8px 10px;background:#f8f9fa;border-radius:8px;margin-bottom:6px;font-size:13px;">
+                    <strong>${esc(u.stage_name)}</strong> (${esc(t('rg_day_label'))} ~${Number(u.estimated_day)}): ${esc(u.moulting_care)}
+                  </div>`).join('')
+                : '-';
+
+            document.getElementById('roadmap-details').innerHTML = (data.roadmap || []).map(s => `
+                <div class="stage-card ${s.is_today ? 'today' : ''}">
+                    <h3>${esc(s.name)} ${s.is_today ? `(${esc(t('rg_today_badge'))})` : ''}</h3>
+                    <p style="font-size:13px;color:#555;">${esc(s.temperature_range)} | ${esc(s.humidity_range)}</p>
+                    <p><strong>${esc(t('rg_dos_label'))}:</strong> ${(s.dos || []).map(esc).join('; ')}</p>
+                    <p><strong>${esc(t('rg_donts_label'))}:</strong> ${(s.donts || []).map(esc).join('; ')}</p>
+                    <p><strong>${esc(t('rg_risks_label'))}:</strong> ${esc(s.common_risks)}</p>
+                </div>`).join('');
+        } catch (e) {
+            console.error(e);
+        }
+    }
+
+    loadRoadmap();
+</script>
+<script src="js/chat_widget.js"></script>
+</body>
+</html>

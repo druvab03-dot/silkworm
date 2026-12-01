@@ -6,7 +6,7 @@
 
 | Phase | Key | EN | KN | HI |
 |---|---|---|---|---|
-| 1 | model_unavailable | Disease detection model is temporarily unavailable. Please try again later. | ರೋಗ ಪತ್ತೆ ಮಾಡ್ಲ್ ತಾತ್ಕಾಲಿಕವಾಗಿ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ. | रोग जाँच मॉडल अस्थायी रूप से अनुपलब्ध है। कृपया बाद में पुनः प्रयास करें। |
+| 1 | model_unavailable | AI model could not be loaded on this computer | ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ AI ಮಾಡೆಲ್ ಅನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ | इस कंप्यूटर पर AI मॉडल लोड नहीं किया जा सका |
 | 1 | retake_prompt | Please retake the photo — the image is too blurry, dark, or small. | ದಯವಿಟ್ಟು ಫೋಟೋ ಮತ್ತೆ ತೆಗೆಯಿರಿ — ಚಿತ್ರ ತುಂಬಾ ಮಸುಕು, ಕತ್ತಲೆ ಅಥವಾ ಚಿಕ್ಕದಾಗಿದೆ. | कृपया फ़ोटो फिर से लें — छवि बहुत धुंधली, अंधेरी या छोटी है। |
 | 1 | not_silkworm | No silkworm detected in the image. Please upload a silkworm photo. | ಚಿತ್ರದಲ್ಲಿ ರೇಷ್ಮೆ ಹುಳು ಕಂಡುಬಂದಿಲ್ಲ. ದಯವಿಟ್ಟು ರೇಷ್ಮೆ ಹುಳದ ಫೋಟೋ ಅಪ್ಲೋಡ್ ಮಾಡಿ. | छवि में कोई रेशमकीट नहीं मिला। कृपया रेशमकीट की फ़ोटो अपलोड करें। |
 
@@ -89,6 +89,50 @@
 | 8 | outbreak_none | No village or taluk currently meets the minimum threshold for outbreak display. | ಪ್ರಕೋಪ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ ಕನಿಷ್ಠ ಮಿತಿಯನ್ನು ತಲುಪಿದ ಯಾವುದೇ ಗ್ರಾಮ ಅಥವಾ ತಾಲೂಕು ಪ್ರಸ್ತುತ ಇಲ್ಲ. | प्रकोप प्रदर्शन के लिए न्यूनतम सीमा को पूरा करने वाला कोई गाँव या तालुका अभी नहीं है। |
 | 8 | outbreak_nearby_alert | ⚠️ Disease outbreak reported in your area ({areas}). Inspect your rearing trays and check the outbreak map. | ⚠️ ನಿಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ({areas}) ರೋಗ ಪ್ರಕೋಪ ವರದಿಯಾಗಿದೆ. ನಿಮ್ಮ ಸಾಕಾಣಿಕೆ ತಟ್ಟೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಪ್ರಕೋಪ ನಕ್ಷೆಯನ್ನು ನೋಡಿ. | ⚠️ आपके क्षेत्र ({areas}) में रोग प्रकोप की सूचना मिली है। अपनी पालन ट्रे की जाँच करें और प्रकोप मानचित्र देखें। |
 | 8 | outbreak_view_map | 🗺️ View Outbreak Map | 🗺️ ಪ್ರಕೋಪ ನಕ್ಷೆ ನೋಡಿ | 🗺️ प्रकोप मानचित्र देखें |
+
+## Phase 9 — Rearing roadmap (stage to harvest)
+
+| Phase | Key | EN | KN | HI |
+|---|---|---|---|---|
+| 9 | rg_title | 🧭 Rearing Roadmap (Stage to Harvest) | 🧭 ಸಾಕಾಣಿಕೆ ಮಾರ್ಗನಕ್ಷೆ (ಹಂತದಿಂದ ಕೊಯ್ಲಿಗೆ) | 🧭 पालन रोडमैप (चरण से कटाई तक) |
+| 9 | rg_stage_label | Starting Stage | ಪ್ರಾರಂಭದ ಹಂತ | प्रारंभिक चरण |
+| 9 | rg_start_date_label | Batch Start Date | ತಂಡದ ಪ್ರಾರಂಭ ದಿನಾಂಕ | बैच प्रारंभ तिथि |
+| 9 | rg_load_btn | Show Roadmap | ಮಾರ್ಗನಕ್ಷೆ ತೋರಿಸಿ | रोडमैप दिखाएं |
+| 9 | rg_today_badge | TODAY | ಇಂದು | आज |
+| 9 | rg_day_label | Day | ದಿನ | दिन |
+| 9 | rg_daily_title | 📅 Today's Task Reminders | 📅 ಇಂದಿನ ಕಾರ್ಯ ಜ್ಞಾಪನೆಗಳು | 📅 आज के कार्य अनुस्मारक |
+| 9 | rg_upcoming_title | ⏭️ Upcoming Stage Reminders | ⏭️ ಮುಂಬರುವ ಹಂತದ ಜ್ಞಾಪನೆಗಳು | ⏭️ आगामी चरण अनुस्मारक |
+| 9 | rg_feeding_label | Feeding | ಆಹಾರ | भोजन |
+| 9 | rg_cleaning_label | Bed Cleaning | ಹಾಸಿಗೆ ಸ್ವಚ್ಛತೆ | बिस्तर सफाई |
+| 9 | rg_disease_check_label | Disease Check | ರೋಗ ತಪಾಸಣೆ | रोग जांच |
+| 9 | rg_disinfection_label | Disinfection | ಸೋಂಕುನಿವಾರಣೆ | कीटाणुशोधन |
+| 9 | rg_dos_label | Do's | ಮಾಡಬೇಕಾದ್ದು | क्या करें |
+| 9 | rg_donts_label | Don'ts | ಮಾಡಬಾರದ್ದು | क्या न करें |
+| 9 | rg_risks_label | Common Risks | ಸಾಮಾನ್ಯ ಅಪಾಯಗಳು | सामान्य जोखिम |
+| 9 | rg_link_btn | 🧭 Stage-to-Harvest Roadmap | 🧭 ಹಂತದಿಂದ ಕೊಯ್ಲು ಮಾರ್ಗನಕ್ಷೆ | 🧭 चरण-से-कटाई रोडमैप |
+
+## Phase 10 & 11 — Offline Chatbot & Audit Fixes (NEEDS NATIVE-SPEAKER REVIEW)
+
+### `frontend/js/translations.js` & `frontend/rearing_guide.html`
+| Phase | Key | EN | KN (needs native review) | HI (needs native review) |
+|---|---|---|---|---|
+| 11 | rg_per_day | /day | /ದಿನ | /दिन |
+| 11 | chatbot_error | Error connecting to offline assistant. | ಆಫ್‌ಲೈನ್ ಸಹಾಯಕರಿಗೆ ಸಂಪರ್ಕಿಸಲು ದೋಷ. | ऑफ़लाइन सहायक से जुड़ने में त्रुटि। |
+| 12 | unidentified_disease | Diseased. Specific disease not identified. | ರೋಗಪೀಡಿತ. ನಿರ್ದಿಷ್ಟ ರೋಗ ಗುರುತಿಸಲಾಗಿಲ್ಲ. | रोगग्रस्त। विशिष्ट रोग की पहचान नहीं हुई। |
+
+### `frontend/static/js/chatbot.js`
+| Phase | Key | EN | KN (needs native review) | HI (needs native review) |
+|---|---|---|---|---|
+| 10 | ui_title | 💬 Seric AI Assistant | 💬 ಸೆರಿಕ್ AI ಸಹಾಯಕ | 💬 सेरिक AI सहायक |
+| 10 | ui_placeholder | Ask a sericulture question... | ರೇಷ್ಮೆ ಕೃಷಿ ಪ್ರಶ್ನೆ ಕೇಳಿ... | रेशमकीट पालन प्रश्न पूछें... |
+| 10 | ui_send | Send | ಕಳುಹಿಸಿ | भेजें |
+
+### JSON Content Files (all entries `verified: false`, needs native-speaker & agronomy review)
+- `farm_management/data/harvest_rules.json`: 6 rules + disclaimer (`en`, `kn`, `hi`)
+- `farm_management/data/rearing_roadmap.json`: 8 stages × 9 fields + disclaimer (`en`, `kn`, `hi`)
+- `knowledge_base/chatbot_kb.json`: 50 entries × (question, keywords, answer) (`en`, `kn`, `hi`)
+
+
 
 
 

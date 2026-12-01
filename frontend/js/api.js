@@ -159,3 +159,13 @@ async function getOutbreakSummaryAPI(lang) {
     const data = await res.json();
     return { status: res.status, data };
 }
+
+async function getRearingGuideV2API(stage, batchStartDate, lang) {
+    const params = new URLSearchParams();
+    if (stage) params.set('stage', stage);
+    if (batchStartDate) params.set('batch_start_date', batchStartDate);
+    if (lang) params.set('lang', lang);
+    const res = await fetch(`${API_URL}/farm/rearing-guide/?${params.toString()}`);
+    const data = await res.json();
+    return { status: res.status, data };
+}

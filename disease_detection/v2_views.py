@@ -64,7 +64,7 @@ class DetectV2View(APIView):
         area_name = None
         try:
             image.seek(0)
-            pred_disease = 'healthy' if payload.get('disease') == 'healthy' else payload.get('possible_disease', {}).get('id', 'diseased')
+            pred_disease = 'healthy' if payload.get('disease') == 'healthy' else (payload.get('possible_disease') or {}).get('id', 'diseased')
             area_override = request.data.get('village_or_taluk')
             area_name, lat, lng = outbreak.resolve_farmer_geotag(request.user, area_override=area_override)
             report = DiseaseReport.objects.create(
