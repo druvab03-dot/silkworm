@@ -138,3 +138,24 @@ const createPriceAlertAPI = (targetPrice, cocoonType) =>
 const deletePriceAlertAPI = (id) => marketFetch(`alerts/${id}/`, { method: 'DELETE' });
 
 const getHarvestAdvisoryAPI = () => marketFetch('harvest-advisory/');
+
+async function getHarvestAdviceV2API(lang) {
+    const q = lang ? `?lang=${encodeURIComponent(lang)}` : '';
+    const res = await fetch(`${API_URL}/farm/harvest-advice-v2/${q}`, { headers: authHeaders() });
+    if (res.status === 401) { handleLogout(); return { status: 401, data: null }; }
+    const data = await res.json();
+    return { status: res.status, data };
+}
+
+const getPriceForecastAPI = (type, marketId, lang) =>
+    marketFetch(`forecast/?cocoon_type=${encodeURIComponent(type)}` +
+                (marketId ? `&market_id=${encodeURIComponent(marketId)}` : '') +
+                (lang ? `&lang=${encodeURIComponent(lang)}` : ''));
+
+async function getOutbreakSummaryAPI(lang) {
+    const q = lang ? `?lang=${encodeURIComponent(lang)}` : '';
+    const res = await fetch(`${API_URL}/disease/outbreak-summary/${q}`, { headers: authHeaders() });
+    if (res.status === 401) { handleLogout(); return { status: 401, data: null }; }
+    const data = await res.json();
+    return { status: res.status, data };
+}

@@ -43,7 +43,7 @@
             </div>
             <div class="form-group">
                 <label data-i18n="market_market"></label>
-                <select id="f-market" onchange="loadHistory()"></select>
+                <select id="f-market" onchange="loadHistory();loadForecast();"></select>
             </div>
             <div class="form-group">
                 <label data-i18n="market_chart_period"></label>
@@ -85,6 +85,15 @@
     <div class="card">
         <h2 data-i18n="market_history_title"></h2>
         <div id="chart" class="chart-wrap"><div class="loading" data-i18n="market_loading"></div></div>
+    </div>
+
+    <!-- 7-Day Price Forecast (Phase 7) -->
+    <div class="card" id="forecast-card">
+        <h2 data-i18n="market_forecast_title"></h2>
+        <div id="forecast-meta" style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px;font-size:14px;color:#444;"></div>
+        <div id="forecast-chart" class="chart-wrap"><div class="loading" data-i18n="market_loading"></div></div>
+        <div id="forecast-best-box" style="display:none;margin-top:14px;padding:12px 16px;background:#fff8e1;border:1px solid #ffeeba;border-radius:10px;font-size:14px;"></div>
+        <div id="forecast-disclaimer" style="display:none;margin-top:10px;font-size:12px;color:#777;"></div>
     </div>
 
     <!-- Alerts -->
@@ -345,11 +354,119 @@
         }
     }
 
+    // ── 7-Day Price Forecast (Phase 7) ────────────────────────
+    let forecastRequest = 0;
+    async function loadForecast() {
+        const request = ++forecastRequest;
+        const box = $('forecast-chart');
+        const meta = $('forecast-meta');
+        const bestBox = $('forecast-best-box');
+        const discBox = $('forecast-disclaimer');
+        meta.innerHTML = '';
+        bestBox.style.display = 'none';
+        discBox.style.display = 'none';
+        box.innerHTML = `<div class="loading">${esc(t('market_loading'))}</div>`;
+
+        try {
+            const { status, data } = await getPriceForecastAPI($('f-type').value, $('f-market').value, getLang());
+            if (request !== forecastRequest) return;
+            if (status !== 200 || !data) throw new Error('bad status');
+            renderForecast(data);
+        } catch (e) {
+            if (request !== forecastRequest) return;
+            box.innerHTML = `<div class="loading">${esc(t('market_error'))}</div>`;
+        }
+    }
+
+    function renderForecast(d) {
+        const box = $('forecast-chart');
+        const meta = $('forecast-meta');
+        const bestBox = $('forecast-best-box');
+        const discBox = $('forecast-disclaimer');
+
+        if (d.status === 'not_enough_history') {
+            meta.innerHTML = `<span><strong>${esc(t('market_forecast_points'))}:</strong> ${Number(d.history_points || 0)} / ${Number(d.min_history_days || 14)}</span>`;
+            box.innerHTML = `<div style="padding:16px;background:#f8f9fa;border:1px solid #dee2e6;border-radius:10px;color:#555;text-align:center;">${esc(d.message)}</div>`;
+            return;
+        }
+
+        const methodLabel = t('market_forecast_method_' + d.chosen_method);
+        meta.innerHTML = `
+            <span style="background:#eef6ec;padding:5px 10px;border-radius:8px;"><strong>${esc(t('market_forecast_method'))}:</strong> ${esc(methodLabel)}</span>
+            <span style="background:#fff3cd;padding:5px 10px;border-radius:8px;"><strong>${esc(t('market_forecast_mae'))}:</strong> ${rupee(d.backtest_mae)}/kg</span>
+            <span style="background:#e3f2fd;padding:5px 10px;border-radius:8px;"><strong>${esc(t('market_forecast_points'))}:</strong> ${Number(d.history_points || 0)}</span>`;
+
+        const hist = (d.history || []).map(p => ({ date: p.date, price: p.price, kind: 'history' }));
+        const pred = (d.forecast || []).map(p => ({ date: p.date, price: p.predicted_price, kind: 'forecast' }));
+        const all = [...hist, ...pred];
+        if (!all.length) {
+            box.innerHTML = `<div class="loading">${esc(t('market_no_history'))}</div>`;
+            return;
+        }
+
+        const W = 720, H = 260, L = 58, R = 16, T = 26, B = 40;
+        const vals = all.map(p => p.price);
+        let min = Math.min(...vals), max = Math.max(...vals);
+        if (max - min < 10) { min -= 5; max += 5; }
+        const pad = (max - min) * 0.1;
+        min -= pad; max += pad;
+
+        const x = i => all.length === 1 ? (L + W - R) / 2 : L + i * (W - L - R) / (all.length - 1);
+        const y = v => T + (max - v) * (H - T - B) / (max - min);
+
+        const grid = [0, 1, 2, 3, 4].map(k => {
+            const v = min + k * (max - min) / 4;
+            return `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#e5e5e5"/>
+                    <text x="${L - 8}" y="${y(v) + 4}" text-anchor="end" font-size="12" fill="#777">₹${Math.round(v)}</text>`;
+        }).join('');
+
+        const step = Math.ceil(all.length / 7);
+        const labels = all.map((p, i) => (i % step === 0 || i === all.length - 1)
+            ? `<text x="${x(i)}" y="${H - 12}" text-anchor="middle" font-size="11" fill="#777">${esc(fmtDate(p.date, { day: 'numeric', month: 'short' }))}</text>` : '').join('');
+
+        const histLine = hist.length > 1
+            ? `<polyline fill="none" stroke="#2d7a1f" stroke-width="3" points="${hist.map((p, i) => `${x(i)},${y(p.price)}`).join(' ')}"/>` : '';
+
+        const offset = hist.length > 0 ? hist.length - 1 : 0;
+        const forecastChain = hist.length > 0 ? [hist[hist.length - 1], ...pred] : pred;
+        const predLine = forecastChain.length > 1
+            ? `<polyline fill="none" stroke="#e67e22" stroke-width="3" stroke-dasharray="6,4" points="${forecastChain.map((p, i) => `${x(offset + i)},${y(p.price)}`).join(' ')}"/>` : '';
+
+        const dots = all.map((p, i) => `<circle cx="${x(i)}" cy="${y(p.price)}" r="4.5" fill="${p.kind === 'forecast' ? '#e67e22' : '#1a4a0f'}">
+            <title>${esc(fmtDate(p.date, { day: 'numeric', month: 'short', year: 'numeric' }))}: ${rupee(p.price)}/kg</title></circle>`).join('');
+
+        const legend = `
+            <circle cx="${L + 10}" cy="12" r="5" fill="#2d7a1f"/><text x="${L + 20}" y="16" font-size="12" fill="#333">${esc(t('market_forecast_history_legend'))}</text>
+            <circle cx="${L + 145}" cy="12" r="5" fill="#e67e22"/><text x="${L + 155}" y="16" font-size="12" fill="#333">${esc(t('market_forecast_predicted_legend'))}</text>`;
+
+        box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t('market_forecast_title'))}">${legend}${grid}${histLine}${predLine}${dots}${labels}</svg>`;
+
+        if (d.best_market_and_day) {
+            const b = d.best_market_and_day;
+            const line1 = fill(t('market_forecast_best_line'), {
+                market: b.market_name,
+                date: fmtDate(b.date, { day: 'numeric', month: 'short' }),
+                price: num(b.predicted_price),
+            });
+            const netLine = b.net_predicted_price !== null
+                ? `<div style="color:#155724;margin-top:4px;">${esc(fill(t('market_forecast_best_net'), { net: num(b.net_predicted_price), km: num(b.distance_km) }))}</div>`
+                : '';
+            bestBox.innerHTML = `<strong>${esc(t('market_forecast_best_title'))}</strong><div style="margin-top:4px;">${esc(line1)}</div>${netLine}`;
+            bestBox.style.display = 'block';
+        }
+
+        if (d.disclaimer) {
+            discBox.textContent = d.disclaimer;
+            discBox.style.display = 'block';
+        }
+    }
+
     // ── Start ─────────────────────────────────────────────────
     function onTypeChange() {
         $('a-type').value = $('f-type').value;   // keep the alert form in step with the filter
         loadToday();
         loadHistory();
+        loadForecast();
     }
 
     applyTranslations();
@@ -357,6 +474,7 @@
     loadMarkets();
     loadToday();
     loadHistory();
+    loadForecast();
     loadAlerts();
 </script>
 <script src="js/chat_widget.js"></script>

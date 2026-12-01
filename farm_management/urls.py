@@ -6,6 +6,7 @@ from .views import (
     FarmDashboardView
 )
 from .guide_views import GuideView
+from .advice_v2_views import HarvestAdviceV2View
 
 urlpatterns = [
     path('dashboard/', FarmDashboardView.as_view(), name='dashboard'),
@@ -13,4 +14,5 @@ urlpatterns = [
     path('schedules/<int:pk>/', RearingScheduleDetailView.as_view(), name='schedule-detail'),
     path('schedules/<int:pk>/update-stage/', UpdateStageView.as_view(), name='update-stage'),
     path('guide/', GuideView.as_view(), name='rearing_guide'),
+    path('harvest-advice-v2/', HarvestAdviceV2View.as_view(), name='harvest-advice-v2'),
 ]

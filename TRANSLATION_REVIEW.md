@@ -33,4 +33,64 @@
 | 3 | tips_label | 💡 Helpful Tips: | 💡 ಸಹಾಯಕ ಸಲಹೆಗಳು: | 💡 उपयोगी सुझाव: |
 | 3 | conf_retake_msg | Confidence is low. Please retake the photo for an accurate diagnosis. | ವಿಶ್ವಾಸಾರ್ಹತೆ ಕಡಿಮೆಯಾಗಿದೆ. ನಿಖರ ರೋಗನಿರ್ಣಯಕ್ಕಾಗಿ ದಯವಿಟ್ಟು ಫೋಟೋ ಮತ್ತೆ ತೆಗೆಯಿರಿ. | विश्वसनीयता कम है। सटीक निदान के लिए कृपया फ़ोटो फिर से लें। |
 
+## Phase 6 — Disease-aware harvest advice
+
+| Phase | Key | EN | KN | HI |
+|---|---|---|---|---|
+| 6 | farm_disease_advice_title | 🩺 Disease-Aware Harvest Advice | 🩺 ರೋಗ-ಆಧಾರಿತ ಕೊಯ್ಲು ಸಲಹೆ | 🩺 रोग-आधारित कटाई सलाह |
+| 6 | farm_advice_unverified | Not expert-verified — Consult your sericulture officer | ತಜ್ಞರಿಂದ ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟಿಲ್ಲ — ನಿಮ್ಮ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ | विशेषज्ञ द्वारा सत्यापित नहीं — अपने रेशम अधिकारी से परामर्श करें |
+| 6 | farm_advice_loading | Loading advice... | ಸಲಹೆ ಲೋಡ್ ಆಗುತ್ತಿದೆ... | सलाह लोड हो रही है... |
+| 6 | farm_advice_error | Could not load harvest advice right now. | ಈಗ ಕೊಯ್ಲು ಸಲಹೆಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. | अभी कटाई सलाह लोड नहीं हो सकी। |
+| 6 | farm_advice_no_batches | No active batches yet. Add a batch above to see disease-aware harvest advice. | ಇನ್ನೂ ಸಕ್ರಿಯ ತಂಡಗಳಿಲ್ಲ. ರೋಗ-ಆಧಾರಿತ ಕೊಯ್ಲು ಸಲಹೆ ನೋಡಲು ಮೇಲೆ ತಂಡವನ್ನು ಸೇರಿಸಿ. | अभी कोई सक्रिय बैच नहीं है। रोग-आधारित कटाई सलाह देखने के लिए ऊपर एक बैच जोड़ें। |
+| 6 | farm_advice_no_detection | No recent detection scan found. Scan a photo on Detect Disease for tailored advice. | ಇತ್ತೀಚಿನ ರೋಗ ಪತ್ತೆ ಸ್ಕ್ಯಾನ್ ಕಂಡುಬಂದಿಲ್ಲ. ಸೂಕ್ತ ಸಲಹೆಗಾಗಿ ರೋಗ ಪತ್ತೆ ಪುಟದಲ್ಲಿ ಫೋಟೋ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. | कोई हालिया रोग पहचान स्कैन नहीं मिला। सटीक सलाह के लिए रोग पहचान पृष्ठ पर फ़ोटो स्कैन करें। |
+| 6 | farm_advice_scan_link | Go to Detect Disease | ರೋಗ ಪತ್ತೆ ಪುಟಕ್ಕೆ ಹೋಗಿ | रोग पहचान पर जाएं |
+| 6 | farm_advice_status_diseased | ⚠️ Latest scan: Disease detected | ⚠️ ಇತ್ತೀಚಿನ ಸ್ಕ್ಯಾನ್: ರೋಗ ಪತ್ತೆಯಾಗಿದೆ | ⚠️ नवीनतम स्कैन: रोग पाया गया |
+| 6 | farm_advice_status_healthy | ✅ Latest scan: Healthy | ✅ ಇತ್ತೀಚಿನ ಸ್ಕ್ಯಾನ್: ಆರೋಗ್ಯಕರ | ✅ नवीनतम स्कैन: स्वस्थ |
+| 6 | farm_advice_status_none | ℹ️ No recent detection | ℹ️ ಇತ್ತೀಚಿನ ಪತ್ತೆ ಇಲ್ಲ | ℹ️ कोई हालिया पहचान नहीं |
+| 6 | farm_advice_market_heading | Top Market Ranking | ಪ್ರಮುಖ ಮಾರುಕಟ್ಟೆ ಶ್ರೇಣಿ | शीर्ष बाज़ार रैंकिंग |
+| 6 | farm_advice_net_price | Net | ನಿವ್ವಳ | शुद्ध |
+| 6 | farm_advice_km | km | ಕಿ.ಮೀ | किमी |
+| 6 | harvest_rules_disclaimer | Rule-based advisory only (not expert-verified). Consult your local sericulture extension officer before harvesting or selling a diseased batch. | ನಿಯಮ-ಆಧಾರಿತ ಸಲಹೆ ಮಾತ್ರ (ತಜ್ಞರಿಂದ ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟಿಲ್ಲ). ರೋಗಪೀಡಿತ ತಂಡವನ್ನು ಕೊಯ್ಲು ಮಾಡುವ ಅಥವಾ ಮಾರಾಟ ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಸ್ಥಳೀಯ ರೇಷ್ಮೆ ವಿಸ್ತರಣಾ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ. | केवल नियम-आधारित सलाह (विशेषज्ञ द्वारा सत्यापित नहीं)। रोगग्रस्त बैच की कटाई या बिक्री से पहले अपने स्थानीय रेशम विस्तार अधिकारी से परामर्श करें। |
+
+## Phase 7 — 7-day price forecast
+
+| Phase | Key | EN | KN | HI |
+|---|---|---|---|---|
+| 7 | market_forecast_title | 🔮 7-Day Price Forecast | 🔮 7 ದಿನಗಳ ಬೆಲೆ ಮುನ್ಸೂಚನೆ | 🔮 7 दिन का भाव पूर्वानुमान |
+| 7 | market_forecast_method | Method | ವಿಧಾನ | विधि |
+| 7 | market_forecast_mae | Backtest MAE | ಬ್ಯಾಕ್‌ಟೆಸ್ಟ್ MAE | बैकटेस्ट MAE |
+| 7 | market_forecast_points | History days used | ಬಳಸಿದ ಇತಿಹಾಸ ದಿನಗಳು | उपयोग किए गए इतिहास के दिन |
+| 7 | market_forecast_method_moving_average | Moving Average | ಚಲಿಸುವ ಸರಾಸರಿ | मूविंग एवरेज |
+| 7 | market_forecast_method_linear_trend | Linear Trend | ರೇಖೀಯ ಪ್ರವೃತ್ತಿ | रैखिक प्रवृत्ति |
+| 7 | market_forecast_method_exponential_smoothing | Exponential Smoothing | ಘಾತೀಯ ಮೃದುಗೊಳಿಸುವಿಕೆ | एक्सपोनेंशियल स्मूथिंग |
+| 7 | market_forecast_history_legend | Stored History | ಸಂಗ್ರಹಿಸಿದ ಇತಿಹಾಸ | संग्रहीत इतिहास |
+| 7 | market_forecast_predicted_legend | 7-Day Forecast | 7 ದಿನಗಳ ಮುನ್ಸೂಚನೆ | 7 दिन का पूर्वानुमान |
+| 7 | market_forecast_best_title | 🌟 Best Predicted Market & Day (Travel-Adjusted) | 🌟 ಉತ್ತಮ ಅಂದಾಜು ಮಾರುಕಟ್ಟೆ ಮತ್ತು ದಿನ (ಪ್ರಯಾಣ-ಹೊಂದಾಣಿಕೆ) | 🌟 सर्वोत्तम अनुमानित बाज़ार और दिन (यात्रा-समायोजित) |
+| 7 | market_forecast_best_line | {market} on {date} — Est. ₹{price}/kg | {date} ರಂದು {market} — ಅಂದಾಜು ₹{price}/ಕೆಜಿ | {date} को {market} — अनुमानित ₹{price}/किग्रा |
+| 7 | market_forecast_best_net | Net est. ₹{net}/kg ({km} km away) | ನಿವ್ವಳ ಅಂದಾಜು ₹{net}/ಕೆಜಿ ({km} ಕಿ.ಮೀ ದೂರ) | शुद्ध अनुमान ₹{net}/किग्रा ({km} किमी दूर) |
+| 7 | forecast_not_enough_history | Not enough price history to forecast yet (need at least {min_days} days, found {count}). | ಮುನ್ಸೂಚನೆ ನೀಡಲು ಸಾಕಷ್ಟು ಬೆಲೆ ಇತಿಹಾಸ ಇನ್ನೂ ಲಭ್ಯವಿಲ್ಲ (ಕನಿಷ್ಠ {min_days} ದಿನಗಳು ಅಗತ್ಯ, {count} ದಿನಗಳು ಮಾತ್ರ ಇವೆ). | पूर्वानुमान के लिए अभी पर्याप्त भाव इतिहास उपलब्ध नहीं है (कम से कम {min_days} दिन आवश्यक हैं, {count} दिन मिले)। |
+| 7 | forecast_disclaimer | Statistical estimate from stored history only; actual market prices may vary. | ಸಂಗ್ರಹಿಸಿದ ಇತಿಹಾಸದಿಂದ ಮಾತ್ರ ಅಂಕಿಅಂಶಗಳ ಅಂದಾಜು; ನಿಜವಾದ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು ಬದಲಾಗಬಹುದು. | केवल संग्रहीत इतिहास से सांख्यिकीय अनुमान; वास्तविक बाज़ार भाव भिन्न हो सकते हैं। |
+
+## Phase 8 — Anonymised outbreak map
+
+| Phase | Key | EN | KN | HI |
+|---|---|---|---|---|
+| 8 | outbreak_title | 🗺️ Community Disease Outbreak Map | 🗺️ ಸಮುದಾಯ ರೋಗ ಪ್ರಕೋಪ ನಕ್ಷೆ | 🗺️ सामुदायिक रोग प्रकोप मानचित्र |
+| 8 | outbreak_privacy_title | 🔒 Privacy Protected | 🔒 ಗೌಪ್ಯತೆ ರಕ್ಷಿತ | 🔒 गोपनीयता सुरक्षित |
+| 8 | outbreak_privacy_notice | Only anonymised village/taluk totals (3+ reports in the last 30 days) are shown. No farmer names or exact locations are ever displayed. | ಕಳೆದ 30 ದಿನಗಳಲ್ಲಿ 3+ ವರದಿಗಳಿರುವ ಗ್ರಾಮ/ತಾಲೂಕು ಅನಾಮಧೇಯ ಒಟ್ಟು ಸಂಖ್ಯೆಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸಲಾಗಿದೆ. ಯಾವುದೇ ರೈತರ ಹೆಸರು ಅಥವಾ ನಿಖರ ಸ್ಥಳವನ್ನು ಎಂದಿಗೂ ತೋರಿಸಲಾಗುವುದಿಲ್ಲ. | पिछले 30 दिनों में 3+ रिपोर्ट वाले अनाम गाँव/तालुका के कुल आँकड़े ही दिखाए जाते हैं। किसी भी किसान का नाम या सटीक स्थान कभी नहीं दिखाया जाता। |
+| 8 | outbreak_th_area | Village / Taluk | ಗ್ರಾಮ / ತಾಲೂಕು | गाँव / तालुका |
+| 8 | outbreak_th_count | Diseased Reports | ರೋಗ ವರದಿಗಳು | रोग रिपोर्ट |
+| 8 | outbreak_th_intensity | Intensity | ತೀವ್ರತೆ | तीव्रता |
+| 8 | outbreak_intensity_low | Low | ಕಡಿಮೆ | कम |
+| 8 | outbreak_intensity_medium | Medium | ಮಧ್ಯಮ | मध्यम |
+| 8 | outbreak_intensity_high | High | ಅಧಿಕ | उच्च |
+| 8 | outbreak_loading | Loading outbreak map... | ಪ್ರಕೋಪ ನಕ್ಷೆ ಲೋಡ್ ಆಗುತ್ತಿದೆ... | प्रकोप मानचित्र लोड हो रहा है... |
+| 8 | outbreak_error | Could not load outbreak data right now. | ಈಗ ಪ್ರಕೋಪ ಮಾಹಿತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. | अभी प्रकोप डेटा लोड नहीं हो सका। |
+| 8 | outbreak_none | No village or taluk currently meets the minimum threshold for outbreak display. | ಪ್ರಕೋಪ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ ಕನಿಷ್ಠ ಮಿತಿಯನ್ನು ತಲುಪಿದ ಯಾವುದೇ ಗ್ರಾಮ ಅಥವಾ ತಾಲೂಕು ಪ್ರಸ್ತುತ ಇಲ್ಲ. | प्रकोप प्रदर्शन के लिए न्यूनतम सीमा को पूरा करने वाला कोई गाँव या तालुका अभी नहीं है। |
+| 8 | outbreak_nearby_alert | ⚠️ Disease outbreak reported in your area ({areas}). Inspect your rearing trays and check the outbreak map. | ⚠️ ನಿಮ್ಮ ಪ್ರದೇಶದಲ್ಲಿ ({areas}) ರೋಗ ಪ್ರಕೋಪ ವರದಿಯಾಗಿದೆ. ನಿಮ್ಮ ಸಾಕಾಣಿಕೆ ತಟ್ಟೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಪ್ರಕೋಪ ನಕ್ಷೆಯನ್ನು ನೋಡಿ. | ⚠️ आपके क्षेत्र ({areas}) में रोग प्रकोप की सूचना मिली है। अपनी पालन ट्रे की जाँच करें और प्रकोप मानचित्र देखें। |
+| 8 | outbreak_view_map | 🗺️ View Outbreak Map | 🗺️ ಪ್ರಕೋಪ ನಕ್ಷೆ ನೋಡಿ | 🗺️ प्रकोप मानचित्र देखें |
+
+
+
+
 

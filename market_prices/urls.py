@@ -9,6 +9,7 @@ from .views import (
     SeedMarketDataView,
     TodayPricesView,
 )
+from .forecast_views import PriceForecastView
 
 urlpatterns = [
     path('today/',             TodayPricesView.as_view(),      name='today-prices'),
@@ -18,4 +19,5 @@ urlpatterns = [
     path('alerts/<int:pk>/',   PriceAlertDetailView.as_view(), name='price-alert-detail'),
     path('seed-data/',         SeedMarketDataView.as_view(),   name='seed-market-data'),
     path('harvest-advisory/',  HarvestAdvisoryView.as_view(),  name='harvest-advisory'),
+    path('forecast/',          PriceForecastView.as_view(),    name='price-forecast'),
 ]

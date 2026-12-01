@@ -14,6 +14,7 @@ from rest_framework import status as drf_status
 from .models import DiseaseReport
 from . import pipeline
 from . import fusion
+from . import outbreak
 
 
 class DetectV2View(APIView):
@@ -60,21 +61,30 @@ class DetectV2View(APIView):
             return Response(payload, status=drf_status.HTTP_200_OK)
 
         report_id = None
+        area_name = None
         try:
             image.seek(0)
             pred_disease = 'healthy' if payload.get('disease') == 'healthy' else payload.get('possible_disease', {}).get('id', 'diseased')
+            area_override = request.data.get('village_or_taluk')
+            area_name, lat, lng = outbreak.resolve_farmer_geotag(request.user, area_override=area_override)
             report = DiseaseReport.objects.create(
                 farmer=request.user,
                 image=image,
                 predicted_disease=pred_disease,
                 confidence_score=payload.get('confidence', 0.0),
                 treatment_suggestion=payload.get('treatment', ''),
+                village_or_taluk=area_name,
+                latitude=lat,
+                longitude=lng,
             )
             report_id = report.pk
+            area_name = report.village_or_taluk
         except Exception:
             pass
 
         payload['report_id'] = report_id
+        if area_name:
+            payload['village_or_taluk'] = area_name
         return Response(payload, status=drf_status.HTTP_200_OK)
 
 

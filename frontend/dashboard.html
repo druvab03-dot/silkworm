@@ -25,6 +25,12 @@
             <button class="btn-primary" onclick="window.location.href='market.html'" id="btn_view_market" style="background:linear-gradient(135deg,#b9770e,#f39c12);"></button>
         </div>
     </div>
+    <div class="card" id="nearby-outbreak-alert" style="display:none;background:#ffebee;border:2px solid #ef9a9a;color:#b71c1c;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+            <div id="nearby-outbreak-text" style="font-weight:600;font-size:15px;"></div>
+            <a href="outbreak.html" class="btn-primary" style="display:inline-block;width:auto;padding:8px 16px;text-decoration:none;background:#c62828;" id="btn_view_outbreak_map"></a>
+        </div>
+    </div>
     <div class="card" id="harvest-advisory-card" style="display:none">
         <h2 id="lbl_harvest_advisory_title"></h2>
         <p id="lbl_harvest_advisory_subtitle" style="color:#666;margin-top:-8px;margin-bottom:16px;font-size:14px;"></p>
@@ -179,6 +185,21 @@ document.getElementById('farmer-name').textContent = farmer.username || farmer.f
 
     loadDashboard();
     loadHarvestAdvisory();
+
+    async function loadNearbyOutbreakAlert() {
+        try {
+            const { status, data } = await getOutbreakSummaryAPI(getLang());
+            if (status !== 200 || !data || !data.nearby_alert) return;
+            const areas = (data.nearby_areas || []).join(', ');
+            document.getElementById('nearby-outbreak-text').textContent =
+                t('outbreak_nearby_alert').split('{areas}').join(areas);
+            document.getElementById('btn_view_outbreak_map').textContent = t('outbreak_view_map');
+            document.getElementById('nearby-outbreak-alert').style.display = 'block';
+        } catch (e) {
+            // non-fatal bonus alert
+        }
+    }
+    loadNearbyOutbreakAlert();
 </script>
 <script src="js/chat_widget.js"></script>
 </body>

@@ -1,0 +1,105 @@
+{
+  "source": "Central Silk Board Rearing & Marketing Guidelines (Unverified)",
+  "verified": false,
+  "disclaimer": {
+    "en": "Rule-based advisory only (not expert-verified). Consult your local sericulture extension officer before harvesting or selling a diseased batch.",
+    "kn": "ನಿಯಮ-ಆಧಾರಿತ ಸಲಹೆ ಮಾತ್ರ (ತಜ್ಞರಿಂದ ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟಿಲ್ಲ). ರೋಗಪೀಡಿತ ತಂಡವನ್ನು ಕೊಯ್ಲು ಮಾಡುವ ಅಥವಾ ಮಾರಾಟ ಮಾಡುವ ಮೊದಲು ನಿಮ್ಮ ಸ್ಥಳೀಯ ರೇಷ್ಮೆ ವಿಸ್ತರಣಾ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "केवल नियम-आधारित सलाह (विशेषज्ञ द्वारा सत्यापित नहीं)। रोगग्रस्त बैच की कटाई या बिक्री से पहले अपने स्थानीय रेशम विस्तार अधिकारी से परामर्श करें।"
+  },
+  "rules": [
+    {
+      "id": "diseased_near_harvest_early_sale",
+      "category": "disease",
+      "severity": "high",
+      "condition": {
+        "detection_status": "diseased",
+        "near_harvest": true
+      },
+      "advice": {
+        "en": "Disease detected near harvest: consider harvesting or spinning mature cocoons earlier than planned and selling promptly to limit batch loss. Consult your sericulture officer.",
+        "kn": "ಕೊಯ್ಲಿಗೆ ಹತ್ತಿರದಲ್ಲಿ ರೋಗ ಪತ್ತೆಯಾಗಿದೆ: ತಂಡದ ನಷ್ಟವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಬಲಿತ ಗೂಡುಗಳನ್ನು ನಿಗದಿತ ಸಮಯಕ್ಕಿಂತ ಮುಂಚೆಯೇ ಕೊಯ್ಲು ಮಾಡಿ ತಕ್ಷಣ ಮಾರಾಟ ಮಾಡುವುದನ್ನು ಪರಿಗಣಿಸಿ. ನಿಮ್ಮ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "hi": "कटाई के पास रोग पाया गया है: बैच के नुकसान को कम करने के लिए परिपक्व कोकून की समय से पहले कटाई या कताई कर तुरंत बेचने पर विचार करें। अपने रेशम अधिकारी से परामर्श करें।"
+      },
+      "source": "Central Silk Board Rearing & Marketing Guidelines",
+      "verified": false
+    },
+    {
+      "id": "diseased_early_stage_early_harvest_plan",
+      "category": "disease",
+      "severity": "high",
+      "condition": {
+        "detection_status": "diseased",
+        "near_harvest": false
+      },
+      "advice": {
+        "en": "Disease detected in active batch: isolate affected larvae immediately and review with your sericulture officer whether an earlier harvest or culling is needed.",
+        "kn": "ಸಕ್ರಿಯ ತಂಡದಲ್ಲಿ ರೋಗ ಪತ್ತೆಯಾಗಿದೆ: ಬಾಧಿತ ಹುಳುಗಳನ್ನು ತಕ್ಷಣ ಪ್ರತ್ಯೇಕಿಸಿ ಮತ್ತು ಮುಂಚಿತ ಕೊಯ್ಲು ಅಥವಾ ತೆಗೆದುಹಾಕುವಿಕೆ ಅಗತ್ಯವಿದೆಯೇ ಎಂದು ನಿಮ್ಮ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ.",
+        "hi": "सक्रिय बैच में रोग पाया गया है: प्रभावित लार्वा को तुरंत अलग करें और अपने रेशम अधिकारी के साथ समीक्षा करें कि क्या समय से पहले कटाई या छंटनी आवश्यक है।"
+      },
+      "source": "Central Silk Board Rearing & Marketing Guidelines",
+      "verified": false
+    },
+    {
+      "id": "diseased_nearest_suitable_market",
+      "category": "disease",
+      "severity": "medium",
+      "condition": {
+        "detection_status": "diseased",
+        "has_market_ranking": true
+      },
+      "advice": {
+        "en": "For a diseased batch, prefer the nearest suitable market from the net-price ranking to reduce transit time and prevent further cocoon quality drop.",
+        "kn": "ರೋಗಪೀಡಿತ ತಂಡಕ್ಕೆ, ಸಾಗಣೆ ಸಮಯವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಗೂಡಿನ ಗುಣಮಟ್ಟ ಕುಸಿಯದಂತೆ ತಡೆಯಲು ನಿವ್ವಳ-ಬೆಲೆ ಶ್ರೇಣಿಯಲ್ಲಿರುವ ಹತ್ತಿರದ ಸೂಕ್ತ ಮಾರುಕಟ್ಟೆಯನ್ನು ಆದ್ಯತೆ ನೀಡಿ.",
+        "hi": "रोगग्रस्त बैच के लिए, परिवहन समय कम करने और कोकून की गुणवत्ता में और गिरावट रोकने हेतु शुद्ध-भाव रैंकिंग में से निकटतम उपयुक्त बाज़ार को प्राथमिकता दें।"
+      },
+      "source": "Central Silk Board Rearing & Marketing Guidelines",
+      "verified": false
+    },
+    {
+      "id": "diseased_override_wait_market",
+      "category": "disease",
+      "severity": "medium",
+      "condition": {
+        "detection_status": "diseased",
+        "market_rec_code": "wait"
+      },
+      "advice": {
+        "en": "Current market prices are below the 7-day average, but because disease was detected, do not delay sale if cocoon quality is at risk.",
+        "kn": "ಪ್ರಸ್ತುತ ಮಾರುಕಟ್ಟೆ ಬೆಲೆಗಳು 7 ದಿನಗಳ ಸರಾಸರಿಗಿಂತ ಕಡಿಮೆ ಇವೆ, ಆದರೆ ರೋಗ ಪತ್ತೆಯಾಗಿರುವುದರಿಂದ ಗೂಡಿನ ಗುಣಮಟ್ಟಕ್ಕೆ ಅಪಾಯವಿದ್ದರೆ ಮಾರಾಟವನ್ನು ವಿಳಂಬ ಮಾಡಬೇಡಿ.",
+        "hi": "वर्तमान बाज़ार भाव 7 दिन के औसत से कम हैं, लेकिन रोग पाए जाने के कारण यदि कोकून की गुणवत्ता को खतरा हो तो बिक्री में देरी न करें।"
+      },
+      "source": "Central Silk Board Rearing & Marketing Guidelines",
+      "verified": false
+    },
+    {
+      "id": "healthy_no_change",
+      "category": "healthy",
+      "severity": "none",
+      "condition": {
+        "detection_status": "healthy"
+      },
+      "advice": {
+        "en": "Latest detection is healthy: no disease-related harvest change needed. Continue regular rearing care and follow standard market price timing.",
+        "kn": "ಇತ್ತೀಚಿನ ಪರೀಕ್ಷೆಯು ಆರೋಗ್ಯಕರವಾಗಿದೆ: ರೋಗ ಸಂಬಂಧಿತ ಕೊಯ್ಲು ಬದಲಾವಣೆ ಅಗತ್ಯವಿಲ್ಲ. ನಿಯಮಿತ ಸಾಕಾಣಿಕೆ ಆರೈಕೆ ಮತ್ತು ಸಾಮಾನ್ಯ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಸಮಯವನ್ನು ಅನುಸರಿಸಿ.",
+        "hi": "नवीनतम जांच स्वस्थ है: रोग से संबंधित कटाई में किसी बदलाव की आवश्यकता नहीं है। नियमित पालन देखभाल और सामान्य बाज़ार भाव समय का पालन करें।"
+      },
+      "source": "Central Silk Board Rearing & Marketing Guidelines",
+      "verified": false
+    },
+    {
+      "id": "no_recent_detection",
+      "category": "info",
+      "severity": "low",
+      "condition": {
+        "detection_status": "none"
+      },
+      "advice": {
+        "en": "No recent detection scan found. Upload a silkworm photo on the Detect Disease page before relying on disease-aware harvest advice.",
+        "kn": "ಇತ್ತೀಚಿನ ರೋಗ ಪತ್ತೆ ಸ್ಕ್ಯಾನ್ ಕಂಡುಬಂದಿಲ್ಲ. ರೋಗ-ಆಧಾರಿತ ಕೊಯ್ಲು ಸಲಹೆಯನ್ನು ಅವಲಂಬಿಸುವ ಮೊದಲು ರೋಗ ಪತ್ತೆ ಪುಟದಲ್ಲಿ ರೇಷ್ಮೆಹುಳು ಫೋಟೋವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ.",
+        "hi": "कोई हालिया रोग पहचान स्कैन नहीं मिला। रोग-आधारित कटाई सलाह पर निर्भर होने से पहले रोग पहचान पृष्ठ पर रेशमकीट की फ़ोटो अपलोड करें।"
+      },
+      "source": "Seric AI Advisory Protocol",
+      "verified": false
+    }
+  ]
+}

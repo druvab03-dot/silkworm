@@ -20,6 +20,9 @@ class DiseaseReport(models.Model):
     confidence_score = models.FloatField()
     treatment_suggestion = models.TextField()
     created_at = models.DateTimeField(auto_now_add=True)
+    village_or_taluk = models.CharField(max_length=150, null=True, blank=True)
+    latitude = models.FloatField(null=True, blank=True)
+    longitude = models.FloatField(null=True, blank=True)
 
     def __str__(self):
         return f"{self.farmer.username} — {self.predicted_disease}"

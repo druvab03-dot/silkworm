@@ -167,3 +167,10 @@ USE_GEMINI_GATE = False
 RETAKE_THRESHOLD = 0.15        # quality score below this -> retake
 OUTBREAK_MIN_COUNT = 5         # min reports to show on outbreak map
 OUTBREAK_DAYS = 30             # rolling window for outbreak aggregation
+
+# --- Seric AI Phase 7: Price Forecast config (do not change existing settings) ---
+MIN_PRICE_HISTORY_DAYS = 14    # minimum stored history days required before forecasting
+
+# --- Seric AI Phase 8: Outbreak Map config (do not change existing settings) ---
+OUTBREAK_WINDOW_DAYS = 30      # rolling window in days for diseased detection aggregation
+OUTBREAK_MIN_COUNT = 3         # hide areas below this count for privacy

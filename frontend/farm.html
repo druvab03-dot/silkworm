@@ -61,6 +61,15 @@
             </table>
         </div>
     </div>
+
+    <!-- Disease-aware harvest advice (Phase 6) -->
+    <div class="card" id="disease-advice-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+            <h2 id="disease_advice_title" style="margin:0;"></h2>
+            <span id="disease_advice_unverified" style="background:#fff3cd;color:#856404;border:1px solid #ffeeba;padding:4px 10px;border-radius:14px;font-size:12px;font-weight:600;"></span>
+        </div>
+        <div id="disease-advice-content" class="loading"></div>
+    </div>
 </div>
 <script src="js/api.js"></script>
 <script src="js/translations.js"></script>
@@ -105,6 +114,9 @@
         document.getElementById('th_action').textContent        = t('farm_action');
         document.getElementById('batch_name').placeholder       = t('farm_batch_placeholder');
         document.getElementById('notes').placeholder            = t('farm_notes_placeholder');
+        document.getElementById('disease_advice_title').textContent      = t('farm_disease_advice_title');
+        document.getElementById('disease_advice_unverified').textContent = t('farm_advice_unverified');
+        document.getElementById('disease-advice-content').textContent    = t('farm_advice_loading');
 
         // Fill stage dropdown
         const select = document.getElementById('current_stage');
@@ -149,6 +161,7 @@
                 document.getElementById('start_date').value            = today;
                 autoCalculateHarvest();
                 loadBatches();
+                loadDiseaseAdvice();
             } else {
                 errorDiv.style.display = 'block';
                 errorDiv.textContent   = JSON.stringify(result);
@@ -165,6 +178,7 @@
         try {
             await updateStageAPI(id, select.value);
             loadBatches();
+            loadDiseaseAdvice();
         } catch(e) { alert('Error updating stage.'); }
     }
 
@@ -173,6 +187,7 @@
         try {
             await deleteScheduleAPI(id);
             loadBatches();
+            loadDiseaseAdvice();
         } catch(e) { alert('Error deleting batch.'); }
     }
 
@@ -210,6 +225,95 @@
         } catch(e) { console.error(e); }
     }
     loadBatches();
+
+    const escAdvice = s => String(s ?? '').replace(/[&<>"']/g,
+        c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+    async function loadDiseaseAdvice() {
+        const container = document.getElementById('disease-advice-content');
+        container.className = 'loading';
+        container.textContent = t('farm_advice_loading');
+        try {
+            const { status, data } = await getHarvestAdviceV2API(getLang());
+            container.className = '';
+            if (status !== 200 || !data) {
+                container.innerHTML = `<p style="color:#c62828;">${escAdvice(t('farm_advice_error'))}</p>`;
+                return;
+            }
+            const batches = Array.isArray(data.batches) ? data.batches : [];
+            if (!batches.length) {
+                container.innerHTML = `<p style="color:#777;">${escAdvice(t('farm_advice_no_batches'))}</p>`;
+                return;
+            }
+
+            const det = data.latest_detection || {};
+            const detBanner = !det.available
+                ? `<div style="background:#e3f2fd;border:1px solid #bbdefb;color:#1565c0;padding:10px 14px;border-radius:8px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                       <span>${escAdvice(t('farm_advice_no_detection'))}</span>
+                       <a href="detect.html" style="font-weight:600;color:#1565c0;">${escAdvice(t('farm_advice_scan_link'))} →</a>
+                   </div>`
+                : '';
+
+            const cardsHtml = batches.map(b => {
+                const statusKey = b.detection_status === 'diseased'
+                    ? 'farm_advice_status_diseased'
+                    : (b.detection_status === 'healthy' ? 'farm_advice_status_healthy' : 'farm_advice_status_none');
+                const badgeBg = b.detection_status === 'diseased'
+                    ? '#ffebee'
+                    : (b.detection_status === 'healthy' ? '#d4edda' : '#f1f3f4');
+                const badgeColor = b.detection_status === 'diseased'
+                    ? '#c62828'
+                    : (b.detection_status === 'healthy' ? '#155724' : '#555');
+
+                const adviceList = (b.advice || []).map(a => {
+                    const border = a.severity === 'high' ? '#dc3545' : (a.severity === 'medium' ? '#ff9800' : '#2e7d32');
+                    return `<li style="margin-bottom:6px;padding:8px 10px;background:#fafafa;border-left:4px solid ${border};border-radius:4px;">${escAdvice(a.text)}</li>`;
+                }).join('');
+
+                const topMarkets = (b.market_ranking || []).slice(0, 3);
+                const marketHtml = topMarkets.length
+                    ? `<div style="margin-top:10px;font-size:13px;color:#444;">
+                           <strong>${escAdvice(t('farm_advice_market_heading'))}:</strong>
+                           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;">
+                               ${topMarkets.map((m, idx) => {
+                                   const netTxt = m.net_price_per_kg !== null ? ` • ${escAdvice(t('farm_advice_net_price'))}: ₹${m.net_price_per_kg}/kg` : '';
+                                   const distTxt = m.distance_km !== null ? ` (${m.distance_km} ${escAdvice(t('farm_advice_km'))})` : '';
+                                   return `<span style="background:#eef6ec;border:1px solid #c8e6c9;padding:4px 10px;border-radius:12px;">
+                                       ${idx === 0 ? '🏆 ' : ''}${escAdvice(m.market_name)}: ₹${m.price_per_kg}/kg${netTxt}${distTxt}
+                                   </span>`;
+                               }).join('')}
+                           </div>
+                       </div>`
+                    : `<p style="margin-top:8px;font-size:13px;color:#777;">${escAdvice(t('harvest_advisory_no_price'))}</p>`;
+
+                return `<div style="border:1px solid #e0e0e0;border-radius:10px;padding:14px;margin-bottom:12px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+                        <div>
+                            <strong>${escAdvice(b.batch_name)}</strong>
+                            <span style="color:#666;font-size:13px;"> • ${escAdvice(t('stage_' + b.current_stage) || b.current_stage)}</span>
+                        </div>
+                        <span style="background:${badgeBg};color:${badgeColor};padding:4px 10px;border-radius:12px;font-size:12px;font-weight:600;">
+                            ${escAdvice(t(statusKey))}
+                        </span>
+                    </div>
+                    <ul style="list-style:none;padding:0;margin:8px 0;">${adviceList}</ul>
+                    ${marketHtml}
+                </div>`;
+            }).join('');
+
+            const disclaimerHtml = data.disclaimer
+                ? `<div style="font-size:12px;color:#795548;background:#fff8e1;border-left:4px solid #ffb300;padding:8px 12px;border-radius:4px;margin-top:10px;">
+                       ℹ️ ${escAdvice(data.disclaimer)}
+                   </div>`
+                : '';
+
+            container.innerHTML = detBanner + cardsHtml + disclaimerHtml;
+        } catch (e) {
+            container.className = '';
+            container.innerHTML = `<p style="color:#c62828;">${escAdvice(t('farm_advice_error'))}</p>`;
+        }
+    }
+    loadDiseaseAdvice();
 </script>
 <script src="js/chat_widget.js"></script>
 </body>
