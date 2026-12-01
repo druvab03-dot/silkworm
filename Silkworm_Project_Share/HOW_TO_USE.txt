@@ -1,0 +1,48 @@
+SILKWORM DISEASE DETECTOR - WINDOWS QUICK START
+
+STEP 1 - EXTRACT THE PROJECT
+1. Find Silkworm_Project_Share.zip in File Explorer.
+2. Right-click it and choose "Extract All...".
+3. Choose a destination and click "Extract".
+4. Open the extracted project folder.
+   Do not run any .bat files from inside the ZIP preview.
+
+STEP 2 - FIRST-TIME SETUP (INTERNET REQUIRED)
+1. Install Python 3.10 or newer from python.org.
+2. During installation, check "Add Python to PATH".
+3. Make sure the computer is connected to the internet.
+4. Double-click setup.bat in the extracted project folder.
+5. Wait about 2-3 minutes for the packages to install. Setup is finished
+   when the window says "Setup is complete." Press a key to close it.
+
+STEP 3 - RUN THE APP (100% OFFLINE)
+1. Double-click startapp.bat whenever you want to use the app.
+2. The Silkworm Disease Detector opens in your browser at:
+   http://localhost:8501
+3. Upload a JPG or PNG image. The app runs the local model and shows the
+   health result, annotated image, and detection summary.
+   After setup is complete, using the app does not require internet access.
+4. Scroll to "Live Model Audit" and click "Run Live Model Verification" to
+   display checkpoint validation precision/recall/mAP separately from the
+   exact accuracy measured on sample_images/.
+   The same report can be run from Command Prompt with:
+   .venv\Scripts\python.exe verify_model.py
+
+STEP 4 - DEMO AND VIVA FILES
+1. sample_images/healthy/ contains ready-to-test healthy images.
+2. sample_images/diseased/ contains ready-to-test diseased images.
+3. sample_images/not_silkworm/ contains an image for testing the
+   no-silkworm warning.
+4. report_assets/ contains the training graphs for the project report and
+   presentation: results.png, confusion_matrix.png, BoxPR_curve.png, and
+   BoxF1_curve.png.
+5. verify_model.py provides executable checkpoint and sample-set verification.
+6. Open Silkworm_Model_Audit.ipynb in VS Code/Jupyter and run all cells to
+   inspect checkpoint metadata and graphs, rerun the sample audit, and
+   regenerate Silkworm_Model_Audit.pdf. Select the project's .venv Python
+   environment as the notebook kernel.
+7. Silkworm_Model_Audit.pdf is a generated summary of the checkpoint and
+   bundled sample-set run. It is not proof of who performed the original
+   training.
+
+The trained model is included at models/best.pt.
